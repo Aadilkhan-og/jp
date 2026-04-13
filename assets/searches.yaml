@@ -1,0 +1,26 @@
+# Job search configuration
+
+searches:
+  - keyword: "Software Engineer"
+    location: "Remote"
+    results: 25
+
+  - keyword: "Python Developer"
+    location: "Remote"
+    results: 25
+
+# Uncomment and customize:
+#  - keyword: "Full Stack Developer"
+#    location: "New York, NY"
+#    results: 20
+#
+#  - keyword: "Frontend Engineer"
+#    location: "San Francisco, CA"
+#    results: 15
+
+settings:
+  hours_old: 72
+  min_score: 7
+  max_applications: 50
+  dry_run: false
+  headless: true
