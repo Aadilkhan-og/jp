@@ -1,0 +1,1022 @@
+[
+  {
+    "gid": "1210451412369444",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2025-06-03T16:26:08.660Z",
+    "created_at": "2025-06-03T13:08:49.039Z",
+    "due_on": "2025-06-04",
+    "memberships": [
+      {
+        "section": {
+          "gid": "1209381124153399",
+          "name": "Staging"
+        }
+      }
+    ],
+    "modified_at": "2025-06-03T16:26:08.975Z",
+    "name": "Add TopupTypeCode to GetTopUps API Response",
+    "notes": "Modify the API endpoint https://api.aqsatel.com/api/MyAccount/GetTopUps to include the TopupTypeCode field in its JSON response",
+    "projects": [
+      {
+        "gid": "1209380810860576",
+        "name": "OSS"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1212342443363925",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2025-12-12T19:06:43.364Z",
+    "created_at": "2025-12-08T16:23:34.326Z",
+    "due_on": "2025-12-11",
+    "memberships": [
+      {
+        "section": {
+          "gid": "1210522062956445",
+          "name": "To Do"
+        }
+      }
+    ],
+    "modified_at": "2025-12-16T16:04:27.427Z",
+    "name": "API Endpoint for Dashboard Statistics",
+    "notes": "Build an API that returns today’s summary stats for the dashboard, including:\n    Pending applications count\n    Tickets assigned to the logged-in user\n    Tickets resolved today\n    Percentage change vs yesterday for each metric\n    Return data in a structured JSON format optimized for fast dashboard loading.\n\n{\n  \"pendingApplications\": 0,\n  \"assignedTickets\": 0,\n  \"resolvedToday\": 0,\n  \"pctChange\": {\n    \"pending\": 0,\n    \"assigned\": 0,\n    \"resolved\": 0\n  }\n}\n\n",
+    "projects": [
+      {
+        "gid": "1210522062956444",
+        "name": "AI Powered CRM - TIBSS V2"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1212342443363928",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2025-12-12T19:06:45.195Z",
+    "created_at": "2025-12-08T16:25:20.953Z",
+    "due_on": "2025-12-11",
+    "memberships": [],
+    "modified_at": "2025-12-12T19:06:45.622Z",
+    "name": "API for Fetching New Tickets List",
+    "notes": "Create an API to fetch the latest “New Tickets” with the following fields:\n    Ticket title\n    Short description\n    Date created\n    Ticket ID\n    Comment count\n    Views or activity count\n    Status / priority indicator\nThis API will be used to render the ticket cards on the main dashboard.",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1212665307220213",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2026-01-07T14:53:14.604Z",
+    "created_at": "2026-01-06T09:53:07.262Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-01-07T14:53:15.574Z",
+    "name": "Api Error in Customer/CustomerStatus",
+    "notes": "https://api.aqsatel.com/api/Customer/CustomerStatus\n{\n  \"CustomerId\": \"2008616\",\n  \"companyId\": \"UNITYCRM0021\",\n  \"userID\": 8880,\n  \"status\": \"New\",\n  \"rejectionReason\": null,\n  \"deEnrollCode\": null,\n  \"transException\": null\n}\n\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212665307220218\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1212665307220214",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2026-01-09T20:07:33.616Z",
+    "created_at": "2026-01-06T09:53:07.510Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-01-09T20:07:34.255Z",
+    "name": "Api response modification in Customer/GetPlansDetails",
+    "notes": "Need to add the sms count in api response Please add it here data.planDetail \n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212665307220220\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1212716428459911",
+    "assignee": {
+      "gid": "1208114104584102",
+      "name": "ALI Outworker"
+    },
+    "completed": true,
+    "completed_at": "2026-01-22T12:43:31.561Z",
+    "created_at": "2026-01-09T10:43:23.596Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-01-22T12:43:32.158Z",
+    "name": "Customer not found in Customer/adhoc/invoices ",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1212716428459913\n\nhttps://api.aqsatel.com/api/Customer/adhoc/invoices\n{\n  \"CustomerId\": \"112\",\n  \"customerId\": \"112\",\n  \"invoiceType\": \"PlanChange\",\n  \"planId\": 1052,\n  \"advancePlanId\": 1052,\n  \"amount\": 10,\n  \"companyId\": \"UNITYCRM0021\",\n  \"userID\": \"8880\"\n}",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1212827417069662",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2026-02-16T20:28:59.025Z",
+    "created_at": "2026-01-15T16:45:37.780Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-02-16T20:28:59.254Z",
+    "name": "Api missing in mingle production env ",
+    "notes": "/api/v2/tickets/getTicket\n/v2/tickets/analytics\nboth api is not in mingle production ",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1213055143494369",
+    "assignee": {
+      "gid": "1208114104584102",
+      "name": "ALI Outworker"
+    },
+    "completed": true,
+    "completed_at": "2026-02-05T15:35:10.552Z",
+    "created_at": "2026-02-03T15:23:43.165Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-02-05T15:35:10.668Z",
+    "name": "Tickets date range api issue ",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1213055143494373\n\n\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1213055143494376\n\nurl:api/tickets/getTicketsByStatus\n\n\nWhen a date range filter is applied, data for the selected toDate is not returned because the system treats toDate as the start of that day (00:00:00). As a result, records created later on the same day are excluded. That is why data for 3 Feb is only returned when both fromDate and toDate are set to 2026-02-03. The issue is that toDate does not include the complete day in the date range.",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1213134539224722",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2026-02-05T18:41:55.692Z",
+    "created_at": "2026-02-05T15:45:09.748Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-02-05T18:41:55.860Z",
+    "name": "api/Customer/getActivityInfo",
+    "notes": "Take some time to response ",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1213309499410391",
+    "assignee": {
+      "gid": "1208114104584102",
+      "name": "ALI Outworker"
+    },
+    "completed": true,
+    "completed_at": "2026-02-24T23:43:53.997Z",
+    "created_at": "2026-02-17T09:43:53.719Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-02-24T23:43:54.309Z",
+    "name": "Secure Refresh Token Handling in Laravel Backend",
+    "notes": "Refresh tokens are currently returned in API responses and stored client-side, exposing them to XSS and enabling account takeover. Update the Laravel backend to securely handle refresh tokens.\nAcceptance Criteria:\n    Refresh tokens are not returned in any API response\n    Refresh tokens are stored only in HttpOnly, Secure, SameSite=Strict cookies\n    Refresh endpoint reads token from cookies (not body or headers)\n    Refresh token rotation is implemented (old token invalidated on use)\n    Access tokens are short-lived\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1213601595074886",
+    "assignee": {
+      "gid": "1208114104584102",
+      "name": "ALI Outworker"
+    },
+    "completed": true,
+    "completed_at": "2026-03-16T17:21:33.640Z",
+    "created_at": "2026-03-10T17:28:50.967Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1213523726270678",
+          "name": "To Do "
+        }
+      }
+    ],
+    "modified_at": "2026-03-16T17:21:33.813Z",
+    "name": "Api response typo err and Customer userName static",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1213601595074889\n\n\n",
+    "projects": [
+      {
+        "gid": "1213563944116941",
+        "name": "Ui UX Review"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1213601595074892",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2026-03-17T19:48:10.826Z",
+    "created_at": "2026-03-10T19:54:11.330Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1210522062956445",
+          "name": "To Do"
+        }
+      }
+    ],
+    "modified_at": "2026-03-17T19:48:10.921Z",
+    "name": "Activity api response update need to add the customer details in response ",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1213601595074896\n\nendpoint - api/Customer/getActivityInfo in case of reportType - User",
+    "projects": [
+      {
+        "gid": "1210522062956444",
+        "name": "AI Powered CRM - TIBSS V2"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1213645830767693",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2026-03-23T11:26:25.273Z",
+    "created_at": "2026-03-13T18:21:23.226Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-03-23T11:26:25.519Z",
+    "name": "Rearrange and update the title of tickets ",
+    "notes": "figma image -\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1213645730644459\n\n\n\nour implmentation image -\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1213645730644461\n\n\n\nhttps://app.asana.com/1/1208184324533131/profile/1209773888095528Please explain which columns were merged and which ones need title updates.\n\n\nUpdated Figma Ui\nhttps://www.figma.com/design/WJrRmQWpDrWKHrG8wTRZik/Telco-Edge?node-id=1-37&t=0OTWASOv0FUjPomX-1\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1213725073117250\n\n\n\n    We have merged (Closed and Resolved = Resolved), (My tickets, open = New)\n    Removed total tickets column and added total tickets number with the module title.\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1213650617032726",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2026-03-19T16:02:57.376Z",
+    "created_at": "2026-03-14T14:49:37.785Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1213523726270686",
+          "name": " 🏁 Complete"
+        }
+      }
+    ],
+    "modified_at": "2026-03-30T17:15:55.580Z",
+    "name": "CORS error in https://prepaid.unitywireless.com/generate-link/112",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1213650617032729\n\n\n",
+    "projects": [
+      {
+        "gid": "1213563944116941",
+        "name": "Ui UX Review"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1213697795252978",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2026-03-25T17:45:37.181Z",
+    "created_at": "2026-03-16T15:11:58.234Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1210522062956445",
+          "name": "To Do"
+        }
+      }
+    ],
+    "modified_at": "2026-03-25T17:45:37.323Z",
+    "name": "Implement SSN/DOB masking w/ permissioned View; ensure backend supports full values",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1213697795252982\n\nendpoint - /api/Customer/getCustomerPersonalInfo\nWe need to send the SSN value unmasked; the frontend will handle permission-based display.",
+    "projects": [
+      {
+        "gid": "1210522062956444",
+        "name": "AI Powered CRM - TIBSS V2"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1213947467214344",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-04-06T13:51:09.753Z",
+    "created_at": "2026-04-06T11:10:18.653Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1210522062956445",
+          "name": "To Do"
+        }
+      }
+    ],
+    "modified_at": "2026-04-06T13:51:09.849Z",
+    "name": "Update the logic for api/system/agents-list-no-page to send only active agent list ",
+    "notes": "",
+    "projects": [
+      {
+        "gid": "1210522062956444",
+        "name": "AI Powered CRM - TIBSS V2"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1214037067393652",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-04-13T12:22:35.777Z",
+    "created_at": "2026-04-13T12:20:05.231Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1209381124153399",
+          "name": "Staging"
+        }
+      }
+    ],
+    "modified_at": "2026-04-13T12:22:45.827Z",
+    "name": "Toal amount and item amount mismatch ",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1214037067393655\n\nendpoint : api/transactions/viewInvoice/17905\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1214037067393657\n\n\n",
+    "projects": [
+      {
+        "gid": "1209380810860576",
+        "name": "OSS"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Aadil Khan"
+  },
+  {
+    "gid": "1210266901321319",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2025-06-02T20:45:18.539Z",
+    "created_at": "2025-05-16T19:33:45.042Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1209381124153399",
+          "name": "Staging"
+        }
+      }
+    ],
+    "modified_at": "2025-06-02T20:45:18.930Z",
+    "name": "Resource permission issue ",
+    "notes": "The CanView permission is not updated  , and the resources_permission array returns two objects\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1210266901321318\n\n\n",
+    "projects": [
+      {
+        "gid": "1209380810860576",
+        "name": "OSS"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1210687636007295",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-01-02T18:45:56.436Z",
+    "created_at": "2025-07-02T12:16:23.990Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1210522062956445",
+          "name": "To Do"
+        }
+      }
+    ],
+    "modified_at": "2026-01-02T18:45:57.033Z",
+    "name": "System setting APIs Fixes",
+    "notes": "",
+    "projects": [
+      {
+        "gid": "1210522062956444",
+        "name": "AI Powered CRM - TIBSS V2"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1210687636007297",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-01-02T13:59:14.654Z",
+    "created_at": "2025-07-02T12:16:31.315Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-01-02T13:59:15.255Z",
+    "name": "We need Apis for Combo type and  list of Applications ",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1210687636007299\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1210732842661862",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2025-07-07T20:15:14.693Z",
+    "created_at": "2025-07-07T18:08:20.330Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1210522062956445",
+          "name": "To Do"
+        }
+      }
+    ],
+    "modified_at": "2025-07-07T20:15:14.960Z",
+    "name": "Tags Manager api modifications",
+    "notes": "https://manage-api.aqsatel.com/api/tickets/createTag\n\nWe need create multiple Tags in one call",
+    "projects": [
+      {
+        "gid": "1210522062956444",
+        "name": "AI Powered CRM - TIBSS V2"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1210776764259953",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2025-08-01T18:27:34.222Z",
+    "created_at": "2025-07-11T18:36:09.675Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1210522062956445",
+          "name": "To Do"
+        }
+      }
+    ],
+    "modified_at": "2025-08-01T18:27:34.505Z",
+    "name": "Need to improve this api : /api/subscription/subscriptionsList",
+    "notes": "\nNeed to improve this api : /api/subscription/subscriptionsList\n\nadd total count of each type of subscription like all, pending, scheduled etc.... with the api response\ngive confirmation that : is autopay is same as scheduled according to new figma design, if not then give clarification about this",
+    "projects": [
+      {
+        "gid": "1210522062956444",
+        "name": "AI Powered CRM - TIBSS V2"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1213418535119047",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-03-27T17:06:31.315Z",
+    "created_at": "2026-02-24T20:12:21.311Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-03-27T17:06:31.473Z",
+    "name": "API Enhancement Request – Support Icon Upload for Resources",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1213418535119050\n\nCurrently, the resource creation and update APIs only accept a \"Nav Icon Class\" string for sidebar icons. We need to enhance this functionality to allow uploading SVG or image files so that dynamic icons from the backend can be rendered in the UI.\n\nExpected Response:\n• Return icon URL so frontend can render using <img [src]=\"iconUrl\">\nPurpose:\nThis will allow dynamic sidebar icons, better theming (dark mode support), and remove dependency on static icon classes.\nPlease let us know if any clarification is required.",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1213612654493343",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-03-11T16:24:08.642Z",
+    "created_at": "2026-03-11T15:51:58.696Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-03-11T16:24:08.754Z",
+    "name": "DisplayPrice Format Inconsistent in API Response",
+    "notes": "In the getProductCombo API response, the DisplayPrice format is inconsistent.\n    In some records it is returned as a number (e.g., 200)\n    In other records it is returned with $ format (e.g., $49.99)\nExpected:\nPlease make the DisplayPrice format consistent across all records:\n    Either send all values with $ format (e.g., $200, $49.99)\n    OR\n    Send only numeric values for all records.\nCurrently both formats are mixed in the response, which creates inconsistency in the UI.\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1213612829514113\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1213643628612215",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-03-26T20:48:53.998Z",
+    "created_at": "2026-03-13T17:20:28.893Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1209277809399692",
+          "name": "To do"
+        }
+      }
+    ],
+    "modified_at": "2026-03-26T20:48:54.075Z",
+    "name": "Bulk process export api 404",
+    "notes": "https://app.asana.com/app/asana/-/get_asset?asset_id=1213643628612219\n\nhttps://api.aqsatel.com/api/bulk-operations/export?operationCode=BULK_SIM_SWAP&page=1&pageSize=10&searchTerm=&IsExport=1&companyId=UNITYCRM0021&userID=8880",
+    "projects": [
+      {
+        "gid": "1209257053021661",
+        "name": "Wildly Important Goals"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1213737121501328",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-03-26T20:46:20.005Z",
+    "created_at": "2026-03-19T15:45:57.345Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1210522062956445",
+          "name": "To Do"
+        }
+      }
+    ],
+    "modified_at": "2026-03-26T20:46:20.112Z",
+    "name": "Port-in , port out date filter not working ",
+    "notes": "https://api.aqsatel.com/api/Customer/GetPortIns\n\nhttps://api.aqsatel.com/api/Customer/GetAllPortOuts\n\npayload : — \n    perPage\n    10\n    page\n    1\n    fromDate\n    2026-03-01\n    toDate\n    2026-03-19\n    companyId\n    UNITYCRM0021\n    userID\n    8880\n",
+    "projects": [
+      {
+        "gid": "1210522062956444",
+        "name": "AI Powered CRM - TIBSS V2"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1213737121501333",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-03-26T20:46:17.131Z",
+    "created_at": "2026-03-19T19:40:18.315Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-03-26T20:46:17.234Z",
+    "name": "Return created by Name ",
+    "notes": "https://api.aqsatel.com/api/system/getStagingRecords/4332?\n\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1213737121501336\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1213896507303311",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-04-02T21:53:58.319Z",
+    "created_at": "2026-04-01T11:48:21.789Z",
+    "due_on": "2026-04-02",
+    "memberships": [],
+    "modified_at": "2026-04-07T10:45:34.647Z",
+    "name": "Fix Search Filter Issue manage user and manage agent ",
+    "notes": "Search filter is not working correctly. Searching \"Sahil\" shows unrelated/multiple results instead of exact matches.",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1213911253566318",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-04-02T21:53:53.890Z",
+    "created_at": "2026-04-02T15:02:30.148Z",
+    "due_on": "2026-04-02",
+    "memberships": [],
+    "modified_at": "2026-04-02T21:53:54.031Z",
+    "name": "User Status Not Updating in View API",
+    "notes": "When updating a user's status using the update API, the response does not reflect the updated status in the view account details API.\nSteps to Reproduce:\n    Call update API:\n    https://manage-api.aqsatel.com/api/unity/update-user/1710050\n    Payload used:\n\n{\n  \"name\": \"Mihir Gupta\",\n  \"email\": \"OSPAL7@gmail.com\",\n  \"userName\": \"MihirGupta1757086908\",\n  \"StatusCode\": 0,\n  \"companyId\": \"UNITYCRM0021\",\n  \"status\": \"Inactive\",\n  \"userID\": 179\n}\n\n    After successful update, call:\n    https://manage-api.aqsatel.com/api/unity/viewAccountDetail\nExpected Result:\n    Updated user status should be reflected (Inactive).\nActual Result:\n    API does not return the updated user status.\n    Old status is still shown in the response.\nImpact:\n    Incorrect user status displayed in UI.\n    Causes confusion and inconsistency in user management.\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1213911253566322\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Mihir Gupta"
+  },
+  {
+    "gid": "1210142434081109",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2025-05-02T14:23:47.402Z",
+    "created_at": "2025-05-02T11:03:53.959Z",
+    "due_on": "2025-05-02",
+    "memberships": [
+      {
+        "section": {
+          "gid": "1209277809399692",
+          "name": "To do"
+        }
+      }
+    ],
+    "modified_at": "2025-05-02T14:23:47.710Z",
+    "name": "advance search api bugs",
+    "notes": "api fails in when i search for completed order .....check it once\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1210142434081114\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1210142434081116\n\n\n",
+    "projects": [
+      {
+        "gid": "1209257053021661",
+        "name": "Wildly Important Goals"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1210624966200687",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-01-02T18:46:23.746Z",
+    "created_at": "2025-06-24T17:32:20.312Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1209277809399692",
+          "name": "To do"
+        }
+      }
+    ],
+    "modified_at": "2026-01-02T18:46:24.395Z",
+    "name": "non-sync api behaviour",
+    "notes": "Apis are not sync:\n\ngetMinimalProfileData api and getCustomerPersonalInfo api are not sync\n\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1210624966200692\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1210624966200694\n\n\n",
+    "projects": [
+      {
+        "gid": "1209257053021661",
+        "name": "Wildly Important Goals"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1210774678080653",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2025-08-01T16:45:04.744Z",
+    "created_at": "2025-07-11T14:50:43.949Z",
+    "due_on": "2025-07-11",
+    "memberships": [
+      {
+        "section": {
+          "gid": "1209277809399692",
+          "name": "To do"
+        }
+      }
+    ],
+    "modified_at": "2025-08-01T16:45:05.749Z",
+    "name": "Feature Request: Add Dashboard Filter by TransactionTypeCode",
+    "notes": "\n\nSummary:\n\n     Add a filter on the Pending Orders Review Dashboard that allows filtering orders based on the TransactionTypeCode (e.g., transfer, new, etc.).\n\n\nCurrent Issue:\n\n    At present, there is no way to filter orders by transaction type on the dashboard. To determine if a customer is a Transfer customer, the reviewer must:\n    Open each order's Order Detail page manually\n    Locate the TransactionTypeCode under order-detail screen \n    This is extremely time-consuming and inefficient, \n    Impact:\n    Reviewing 100 orders takes 3+ hours instead of 1 hour\n    Productivity drops significantly\n    Slows down the review and decision process for transfer orders\n\n\nProposed Solution:\n\n    Introduce a Transaction Type filter dropdown in the dashboard (near “Order Type” or “Last 7 Days” filter), where reviewers can:\n    Select a specific TransactionTypeCode (e.g., Transfer, New, etc.)\n    Instantly filter and view only relevant orders\n\n\nAPI Availability Check:\n\n    Please confirm the following:\n    Is there an existing API that returns TransactionTypeCode ?\n    If yes, provide the API endpoint and response structure that includes TransactionTypeCode\n    If no, please create/update the existing API to:\n    Include TransactionTypeCode in the list response\n    Accept TransactionTypeCode as a filter parameter (optional query param)\n\n\nExample Use Case:\n\n    “If I only want to review transfer customers, I should be able to select Transfer from the dashboard filter and immediately get a list of those customers — without clicking into each order.”\n\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1210774678080656\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1210774678080658\n\n\n",
+    "projects": [
+      {
+        "gid": "1209257053021661",
+        "name": "Wildly Important Goals"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1211839032816810",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2025-12-11T15:14:37.437Z",
+    "created_at": "2025-11-04T16:37:11.846Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1209277809399692",
+          "name": "To do"
+        }
+      }
+    ],
+    "modified_at": "2025-12-11T15:14:38.234Z",
+    "name": "Global Search Enhancement – Filter Results by Tab, Prioritize Customer-Specific Matches, and Add Match Metadata",
+    "notes": "Description:\n \nThe /api/orders/globalSearch API currently returns all data objects (customers, orders, subscriptions, payments, tickets, addresses) regardless of which tab is selected on the frontend.\n \nWe need to enhance the backend logic so that:\n \nThe API returns only the data relevant to the active tab sent in the payload.\nEach result item includes a filter attribute that indicates whether the record is customer-specific or generic.\nEach result item includes a matchedProperty attribute to indicate which property matched the search term.\n \n \n✅ Updated Logic Requirements\n \n1. Tab: Customers\n \nIf searchTerm is numeric (e.g., 112):\n → Return the customer record where CustomerId = 112.\n → Add fields:\n\n\"filter\": \"customer-specific\",\n\"matchedProperty\": \"CustomerId\"\n\n\n \n \n2. Tab: Orders\n \nIf searchTerm is numeric (e.g., 112):\n → Return all orders where CustomerId = 112.\nAdd:\n\n\"filter\": \"customer-specific\",\n\"matchedProperty\": \"CustomerId\"\n\n\n→ Additionally, include orders where OrderId = 112.\nAdd:\n\n\"filter\": \"generic\",\n\"matchedProperty\": \"OrderId\"\n\n\n \nExample Response for Orders Tab:\n \n\n{\n  \"Status\": true,\n  \"msgCode\": \"API000\",\n  \"message\": \"Success\",\n  \"data\": {\n    \"orders\": [\n      {\n        \"OrderId\": 501,\n        \"CustomerId\": 112,\n        \"filter\": \"customer-specific\",\n        \"matchedProperty\": \"CustomerId\"\n      },\n      {\n        \"OrderId\": 112,\n        \"CustomerId\": 908,\n        \"filter\": \"generic\",\n        \"matchedProperty\": \"OrderId\"\n      }\n    ]\n  }\n}\n\n\n \n \n3. Tab: Subscriptions\n \nIf searchTerm is numeric (e.g., 112):\n → Return subscriptions where CustomerId = 112.\nAdd: \"filter\": \"customer-specific\", \"matchedProperty\": \"CustomerId\"\n → Then include subscriptions where SubscriptionId = 112.\nAdd: \"filter\": \"generic\", \"matchedProperty\": \"SubscriptionId\"\n \n \n4. Tab: Tickets\n \nIf searchTerm is numeric (e.g., 112):\n → Return tickets where CustomerId = 112.\n\"filter\": \"customer-specific\", \"matchedProperty\": \"CustomerId\"\n → Include tickets where TicketId = 112.\n\"filter\": \"generic\", \"matchedProperty\": \"TicketId\"\n \n \n5. Tab: Payments\n \nIf searchTerm is numeric (e.g., 112):\n → Return payments where CustomerId = 112.\n\"filter\": \"customer-specific\", \"matchedProperty\": \"CustomerId\"\n → Include payments where PaymentId = 112.\n\"filter\": \"generic\", \"matchedProperty\": \"PaymentId\"\n \n \n⚙️ API\n \nPOST /api/orders/globalSearch\n \nExpected Behavior:\n \nResponse must include only the relevant section (customers, orders, subscriptions, tickets, or payments) based on the active tab.\nEach object must include:\n\n\"filter\": \"customer-specific\" | \"generic\",\n\"matchedProperty\": \"<property name>\"\n\n\n \n \n📦 Current Behavior (for reference)\n \nThe API currently returns all datasets regardless of tab:\n \n\n{\n  \"Status\": true,\n  \"msgCode\": \"API000\",\n  \"message\": \"Success\",\n  \"data\": {\n    \"customers\": [...],\n    \"orders\": [...],\n    \"subscriptions\": [...],\n    \"payments\": [...],\n    \"tickets\": [...],\n    \"addresses\": [...]\n  }\n}\n\n\n \n \n🧠 Expected Example Output (Tab = \"Orders\")\n \n\n{\n  \"Status\": true,\n  \"msgCode\": \"API000\",\n  \"message\": \"Success\",\n  \"data\": {\n    \"orders\": [\n      {\n        \"OrderId\": 501,\n        \"CustomerId\": 112,\n        \"filter\": \"customer-specific\",\n        \"matchedProperty\": \"CustomerId\"\n      },\n      {\n        \"OrderId\": 112,\n        \"CustomerId\": 908,\n        \"filter\": \"generic\",\n        \"matchedProperty\": \"OrderId\"\n      }\n    ]\n  }\n}\n\n\n \n \n\n",
+    "projects": [
+      {
+        "gid": "1209257053021661",
+        "name": "Wildly Important Goals"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212456451213422",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2025-12-17T15:03:50.486Z",
+    "created_at": "2025-12-15T22:57:38.714Z",
+    "due_on": null,
+    "memberships": [
+      {
+        "section": {
+          "gid": "1210522062956445",
+          "name": "To Do"
+        }
+      }
+    ],
+    "modified_at": "2025-12-17T15:03:51.175Z",
+    "name": "pagination issues ",
+    "notes": "passing per page =5 , but got 10 records api: \n\napi/Customer/GetPortIns\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212456451213427\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212456451213425\n\n\n\n2. And also change the search with searchTerm for consistency ",
+    "projects": [
+      {
+        "gid": "1210522062956444",
+        "name": "AI Powered CRM - TIBSS V2"
+      }
+    ],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212478242048998",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2025-12-29T16:48:46.409Z",
+    "created_at": "2025-12-16T18:04:13.879Z",
+    "due_on": "2025-12-18",
+    "memberships": [],
+    "modified_at": "2025-12-29T16:48:46.998Z",
+    "name": "Date filter not works in  api/orders/getOrderMetrics",
+    "notes": "Date filters not give correct data: because the same date range i am passing in shpimentorders api, we are getting no records, so check both api where is the issue rises.\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212478242049000\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212478242049002\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212498786105910",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2025-12-29T16:48:48.897Z",
+    "created_at": "2025-12-17T12:21:58.962Z",
+    "due_on": "2025-12-18",
+    "memberships": [],
+    "modified_at": "2025-12-29T16:48:49.388Z",
+    "name": "Add date range for each metrics in api/orders/getOrderMetrics ",
+    "notes": "Add date range in metrics so that we can understand and validate the metrics come in that particular date range : \n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212498786105913\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212519153621836",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2026-01-16T22:34:36.296Z",
+    "created_at": "2025-12-18T16:25:10.790Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-01-21T17:23:51.389Z",
+    "name": "Add isExport Parameter to api/system/getFiles for Export Functionality",
+    "notes": "Description:\nExtend the api/system/getFiles API to support an isExport parameter (e.g. isExport: 1) to enable export-specific behavior. When this flag is provided, the API should return data in a format suitable for export.\nAcceptance Criteria:\n    API accepts isExport parameter.\n    When isExport: 1 is passed, export-ready data is returned.\n    Existing behavior remains unchanged when the parameter is not provided.\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212591047026405",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2025-12-29T17:11:11.327Z",
+    "created_at": "2025-12-26T11:37:41.376Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2025-12-29T17:11:11.907Z",
+    "name": "pagination issue",
+    "notes": "Data not return from api as expected , per_page not working correctly:\n\nAPIs\n    api/system/agents-list\n    api/product/getProductCombo\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212591047026408\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212591047026410\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212591047026412",
+    "assignee": {
+      "gid": "1209252823200474",
+      "name": "Robin"
+    },
+    "completed": true,
+    "completed_at": "2025-12-29T18:45:44.159Z",
+    "created_at": "2025-12-26T11:46:59.242Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2025-12-29T18:45:44.717Z",
+    "name": "Add pagination data in api response",
+    "notes": "add pagination data in response:\n\nAPI:-\n    api/system/groups-list\n    api/system/getResourceCategories\n    api/system/getResourceTypes\n    api/system/groups-list\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212591047026415\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212598872072554",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-01-02T14:14:02.867Z",
+    "created_at": "2025-12-27T17:56:18.766Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-01-30T21:35:24.265Z",
+    "name": "Naming convention of API Response",
+    "notes": "API:- /api/dashboard/executiveDashboard\nReplace the count attribute name with apporiate naming ,  like if title is 'Revenue Generated' then it should not the attribute name count , instead it should be Revence Amount or Price , and if price then map it like '20.00 $'\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212598872072560\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212598872072562",
+    "assignee": {
+      "gid": "1208114104584102",
+      "name": "ALI Outworker"
+    },
+    "completed": true,
+    "completed_at": "2025-12-29T16:16:17.193Z",
+    "created_at": "2025-12-27T18:01:36.827Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2025-12-29T16:16:17.662Z",
+    "name": "Api error in getEligibilityInfo",
+    "notes": "\nendpoint:\nhttps://api.aqsatel.com/api/Customer/getEligibilityInfo?CustomerId=112&companyId=UNITYCRM0021&userID=8880\n\nParams:\nCustomerId=112&companyId=UNITYCRM0021&userID=8880\n\nError :\n{\n  \"status\": false,\n  \"message\": \"Internal Server Error, please contact support\",\n  \"error\": \"Undefined property: stdClass::api\"\n}",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212598872072565",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-01-02T14:06:03.654Z",
+    "created_at": "2025-12-27T21:24:15.729Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-01-02T14:06:04.248Z",
+    "name": "Add total order growth percentage",
+    "notes": "Add growth or decline percentage of total order in a specific date range in case cmds ORDERS\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212598872072568\n\n\n",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212598872072570",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-01-02T14:02:47.873Z",
+    "created_at": "2025-12-27T22:34:24.108Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-01-02T14:02:48.309Z",
+    "name": "frequency DAILY is not working",
+    "notes": "when i pass frequency DAILY , It gives error:\n{\n    \"status\": false,\n    \"message\": \"Internal Server Error, please contact support\",\n    \"error\": \"SQLSTATE[HY093]: Invalid parameter number (Connection: replica_database, SQL: select DATE(CreatedDate) as date, COUNT(*) as total from `tbl_orders` where `CreatedDate` between ? and ? group by DATE(CreatedDate) order by DATE(CreatedDate) asc)\"\n}",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  },
+  {
+    "gid": "1212583872104562",
+    "assignee": {
+      "gid": "1201917790439725",
+      "name": "wajidirshad92@gmail.com"
+    },
+    "completed": true,
+    "completed_at": "2026-01-02T14:02:30.059Z",
+    "created_at": "2025-12-30T15:09:49.011Z",
+    "due_on": null,
+    "memberships": [],
+    "modified_at": "2026-01-02T14:02:30.638Z",
+    "name": "Need two varient of cmds ORDERS",
+    "notes": "We need two varient of cmds orders \n    for order from source to show in gauge chart (which is currently good and api correctly response)\n    for date wise order to show in line graph (require date wise)\n\nhttps://app.asana.com/app/asana/-/get_asset?asset_id=1212583872104565\n\n\nNOTE: BOTH DATA SHOULD BE ALIGNED AND SYNC CORRECTLY like if in gauge chart it shows total 800 orders then in bar chart also the total order should be 800 , only we are showing in graphs",
+    "projects": [],
+    "tags": [],
+    "_creator_name": "Rajnish"
+  }
+]

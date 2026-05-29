@@ -1,0 +1,57 @@
+Date	Change	Endpoint	Dependency	Developer
+2025-02-12	Implement AES-128-CBC encryption (Laravel-compatible) for card fields using key with HMAC-SHA256 MAC	All card payment APIs	Backend encrypt/decrypt helpers	Irfan Ali
+2025-03-19	Shared cardAuthorization validation rules (cardNumber, expirationDate, cardCode, nameOnCard, cardZipCode, cardBillingAddress, cardState, cardCity)	cardAuthorization	None	Robin
+2025-04-02	BuyFlow/CreateCustomer validation errors — card fields and billingAddress fields must match expected format	BuyFlow/CreateCustomer	Encryption required for card fields	Irfan Ali
+2025-06-02	Shared getActivityInfo validation rules: reportType (Customer/User), CustomerId, NoteTypeID, logType array (activity/note/ticketLog/poLog), range filter	Customer/getActivityInfo	None	Irfan Ali
+2025-06-03	Add TopupTypeCode field to response (keep existing TopupTypeID)	api/MyAccount/GetTopUps	Also apply to Mingle staging	Wajid
+2025-06-19	Shared ticket create validation: Title, CustomerId, AssignmentType, CreatedBy required	tickets/create	None	Robin
+2025-06-19	Shared ticket update validation: AssignmentType, UpdatedBy required; add-ticket-comment: CommentText, IsInternalNote, CreatedBy	tickets/update, add-ticket-comment	None	Robin
+2025-08-06	Build custom payment nonce — save encrypted card details (cardNumber, cardCode, expirationDate) using backend encrypt/decrypt helpers	Payment nonce / card storage APIs	Backend encrypt/decrypt helpers from userOnboarding module	Wajid
+2025-09-04	Fix customerID filter not working in ticket list API	Ticket list API	None	Wajid
+2025-10-08	Add navicon property (company-specific logo) to company API response	Company info API	None	Irfan Ali
+2025-10-08	Fix: Ombee logo missing in API response	Company info API	None	Irfan Ali
+2025-10-15	Shared createCustomerSession endpoint for Stripe checkout sessions with companyId + origin payload	stripe/createCustomerSession	None	Robin
+2025-10-16	Fix: 403 Access Denied on agents-list-no-page and viewAccountDetail endpoints (user permission issue)	system/agents-list-no-page, unity/viewAccountDetail	User permissions	Irfan Ali
+2025-10-17	Add customerId field to createCheckoutSession payload for charging existing customers instantly	createCheckoutSession	None	Robin
+2025-10-18	Fix: SaveDeviceCombos was calling /createCheckoutSession instead of /createCustomerSession	Customer/SaveDeviceCombos	stripe/createCustomerSession	Robin
+2025-10-18	Fix: staging CRM pointing to production login API — change from identity.aqsatel.com to identity-stg.aqsatel.com	CAS/login	None	Robin
+2025-10-22	Add gatewayId field to getAuthorizeNetSubscription endpoint	subscription/getAuthorizeNetSubscription	None	Robin
+2025-10-30	Shared valid status values for ChangeStatusSystem: Active, Restore, Suspend, Deactivated	Customer/ChangeStatusSystem	None	Robin
+2025-10-30	Fix: subscription/edit returning "Trying to access array offset on value of type bool" on Unity staging	subscription/{id}/edit	None	Robin
+2025-11-07	Fix: SaveDeviceCombos returning "Something is wrong while taking payment" error	Customer/SaveDeviceCombos	None	Robin
+2025-12-09	Fix: RefreshToken API always returning 401 error	Authorization/RefreshToken	None	Irfan Ali
+2025-12-11	Shared getTicketsByStatus full response structure with status groups and pagination	tickets/getTicketsByStatus	None	Robin
+2025-12-15	New endpoint for fetching single ticket	api/v2/tickets/getTicket	None	Robin
+2025-12-31	Fix: subscription/renewSubscription XmlNodeConverter error with empty cardCode property name	subscription/renewSubscription	None	Robin
+2025-12-31	Fix: subscription/edit returning "The transaction was unsuccessful" (E00027)	subscription/{id}/edit	None	Robin
+2026-01-06	Add isPrimary field (value: "true") to saveCustomerCard endpoint	report/saveCustomerCard	None	Robin
+2026-01-29	New GET endpoint for Braintree client token generation	api/braintree/token	None	Robin
+2026-02-04	Updated ticket create validation — most fields now nullable; PriorityId, tags added; CreatedBy/AssignmentType commented out	api/tickets/create	None	Robin
+2026-02-05	Add reportType: "User" payload to getActivityInfo endpoint (GET)	api/Customer/getActivityInfo	None	Robin
+2026-02-09	Fix: ticket attachment upload failing — "Unable to write in attachments/tickets/ directory"	Ticket file upload	PR pending review	Robin
+2026-02-10	Add orderType (array) and orderStatus filters; fix payload variable spelling (orderType, orderStatus)	shipmentOrders API	None	Wajid
+2026-02-11	Fix: customer_id field name (not CustomerId) in payload	Various customer APIs	None	Robin
+2026-02-11	Fix count mismatch — add provision=pending condition to match ordersCountByType logic	shipmentOrders API	ordersCountByType API	Wajid
+2026-02-11	Fix: cancelSubscription — SubscriptionId must be integer (was receiving string)	subscription/cancelSubscription	None	Robin
+2026-02-12	Proposed: create new dedicated API for shipmentOrders page (stop sharing ordersCountByType)	New shipment orders count API	ordersCountByType (shared, should not be modified)	Wajid
+2026-02-12	Fix: subscription/edit returning "Undefined array key cardNumber" when using Stripe payment token	subscription/{id}/edit	None	Robin
+2026-02-12	Fix: tbl_subscription_gateways table missing in Unity_Tibss_Mig database	Database migration	None	Robin
+2026-02-12	Shared getCustomerCards endpoint with payload: companyId, CustomerId, isPrimary	report/getCustomerCards	None	Robin
+2026-02-12	Fix: TopUp-Profile requiring topUpID and cvv fields	Plan/TopUp-Profile	None	Robin
+2026-02-12	Added isPrimary field requirement to getCustomerCards	report/getCustomerCards	None	Robin
+2026-02-25	Fix: CORS error on CAS/tokenRefresh — HandleCors middleware must be first in Kernel.php; paths must cover api/CAS/*	api/CAS/tokenRefresh	CORS config, Kernel.php middleware order	Irfan Ali
+2026-02-25	Add X-Client-Code: CRM header requirement for CAS API calls	CAS APIs	None	Irfan Ali
+2026-02-27	Implement cookie-based token refresh via CAS (HttpOnly cookie stores refresh token); add local proxy config	api/CAS/tokenRefresh	CAS_BASE_RUL config, proxy.local.json	Irfan Ali
+2026-03-11	Fix: GetCustomerInfo response typo and static Customer userName	Customer/GetCustomerInfo	None	Robin
+2026-03-11	Fix: shipTrackingNo field name (was shiprackingNo typo)	Order/shipment related API	None	Robin
+2026-03-18	Fix: getEligibilityInfo returning "Undefined property: stdClass::$EnrollmentID"	Customer/getEligibilityInfo	Test with CustomerId 2102181	Robin
+2026-03-18	Fix: ticket file upload directory write permission on production	Ticket file upload	Server permissions	Robin
+2026-03-27	Fix: CRM-v1 change customer free plan calling wrong endpoint (refer to CRM-v2)	Customer plan change API	None	Robin
+2026-03-31	Fix API issue; code merged to development branch (Unity staging)	Unspecified API (discussed via call)	Branch: development (Unity staging)	Wajid
+2026-03-31	Add activity array to single-ticket endpoint response	api/tickets/single-ticket/{id}	None	Robin
+2026-04-06	Add createdById optional filter — filters tickets created by logged-in user	api/tickets/getTicketsByStatus	None	Wajid
+2026-04-06	Deprecate agentId filter — use assigneeId instead for assigned tickets	api/tickets/getTicketsByStatus	None	Wajid
+2026-04-07	Fix: staging CRM-v1 running on production API — switch to staging API	CRM-v1 config	None	Robin
+2026-04-07	Add cvv required field when chargeFrom is "profile" in adhoc payNow	api/Customer/adhoc/invoices/payNow	None	Robin
+2026-04-07	Add new created_by_me object in response with own ticket cards; excluded from other groups; same filters apply	api/tickets/getTicketsByStatus	None	Wajid
+2026-04-08	Merge latest production changes (including security) to main-qa branch	All APIs	TE-NG-CRM repo, identity-qa.aqsatel.com	Irfan Ali

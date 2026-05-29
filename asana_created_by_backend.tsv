@@ -1,0 +1,331 @@
+Date	Task	Type	Endpoint/Area	Project	Section	Status	Assignee	Created By	Asana Link
+2025-02-18	Sentry Fixes (Front-end)	Bug Fix		Wildly Important Goals	To do	Open	Rajnish	Rajnish	https://app.asana.com/0/0/1209434779565675
+2025-02-18	Resource permission	Enhancement				Completed	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1209434779565686
+2025-02-18	Customer Dashboard	Other				Completed	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1209434779565687
+2025-02-18	Plan Change issue fixes	Bug Fix				Completed	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1209434779565688
+2025-02-18	Reminder Pop up auto close issue	Bug Fix				Completed	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1209434779565690
+2025-02-18	Customer-dashboard (Breadcrumb design)	Other				Completed	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1209434779565692
+2025-02-18	Fulfillment / Drop-ship order	Other				Completed	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1209434779565696
+2025-02-18	Dynamic login static content	Other				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1209434779565697
+2025-02-18	implement alt text for logo or image dynamically on login page	Other				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1209434780566363
+2025-02-18	logos and login form should be in same alignment	Other				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1209434780566364
+2025-02-27	FRONT-END FIXES	Bug Fix		Wildly Important Goals	In progress	Open	Rajnish	Rajnish	https://app.asana.com/0/0/1209521741470572
+2025-02-27	verify subscription screen functionality	Other				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1209521741470574
+2025-02-27	Customer-Dashboard	Other				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1209521741470577
+2025-02-27	Customer Name font size	Other				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1209521741470578
+2025-02-27	Ticket tab	Other				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1209521741470579
+2025-02-27	Personal Info (More-info screen)	Bug Fix				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1209521741470580
+2025-05-02	advance search api bugs	Bug Fix		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1210142434081109
+2025-05-16	Resource permission issue 	Bug Fix		OSS	Staging	Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210266901321319
+2025-05-24	Implement Free Device Feature 	Enhancement		Wildly Important Goals	To do	Open		Rajnish	https://app.asana.com/0/0/1210370905862677
+2025-05-26	Resource and Permission Mechanism Review	Bug Fix		Wildly Important Goals	Complete	Completed	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1210381885773535
+2025-05-28	Sentry Issue: A lot of errors captured by sentry of unity api projects	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	Rajnish	https://app.asana.com/0/0/1210392638695799
+2025-05-29	Encription implementation on paymnet apis 	Other		Telco Agent	Blocked / On-Hold	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210414019793999
+2025-06-02	api to get Activity log in Order	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1210440292245179
+2025-06-03	Implement Encryption for Plan Change and Data Top-up APIs	Enhancement		OSS	Staging	Open	pravendra.se@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210451399236213
+2025-06-03	Implement Encryption for Plan Change API	Enhancement				Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210451399236215
+2025-06-03	Implement Encryption for Data Top-up API	Other				Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210451412369438
+2025-06-03	Configure S3 for Feedback Image Storage	Other		OSS	Staging	Open	Aabid Bashar	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210451412369440
+2025-06-03	Add TopupTypeCode to GetTopUps API Response	Enhancement	/api/MyAccount/GetTopUps	OSS	Staging	Completed	wajidirshad92@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210451412369444
+2025-06-05	ORDER REVIEW	Other		Wildly Important Goals	To do	Open		Rajnish	https://app.asana.com/0/0/1210468640359492
+2025-06-05	Implement these apis in Order-review	Other	api/orders/getSendlanePostscript			Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1210468640359496
+2025-06-05	Revaluate and  fix all data related verification in different scenarios	Bug Fix				Completed	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1210468642681665
+2025-06-11	EPIC 1: Dashboard Foundation & Core Layout Implementation	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522494863984
+2025-06-11	TICKET 1.1: Dashboard Layout Implementation	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522422164492
+2025-06-11	TICKET 1.2: Sidebar Navigation Component	Other		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522337512075
+2025-06-11	TICKET 1.3: Customer Profile Header Card	Other		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522494748969
+2025-06-11	TICKET 2.1: Personal Information Card	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522424490610
+2025-06-11	TICKET 2.2: Line Information Card	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522342792039
+2025-06-11	TICKET 3.1: Quick Actions Panel Layout	Other		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522423577405
+2025-06-11	TICKET 4.1: Notes Section Layout	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522428197151
+2025-06-11	TICKET 5.1: Tickets Dashboard Layout	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522502056594
+2025-06-11	TICKET 6.1: CustomerProfileService Integration	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210522503684115
+2025-06-23	EPIC 2: System Settings Module Migration & Modernization	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618117904370
+2025-06-23	TICKET 7.1: Settings Layout & Navigation Framework	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618179939204
+2025-06-23	TICKET 7.2: User Management Dashboard	Bug Fix		AI Powered CRM - TIBSS V2	In Review	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618247539314
+2025-06-23	TICKET 7.3: Group Management Interface	Enhancement		AI Powered CRM - TIBSS V2	In Review	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618155604531
+2025-06-23	TICKET 7.4: Configurations Management Interface	Enhancement		AI Powered CRM - TIBSS V2	To Do	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618397753897
+2025-06-23	TICKET 7.5: Plans Management Interface	Enhancement		AI Powered CRM - TIBSS V2	To Do	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618604578048
+2025-06-23	TICKET 7.6: Combo Management Interface	Enhancement		AI Powered CRM - TIBSS V2	In Review	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618524871912
+2025-06-23	TICKET 7.7: Products Management Interface	Other		AI Powered CRM - TIBSS V2	To Do	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618538667371
+2025-06-23	EPIC 3: Telco Ticket Management System	Other		AI Powered CRM - TIBSS V2	Complete	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618646696950
+2025-06-23	Ticket Creation Side Panel UI	Other		AI Powered CRM - TIBSS V2	In Review	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618579018192
+2025-06-23	Ticket Dashboard & Management View	Enhancement		AI Powered CRM - TIBSS V2	In Review	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618692982151
+2025-06-23	Ticket List Filters & Search	Enhancement		AI Powered CRM - TIBSS V2	In Review	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618718850590
+2025-06-23	Sub-Ticket Detail Sidebar	Enhancement		AI Powered CRM - TIBSS V2	In Review	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618786576039
+2025-06-23	EPIC 4: Order Management System Implementation	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618920004807
+2025-06-23	TICKET 8.1: Order Review Dashboard Layout	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618991432286
+2025-06-23	Order Detail Side Panel Implementation	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618991299878
+2025-06-23	TICKET 8.3: Activity Logs & Timeline Interface	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618902748772
+2025-06-23	TICKET 8.4: Order Data Models & API Services	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618993104261
+2025-06-23	TICKET 8.5: Document Upload & Management System	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210618932772082
+2025-06-23	TICKET 8.6: Order Approval Workflow & Status Management	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210619005594179
+2025-06-23	TICKET 5.1: Analytics Reports Dashboard Main Screen	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210619177404133
+2025-06-23	TICKET 5.4: Report Scheduling System	Enhancement		AI Powered CRM - TIBSS V2	To Do	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210619360798958
+2025-06-23	TICKET 5.6: Report Export & Download System	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210619185429902
+2025-06-23	TICKET 5.7: Time-based Filtering & Date Controls	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210619356905947
+2025-06-23	TICKET 5.8: Advanced Report Filtering System	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210619456885463
+2025-06-23	TICKET 5.9: Report Performance & Caching System	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210619364096966
+2025-06-23	EPIC 5: Reports & Analytics System Implementation	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210619252327010
+2025-06-24	non-sync api behaviour	Other		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1210624966200687
+2025-07-02	System setting APIs Fixes	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210687636007295
+2025-07-02	We need Apis for Combo type and  list of Applications 	Other				Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210687636007297
+2025-07-03	Manage resource API to create multiple resources in one cal	Other	/api/system/create-multiple-resources	AI Powered CRM - TIBSS V2	To Do	Completed	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210709950487145
+2025-07-07	Tags Manager api modifications	Other	/api/tickets/createTag	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210732842661862
+2025-07-09	Allocate Esim unauthorized issue 	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Open	ALI Outworker	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210753411863160
+2025-07-09	UI Issues CRM V2	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Open	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210753411863164
+2025-07-09	Table speacing 	Other				Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210753417462180
+2025-07-10	Add master plan Api integration and Api modification 	Enhancement		AI Powered CRM - TIBSS V2	To Do	Open	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210763865272239
+2025-07-11	Feature Request: Add Dashboard Filter by TransactionTypeCode	Bug Fix		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1210774678080653
+2025-07-11	Need to improve this api : /api/subscription/subscriptionsList	Enhancement	/api/subscription/subscriptionsList	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210776764259953
+2025-07-24	Go to Customer dashboard from subscription page 	Other				Completed		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210880661584140
+2025-07-24	profile pop pup UI fix in subscription	Bug Fix				Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210880661584141
+2025-07-24	Subscription detail  modal close functionality 	Other				Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210880661584143
+2025-07-24	Subscription export issue	Bug Fix				Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210880661584144
+2025-07-24	View invoice in new Modal  in Subscription 	Other				Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210880661584145
+2025-07-24	Columns Management Dynmic  Store in local storage 	Other				Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210880661584147
+2025-07-24	Table scroll show on hover 	Other				Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210880661584148
+2025-08-01	billing and  invoice 	Other				Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210953510285425
+2025-08-01	Customer dashboard permisssion and global level permisssion 	Other				Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1210953510285427
+2025-08-05	TA-41 | Vector DB Plan Data Synchronisation - Implement Web hook Integration	Bug Fix		Telco Agent	Backlog	Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210974866543423
+2025-08-05	TA-42 | CRITICAL: Payment Processing Coordination Breakdown in eSIM Activation	Bug Fix		Telco Agent	Code Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210975254544660
+2025-08-05	TA-43 | HIGH: State Synchronisation Issues Between Frontend and Backend	Bug Fix	/api/state_sync.py	Telco Agent	Code Review	Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210975257292873
+2025-08-05	TA-44 | TESTING: Manual Port-In eSIM Activation End-to-End Verification	Bug Fix		Telco Agent	Backlog	Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1210975384218121
+2025-08-12	California Lifeline Registration - Agent-Based Interactive Buyflow	Bug Fix		Telco Agent	In-Progress	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037497120517
+2025-08-12	1. Core Agent Infrastructure Setup	Enhancement				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037377544687
+2025-08-12	2. Database Schema and API Layer	New API				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037377080451
+2025-08-12	3. Service Availability and Personal Information Steps	Enhancement				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037500149092
+2025-08-12	4. Document Upload and Eligibility Programs	Enhancement				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037380790306
+2025-08-12	5. Plan and Device Selection Agents	Enhancement				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037503961121
+2025-08-12	6. Status Monitoring and Denied Application Recovery	Bug Fix				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037503830394
+2025-08-12	7. Resume Functionality and Session Management	Enhancement				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037278407067
+2025-08-12	8. Terms, Conditions and Registration Completion	Other				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037506206874
+2025-08-12	9. Integration Testing and Quality Assurance	Bug Fix				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037279702424
+2025-08-12	10. Documentation and Deployment	Bug Fix				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211037281039858
+2025-08-18	1. Core Agent Infrastructure Setup	Enhancement		Telco Agent	Code Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082604238820
+2025-08-18	2. Database Schema and API Layer	New API		Telco Agent	Blocked / On-Hold	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082604959385
+2025-08-18	3. Service Availability and Personal Information Steps	Enhancement		Telco Agent	In-Progress	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082605787890
+2025-08-18	4. Document Upload and Eligibility Programs	Enhancement		Telco Agent	Backlog	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082461229864
+2025-08-18	5. Plan and Device Selection Agents	Enhancement		Telco Agent	Backlog	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082465456250
+2025-08-18	6. Status Monitoring and Denied Application Recovery	Bug Fix		Telco Agent	Backlog	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082466525977
+2025-08-18	7. Resume Functionality and Session Management	Enhancement		Telco Agent	Backlog	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082466807796
+2025-08-18	8. Terms, Conditions and Registration Completion	Other		Telco Agent	Backlog	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082610606009
+2025-08-18	9. Integration Testing and Quality Assurance	Bug Fix		Telco Agent	Done	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082468944207
+2025-08-18	10. Documentation and Deployment	Bug Fix		Telco Agent	Blocked / On-Hold	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211082610999998
+2025-08-20	Bulk process IN UCL - Processing count and list for Bulk SIM Swap doesn't work	Bug Fix		OSS	Staging	Completed	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1211093813175408
+2025-08-25	Dynamic handling of Has-A associations for multiple companies	Other	/api/CAS/login	Wildly Important Goals	To do	Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1211138486253888
+2025-08-28	Order-Review Improvement: V2	Bug Fix		AI Powered CRM - TIBSS V2	In Progress	Completed	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1211170951538737
+2025-09-03	Account Status Management Modal Integration	Bug Fix		AI Powered CRM - TIBSS V2	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227552230856
+2025-09-03	DMD Check Customer Type Validation	Bug Fix		AI Powered CRM - TIBSS V2	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227833858137
+2025-09-03	Account Status Management Modal Integration	Bug Fix		AI Powered CRM - TIBSS V2	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227577798459
+2025-09-03	Subscription Status Color Coding	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227838837552
+2025-09-03	Customer-Specific Data Filtering	Enhancement		AI Powered CRM - TIBSS V2	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227578863422
+2025-09-03	Visitors Functionality Implementation	Enhancement		AI Powered CRM - TIBSS V2	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227840514026
+2025-09-03	Session Management Fixes	Bug Fix		AI Powered CRM - TIBSS V2	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227841424149
+2025-09-03	Navigation & Routing Improvements	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227842290831
+2025-09-03	Customer Avatar/Initials System	Enhancement		AI Powered CRM - TIBSS V2	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227838488016
+2025-09-03	Alert System with Priority Display	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227697222734
+2025-09-03	API Call Optimization	New API		AI Powered CRM - TIBSS V2	To Do	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211227585213791
+2025-11-04	Global Search Enhancement – Filter Results by Tab, Prioritize Customer-Specific Matches, and Add Match Metadata	Enhancement	/api/orders/globalSearch	Wildly Important Goals	To do	Completed	Robin	Rajnish	https://app.asana.com/0/0/1211839032816810
+2025-11-06	Customer Dashboard Timeline Enhancement	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861231281737
+2025-11-06	Alert & Notification System	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861231442083
+2025-11-06	Plan Change & Equipment Purchase Module	Enhancement		AI Powered CRM - TIBSS V2	In Progress	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861190423798
+2025-11-06	Global Search Implementation	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861190626674
+2025-11-06	Bulk Operations Struture	Other		AI Powered CRM - TIBSS V2	Complete	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861190750478
+2025-11-06	Ticket Management System V2	Enhancement		AI Powered CRM - TIBSS V2	In Progress	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861190886464
+2025-11-06	Feature Services Management	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861190570827
+2025-11-06	UI Component Library	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861107269678
+2025-11-06	Performance Optimization	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861232426791
+2025-11-06	Auto-Renew Payment System	Other		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1211861106967995
+2025-12-02	Implement ad hoc invoice generation in V2	Other		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212201246162096
+2025-12-02	Fix invoice refresh: keep QR visible; refresh invoice component	Bug Fix		AI Powered CRM - TIBSS V2	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212201246162098
+2025-12-02	Fix customer dashboard refresh: refresh active tab	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212201246162104
+2025-12-02	Fix Get Visitor API: remove 'only active'	Bug Fix		AI Powered CRM - TIBSS V2	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212201246162106
+2025-12-02	Fix Renewal Report: expand; sorting	Bug Fix		AI Powered CRM - TIBSS V2	In Review	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212201246162116
+2025-12-02	Test Transactions screen; report issues 	Bug Fix		AI Powered CRM - TIBSS V2	In Review	Open	Nadeem Faisal	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212201246162118
+2025-12-08	Unnecessary Page content moving	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212293127603572
+2025-12-08	API Endpoint for Dashboard Statistics	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212342443363925
+2025-12-08	API for Fetching New Tickets List	Enhancement				Completed	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212342443363928
+2025-12-08	Mobile responsiveness for the Customer Dashboard 	Other		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212342443363931
+2025-12-08	Mobile responsiveness for the Order Review 	Other		AI Powered CRM - TIBSS V2	Complete	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212342443363934
+2025-12-08	New Executive Dashboard Api 	Other		AI Powered CRM - TIBSS V2	To Do	Open	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212342443363946
+2025-12-08	Mobile View Design For Customer Dashboard	Other		AI Powered CRM - TIBSS V2	To Do	Open	Mohammad Sahil	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212342443363949
+2025-12-15	Performance Issue: Slow Response from /api/report/interActiveReport API	Bug Fix	/api/report/interActiveReport			Open	Nadeem Faisal	Rajnish	https://app.asana.com/0/0/1212456451213407
+2025-12-15	Replace Custom tables with newly acceptable Common table grid	Other		AI Powered CRM - TIBSS V2	Complete	Open	Rajnish	Rajnish	https://app.asana.com/0/0/1212456451213409
+2025-12-15	pagination issues 	Bug Fix	api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Rajnish	https://app.asana.com/0/0/1212456451213422
+2025-12-15	Add coulmn hiding and visibility functionality in the common table 	Enhancement				Open	Rajnish	Rajnish	https://app.asana.com/0/0/1212456451213429
+2025-12-16	Enable KPI Card Click-Based Filtering Within Selected Shipment Status	Enhancement	api/orders/shipmentOrders	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1212478242048989
+2025-12-16	Date filter not works in  api/orders/getOrderMetrics	Bug Fix	api/orders/getOrderMetrics			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212478242048998
+2025-12-16	Design common KPI card in which these dynamic values comes from backend 	Other				Open	Mohammad Sahil	Rajnish	https://app.asana.com/0/0/1212478242049006
+2025-12-17	Add date range for each metrics in api/orders/getOrderMetrics 	Enhancement	api/orders/getOrderMetrics			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212498786105910
+2025-12-17	Fix inconsistent KPI attribute mapping in api/orders/getOrderMetrics response	Bug Fix	api/orders/getOrderMetrics.			Open	Robin	Rajnish	https://app.asana.com/0/0/1212498786105914
+2025-12-18	Enhance api/system/getFiles with Date Filter and Search Functionality	Enhancement	api/system/getFiles	AI Powered CRM - TIBSS V2	Complete	Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1212519153621832
+2025-12-18	Add isExport Parameter to api/system/getFiles for Export Functionality	Enhancement	api/system/getFiles			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212519153621836
+2025-12-18	Logout after refresh some time 	Other				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212519187555123
+2025-12-23	Fixes	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Open	Mohammad Sahil	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212569378964277
+2025-12-23	Customer Profile show demo image it should be user profile if exist otherwise show intials	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212569378964286
+2025-12-23	Customer Dashboard	Bug Fix				Open	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564545265192
+2025-12-23	Disturbs User Experience in first look in Subscription-Detail Card	Other				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564545265193
+2025-12-23	Common table row count selection not working in pagination	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212569378964294
+2025-12-23	Misaligned Input fields 	Enhancement				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564545265198
+2025-12-23	Custom table used in Group view actions 	Other		AI Powered CRM - TIBSS V2	Complete	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212569378964305
+2025-12-23	Alignment Issue on Update resource type	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Open	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212549041407930
+2025-12-23	COMMON FIXES	Bug Fix				Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212549041407931
+2025-12-23	Review these apis for editable and non-editable fields 	Enhancement	api/Customer/getMinimalProfileData			Open	ALI Outworker	Rajnish	https://app.asana.com/0/0/1212564545265208
+2025-12-23	unexpection Editing functionality	Enhancement				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564545265210
+2025-12-23	overlaping text	Other				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564545265217
+2025-12-23	refresh button not working and download pdf not working 	Bug Fix				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859428
+2025-12-23	TIMEOUT ISSUE	Bug Fix				Open	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859441
+2025-12-23	Eligibility Information	Other				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859447
+2025-12-23	Dependency logic of customer-dashboard cards and More Information tabs	Other				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859456
+2025-12-23	fix the layout while adding new card details	Bug Fix				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859461
+2025-12-23	Add the missing details in Line information	Enhancement				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859489
+2025-12-23	Maintain Consistent Date format in overall Customer dashboard and More Information Section	Other				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859497
+2025-12-23	change sim issue 	Bug Fix				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859512
+2025-12-23	Add double confirmation message to all POST Apis 	Enhancement				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859515
+2025-12-23	Order History	Other				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859526
+2025-12-23	changing customer status	Other				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212564543859532
+2025-12-24	Alignment issue in setting layout 	Bug Fix				Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212510040570788
+2025-12-26	unnessary Session Warning on login page	Other				Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212591047026399
+2025-12-26	pagination issue	Bug Fix	api/system/agents-list			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212591047026405
+2025-12-26	Add pagination data in api response	Enhancement	api/system/groups-list			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212591047026412
+2025-12-27	Naming convention of API Response	Other	/api/dashboard/executiveDashboard			Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1212598872072554
+2025-12-27	Api error in getEligibilityInfo	Bug Fix	/api/Customer/getEligibilityInfo?CustomerId=112&companyId=UNITYCRM0021&userID=88			Completed	ALI Outworker	Rajnish	https://app.asana.com/0/0/1212598872072562
+2025-12-27	Add total order growth percentage	Enhancement				Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1212598872072565
+2025-12-27	frequency DAILY is not working	Bug Fix				Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1212598872072570
+2025-12-30	Need two varient of cmds ORDERS	Other				Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1212583872104562
+2025-12-31	Add searchTerm	Enhancement	api/orders/review-details			Open	Robin	Rajnish	https://app.asana.com/0/0/1212584698565861
+2026-01-02	ORDER REVIEW	Other		AI Powered CRM - TIBSS V2	Complete	Open	Rajnish	Rajnish	https://app.asana.com/0/0/1212640129205388
+2026-01-05	Review the functioality of filter section	Enhancement		AI Powered CRM - TIBSS V2	Complete	Open	Rajnish	Rajnish	https://app.asana.com/0/0/1212657202237952
+2026-01-05	make order-details in dark mode compatible 	Other		AI Powered CRM - TIBSS V2	Complete	Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1212657202237956
+2026-01-05	Dark mode issue of calender 	Bug Fix				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1212623120490045
+2026-01-05	Schedule Downgrade and plan change issue	Bug Fix				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1212623120490049
+2026-01-05	Dark mode compatibility issues	Bug Fix		AI Powered CRM - TIBSS V2	In Progress	Open	Rajnish	Rajnish	https://app.asana.com/0/0/1212623120490060
+2026-01-05	replace buttons with common components 	Other		AI Powered CRM - TIBSS V2	Complete	Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1212623120490065
+2026-01-06	Api Error in Customer/CustomerStatus	Bug Fix	/api/Customer/CustomerStatus			Completed	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212665307220213
+2026-01-06	Api response modification in Customer/GetPlansDetails	Enhancement				Completed	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212665307220214
+2026-01-06	Badge width issue in enhanced table	Bug Fix				Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212669866318032
+2026-01-06	Icon replace in case of no data in enhanced table	Enhancement				Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212669866318037
+2026-01-09	Customer not found in Customer/adhoc/invoices 	Enhancement	/api/Customer/adhoc/invoices			Completed	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212716428459911
+2026-01-09	More info tab design	Other				Open	Mohammad Sahil	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212716428459915
+2026-01-09	CORS ERROR in https://prepaid.unitywireless.com/generate-link/2108245	Bug Fix				Open	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212716428459918
+2026-01-09	Enhance Authentication	Enhancement				Open	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212718787906444
+2026-01-09	Sidebar Issue	Bug Fix				Completed	Rajnish	Rajnish	https://app.asana.com/0/0/1212718787906445
+2026-01-13	EPIC: Customer Dashboard V2 - Complete Redesign & Mobile Optimization	Enhancement		AI Powered CRM - TIBSS V2	To Do	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212764376529994
+2026-01-13	THEME 3: Invoice & Payment Features	Other		AI Powered CRM - TIBSS V2	To Do	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212764393037846
+2026-01-13	THEME 4: Dashboard Performance & API Optimization	Other		AI Powered CRM - TIBSS V2	To Do	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212764393037848
+2026-01-13	Payment History Tab	Other				Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212768379413514
+2026-01-14	Multiple api call in global search 	Other		AI Powered CRM - TIBSS V2	Complete	Completed	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212783812061073
+2026-01-15	Api missing in mingle production env 	Other	/api/v2/tickets/getTicket			Completed	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212827417069662
+2026-01-16	show current plan also in adhoc invoice	Enhancement		AI Powered CRM - TIBSS V2	Complete	Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212838768063934
+2026-01-16	adhoc-template improvemnts	Enhancement				Open	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1212838768063949
+2026-01-27	Transaction page responsive	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1212971406028158
+2026-01-29	Subscription page mobile responsiveness	Other		AI Powered CRM - TIBSS V2	Complete	Completed	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213016831346320
+2026-02-03	Container scrolling issue 	Bug Fix		AI Powered CRM - TIBSS V2	Complete	Completed	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213055143494361
+2026-02-03	Fix Global Search: decode URL-encoded spaces in search query param	Bug Fix	/api/Customer/search			Open	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213055143494366
+2026-02-03	Invoice Item empty issue in api/transactions/getDetail	Bug Fix	api/transactions/getDetail			Open	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213055143494367
+2026-02-03	Tickets date range api issue 	Bug Fix	api/tickets/getTicketsByStatus			Completed	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213055143494369
+2026-02-04	Manage search api in header with consideration of global search	Other	api/Customer/search'.	AI Powered CRM - TIBSS V2	In Progress	Open	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213111271010989
+2026-02-04	Backend issues	Bug Fix				Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213111271010992
+2026-02-04	Naming convention issues	Bug Fix	api/transactions/getInvoicePaymentsStatusCount			Open	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213111271010996
+2026-02-04	missing response in api/transactions/list	Enhancement	api/transactions/list			Open	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213111271011004
+2026-02-05	api/Customer/getActivityInfo	Other	api/Customer/getActivityInfo			Completed	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213134539224722
+2026-02-09	Refinement of Order Analytics and Filtering	Enhancement	api/orders/shipmentOrders	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213189056406302
+2026-02-09	Bug: Total Count Mismatch (Summary vs. List API)	Bug Fix				Open	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213189056406309
+2026-02-09	Frontend Encryption Key Exposure in Client App – Authentication Flow Is Not Secure	Bug Fix		Wildly Important Goals	To do	Open	Nadeem Faisal	Rajnish	https://app.asana.com/0/0/1213202347353128
+2026-02-10	Customer ID missing in Login API response	Bug Fix	/api/Authorization/authUserLogin	Wildly Important Goals	To do	Open	Robin	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213159938429921
+2026-02-10	Data Mismatch: Prepaid SIM Card Count vs. Shipment Orders List	Bug Fix				Open	wajidirshad92@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213212660847091
+2026-02-10	Incorrect error message shown on “tabs” click	Bug Fix				Open	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213159938429926
+2026-02-11	Follow-up task - Mobile responsiveness for the Order Review	Bug Fix				Completed	sahil_salim	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213166260144614
+2026-02-16	Create /logout API for system security	Other		AI Powered CRM - TIBSS V2	To Do	Open	Robin	Rajnish	https://app.asana.com/0/0/1213295589077354
+2026-02-17	Secure Refresh Token Handling in Laravel Backend	Enhancement				Completed	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213309499410391
+2026-02-20	Sidebar in mobile scrolling issue 	Bug Fix				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213363051099878
+2026-02-20	Date range filter does not return data for same start and end date	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Open	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213329306393253
+2026-02-24	Update Frontend Login Logic to Handle New API Response Structure in v1 and v2	New API		AI Powered CRM - TIBSS V2	To Do	Open	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213418527408457
+2026-02-24	API Enhancement Request – Support Icon Upload for Resources	Enhancement				Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213418535119047
+2026-03-06	Company Switch issue 	Bug Fix		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213538930828906
+2026-03-06	Replace Legacy Table with Common TanStack Table in Search Result Component	Enhancement		Ui UX Review	To Do 	Open	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213538930828915
+2026-03-06	Tab should refresh the data	Other				Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213538930828931
+2026-03-06	Filter Dark mode issue 	Bug Fix		Ui UX Review	To Do 	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213516158848708
+2026-03-06	Skeleton loader not working in case of filter selection	Bug Fix				Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213516158848713
+2026-03-06	Table header row gap issue 	Bug Fix		Ui UX Review	To Do 	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213516158848720
+2026-03-06	Tickets issues	Bug Fix		Ui UX Review	In Review	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213516158848724
+2026-03-06	Background remove from main ticket continer	Other				Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213516158848728
+2026-03-06	filter Before element dark mode , and filters btn figma match	Enhancement				Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213516158848729
+2026-03-06	Dark mode issue in texteditor	Bug Fix				Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213516158848737
+2026-03-06	Bulk Process issues	Bug Fix		Ui UX Review	To Do 	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199791087
+2026-03-06	Handlepinned api resolve but loader still visible its shuld hide when calling resource-permission api 	Other				Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856464
+2026-03-06	Payment integration ui design in buyflow	Other		Wildly Important Goals	To do	Open	Mohammad Sahil	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856467
+2026-03-06	Download icon background issue	Bug Fix				Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856472
+2026-03-06	Bulk detail modal issue	Bug Fix				Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856478
+2026-03-06	Check all export btn in every module fix it if find any issues	Bug Fix		Ui UX Review	To Do 	Open	Rajnish	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856480
+2026-03-06	Dropship order issues	Bug Fix		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856497
+2026-03-06	Bydefault select approved order in dropship order table	Other				Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856500
+2026-03-06	Customer information on hover or click not visible refer figma 	Other				Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856508
+2026-03-06	Upload modal alignmnet and dark mode issue	Bug Fix				Open		aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856519
+2026-03-06	Porting/Out ui issues	Bug Fix		Ui UX Review	To Do 	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856525
+2026-03-06	Subscription issues	Bug Fix		Ui UX Review	To Do 	Open	mihir.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213535199856534
+2026-03-09	Global search issue -- Fix Header Search Input Width Shrinking When Common Detail Modal Is Used	Bug Fix		Ui UX Review	To Do 	Open	Rajnish	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213593985047539
+2026-03-10	Api response typo err and Customer userName static	Other		Ui UX Review	To Do 	Completed	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213601595074886
+2026-03-10	Standardize Date Format Across Application	Enhancement		Ui UX Review	To Do 	Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1213603513511369
+2026-03-10	Update Dashboard Activity to Show Customer Name and Add Profile Redirection	Enhancement		Ui UX Review	To Do 	Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1213603513511371
+2026-03-10	Update Label from "FILES" to "Files"	Bug Fix		Ui UX Review	To Do 	Completed	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1213603513511377
+2026-03-10	Fix Vertical Scrollbar Behavior in Common Table to Prevent UI Shift	Bug Fix		Ui UX Review	To Do 	Open	Rajnish	Rajnish	https://app.asana.com/0/0/1213603513511379
+2026-03-10	Create seperate module for Adhoc-invoice	Other		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1213603513511385
+2026-03-10	Review and Standardize Invoice Template Download Formatting	Other		Ui UX Review	To Do 	Open	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1213603452954685
+2026-03-10	Activity api response update need to add the customer details in response 	Enhancement	api/Customer/getActivityInfo	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213601595074892
+2026-03-10	Implement Permission-Based Access for Date of Birth and SSN in Personal Information	Enhancement		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1213603452954695
+2026-03-10	Settings module backend issues 	Bug Fix		Wildly Important Goals	To do	Open	Robin	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213587423534993
+2026-03-10	Send Username & Password Generate Link to User	Other				Open	ALI Outworker	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213587423534995
+2026-03-10	Review Order Review Page UI and Google Maps Integration	Bug Fix		Ui UX Review	To Do 	Open	Rajnish	Rajnish	https://app.asana.com/0/0/1213603452954710
+2026-03-10	Fix Inconsistent Record Count in Customer Search APIs	Bug Fix	api/Customer/search	Wildly Important Goals	To do	Open	pravendra.se@gmail.com	Rajnish	https://app.asana.com/0/0/1213603452954716
+2026-03-11	Settings fixes	Bug Fix		Ui UX Review	To Do 	Open	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213612654493328
+2026-03-11	Show appliactions in badge users list table 	Other				Open	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213612654493334
+2026-03-11	wholesale-providers api 404	Other				Completed	pravendra.se@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213612654493339
+2026-03-11	DisplayPrice Format Inconsistent in API Response	Other				Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213612654493343
+2026-03-11	Improve Validation Messages in Add Combo Form	Enhancement				Open	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213612829514120
+2026-03-11	Enable Cell Click Interaction in Data Table	Other				Open	mihir.outworktech@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213612829514128
+2026-03-12	Fix Activities button active color in dark mode (Customer Dashboard)	Bug Fix		Ui UX Review	In Review	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637735956252
+2026-03-12	Correct Activities (Notes) data and optimize loading (Customer Dashboard)	Other		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637752186063
+2026-03-12	Fix Pending Applications count changing on page load (Landing Screen)	Bug Fix		Ui UX Review	To Do 	Open	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637632324292
+2026-03-12	Implement permission-based ticket filters (Tickets Module)	Enhancement		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637736105515
+2026-03-12	Fix assignee filter options not loading (Tickets Module)	Bug Fix		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637699733728
+2026-03-12	Add 'All' option in assignee filter (permission based)	Enhancement		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213652371557466
+2026-03-12	Add 'Add Ticket' option in first column instead of 'No Tickets' (Tickets Module)	Enhancement		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637699894801
+2026-03-12	Fix column sequence and date format in Add Ticket (Tickets Module)	Bug Fix		Ui UX Review	In Review	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637699716320
+2026-03-12	Fix description editor color palette position (Tickets Module)	Bug Fix		Ui UX Review	To Do 	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637879931900
+2026-03-12	Add divider for subtasks (Tickets Module)	Enhancement		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637752389657
+2026-03-12	Update status dropdown data in Add Ticket (Tickets Module)	Enhancement		Ui UX Review	To Do 	Completed	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637751969204
+2026-03-12	Add discard option in Add Ticket form (Tickets Module)	Enhancement		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637736197612
+2026-03-12	Verify activity list dynamic data (Tickets Module)	Other		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213637736081946
+2026-03-12	Trim long ticket type labels (Tickets Module)	Other		Ui UX Review	To Do 	Open	aadil.outworktech@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213652384785506
+2026-03-13	Implement Global File Upload Manager with Background Upload Support	Enhancement		AI Powered CRM - TIBSS V2	To Do	Open	mihir.outworktech@gmail.com	Rajnish	https://app.asana.com/0/0/1213641413597936
+2026-03-13	Bulk process export api 404	Other	/api/bulk-operations/export?operationCode=BULK_SIM_SWAP&page=1&pageSize=10&searc	Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213643628612215
+2026-03-16	Abort or cancel api	Other				Open	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1213697841837170
+2026-03-16	upload apis upadtion	Other				Open	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1213697841837171
+2026-03-19	Port-in , port out date filter not working 	Bug Fix	/api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213737121501328
+2026-03-19	Return created by Name 	Other	/api/system/getStagingRecords/4332?			Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213737121501333
+2026-03-23	Fix and Standardize orderActivityLogTimeline API Response for User-Friendly Activity Logs	Bug Fix	api/orders/orderActivityLogTimeline	AI Powered CRM - TIBSS V2	To Do	Open	Robin	Rajnish	https://app.asana.com/0/0/1213780843460802
+2026-03-25	Interactive Report API Always Pending (497_REPORT)	Bug Fix	/api/report/interActiveReport	Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213808322635328
+2026-03-31	Ticket System - Backend Issues 	Bug Fix		Ui UX Review	To Do 	Open	Robin	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213886571079460
+2026-04-01	Fix Search Filter Issue manage user and manage agent 	Bug Fix				Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213896507303311
+2026-04-02	User Status Not Updating in View API	Enhancement	/api/unity/update-user/1710050			Completed	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213911253566318
+2026-04-04	Mismatch Between tickets/analytics Count and getTicket API Response	Bug Fix	api/v2/tickets/analytics	AI Powered CRM - TIBSS V2	To Do	Open	Robin	Rajnish	https://app.asana.com/0/0/1213945980386969
+2026-04-04	Mismatch in Order Counts Between status-counts and review-details APIs + per_page Not Working	Bug Fix	api/orders/status-counts	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1213947388651407
+2026-04-06	Add an new column for Created by me in ticket system 	Enhancement	/api/tickets/getTicketsByStatus	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213947467214338
+2026-04-06	Update the logic for api/system/agents-list-no-page to send only active agent list 	Enhancement	api/system/agents-list-no-page	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213947467214344
+2026-04-06	Getting unauthorised error in api/Customer/CheckCustomerDMD 	Bug Fix	api/Customer/CheckCustomerDMD	AI Powered CRM - TIBSS V2	To Do	Open	ALI Outworker	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1213947467214349
+2026-04-06	upload attachment api issue (scenario based failure-> in some cases when png uploaded , it failed)	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Open	Robin	Rajnish	https://app.asana.com/0/0/1213946119507629
+2026-04-06	Currently, export functionality across multiple report APIs supports CSV format only.	Enhancement	api/report/renewalCustomers	AI Powered CRM - TIBSS V2	To Do	Open	ALI Outworker	Rajnish	https://app.asana.com/0/0/1213946119507631
+2026-04-06	The requirement is to enhance the backend export capability to support multiple formats (CSV, XLSX, PDF) using a common and scalable approach.	Enhancement		AI Powered CRM - TIBSS V2	To Do	Open		Rajnish	https://app.asana.com/0/0/1213946119507633
+2026-04-06	Search filter is not work 	Enhancement	/api/Pre-paid/GetPrePaidPlans?			Open	pravendra.se@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213947556293098
+2026-04-07	Add combo 	Enhancement				Open	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213947556293103
+2026-04-07	Group not returning in Group List API 	Bug Fix				Open	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213947556293109
+2026-04-07	Make Combo Management Type dynamic (API integration - V2)	Other		Ui UX Review	Backlog	Open	Nadeem Faisal	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213942766931014
+2026-04-08	Mange agent  data not updated 	Enhancement	/api/system/update-agent/38			Open	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213983396420506
+2026-04-09	Open issues - 8 Apr 2026	Bug Fix		Ui UX Review	To Do 	Open		mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213983396420512
+2026-04-09	Slug validation & unique slug suggestion API required for Group creation	Enhancement				Open	wajidirshad92@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213983561929198
+2026-04-09	Verify Combo Management / Master Plan – Payload, Fields & API Integration	Enhancement				Open	pravendra.se@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213983561929205
+2026-04-09	API Required for Showing Plan Activities (Master Plan)	Enhancement				Open	pravendra.se@gmail.com	mihir.outworktech@gmail.com	https://app.asana.com/0/0/1213983561929215
+2026-04-10	Mismatch in Renewal Counts Between renewal/summary and renewalCustomers APIs	Bug Fix	api/subscription/renewal/summary	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1214023977684185
+2026-04-13	Toal amount and item amount mismatch 	Other	api/transactions/viewInvoice/17905	OSS	Staging	Completed	wajidirshad92@gmail.com	aadil.outworktech@gmail.com	https://app.asana.com/0/0/1214037067393652

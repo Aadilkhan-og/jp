@@ -1,0 +1,465 @@
+Date	Task	Type	Endpoint/Area	Project	Section	Status	Assignee	Asana Link
+2024-08-29	Adhoc Invoice for Equipment Purchase	Other				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1208184408815667
+2025-01-30	Track Visitor and Active Viewer Details on Customer Account	Enhancement				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209277809399694
+2025-01-30	Create API Endpoint for Adding Order Tags	New API	/api/orders/{orderId}/tags	Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209286178639873
+2025-01-30	Create API Endpoint for Adding Customer Device Tags	New API	/api/customers/{customerId}/device-tags	Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209286178639879
+2025-02-01	Fix Invoice Discrepancies and Standardize Invoice Structure	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1209296697823157
+2025-02-04	Ticket System	Enhancement		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209319349709930
+2025-02-11	Mismatch in Payment amount and invoice item amount	Other		OSS	In-Progress	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150898
+2025-02-11	Customer Subscription	Enhancement		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124155800
+2025-02-11	5. Security Enhancements	Enhancement		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124151944
+2025-02-11	Review-All Orders	Other		OSS	Complete	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124160381
+2025-02-11	6. Testing & QA	Other		OSS	Ready	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124151945
+2025-02-11	Payment Time line Api  Dyn	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150899
+2025-02-11	LIst of notification  filter s Api	Enhancement		OSS	In-Progress	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381123630943
+2025-02-11	Implement Centralized User Signup and Login System	Other		OSS	In-Review	Open	ALI Outworker	https://app.asana.com/0/0/1209381124156989
+2025-02-11	7. Documentation & Deployment	Bug Fix		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124151946
+2025-02-11	Wrap table columns in ticket table	Other		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124150677
+2025-02-11	Get Ticket By ID: Single-ticket 1	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150814
+2025-02-11	Fulfillment: Order Staging	Bug Fix		OSS	In-Review	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124156990
+2025-02-11	API Response Time Enhancement	Enhancement		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154704
+2025-02-11	Create Subscription From Transaction ID	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124159306
+2025-02-11	notification fixes	Bug Fix		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381123630944
+2025-02-11	Get Ticket By ID: Single-ticket 2	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150815
+2025-02-11	API for search result storage	Enhancement		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124154499
+2025-02-11	Invoice PDF	Enhancement		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155803
+2025-02-11	Dark/Light and Other Modes Configuration	Enhancement	/api/crm/colors	OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154705
+2025-02-11	Ticket System:	Enhancement	/api/tickets/get-tickets	OSS	Complete	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124159307
+2025-02-11	Tagging and Priority of Tickets	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150816
+2025-02-11	resources permission return blank []	Enhancement	/api/system/resource-permission-detail?companyId=UNITYCRM0021&userID=176&resourc	OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124154587
+2025-02-11	Implement User Login Session Monitoring in Identity Server	Other		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124155805
+2025-02-11	Create API Endpoints to Manage Services and Jobs	New API	/api/services/status	OSS	In-Review	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154708
+2025-02-11	manage-api.aqsatel.com/api/unity/viewAccountDetail/224?companyId=UNITYCRM0021&userID=176	Other	/api/unity/viewAccountDetail/224?companyId=UNITYCRM0021&userID=176	OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124154588
+2025-02-11	Bulk Process api Binding	Other	/api/report/handlePinnedItems	OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124150765
+2025-02-11	Graphs not updating	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381123630946
+2025-02-11	Search Terms: getTicketsByStatus	Enhancement		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150818
+2025-02-11	manage-api.aqsatel.com/api/unity/update-user/176	Enhancement	/api/unity/update-user/176	OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124154589
+2025-02-11	CWE-862, CWE-306: IDOR Exposing PII in User Profiles	Bug Fix	/api/unity/viewAccountDetail/4297?companyId=UNITYCRM0021&userID=4297	OSS	Deploy	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124156996
+2025-02-11	add items in enrollement api response	Enhancement		OSS	Complete	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150766
+2025-02-11	CORS VALIDATION LIST: GET ALLOWED LIST FROM DB	Other		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124155807
+2025-02-11	Sub-tickets and counts (linked-tickets)	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150819
+2025-02-11	Unexpected Token Acceptance Between Different API	Bug Fix		OSS	Ready	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124155808
+2025-02-11	Order Cancellation & Restoration	Other		OSS	Deploy	Open	ALI Outworker	https://app.asana.com/0/0/1209381124157061
+2025-02-11	cards stats api	Other		OSS	Complete	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150767
+2025-02-11	Bulk process api modification	Other	/api/system/resource-permission-detail?companyId=UNITYCRM0021&userID=176&resourc	OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124154591
+2025-02-11	Auth net report	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154711
+2025-02-11	Linked Ticket Issue	Bug Fix		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150820
+2025-02-11	Dynamic Link Payment Issue	Bug Fix		OSS	Complete	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124159313
+2025-02-11	CWE-862, CWE-306: IDOR Leading to PII and Credentials Leak	Bug Fix	/api/system/agents-list-no-page?companyId=UNITYCRM0021is	OSS	Deploy	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124157062
+2025-02-11	order timeline api	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150768
+2025-02-11	Order Count - Equipment Purchase	Bug Fix	api/analytics/ordersCountByType	OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124153245
+2025-02-11	Allow GET and POST on api/downgrade-jobs/getPlanScheduler	Other	api/downgrade-jobs/getPlanScheduler	OSS	Complete	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124159314
+2025-02-11	Single Ticket (Get a Ticket by ID)	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150821
+2025-02-11	Dynamic Link Payment on Same Day	Other		OSS	Deploy	Open	ALI Outworker	https://app.asana.com/0/0/1209381124157063
+2025-02-11	Confirm attribute values to pass when creating label	Enhancement	/api/models/weight/	OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124153398
+2025-02-11	Top-Up Payments	Other		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381123630951
+2025-02-11	Refund order api	Other		OSS	In-Progress	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150769
+2025-02-11	Overall Balance API	Other	/api/overall-balance	OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124150684
+2025-02-11	 Restore a cancelled order	Other	/api/restore/customer/order	OSS	Deploy	Open	ALI Outworker	https://app.asana.com/0/0/1209381124157064
+2025-02-11	API for Marking Notifications as Read	Enhancement		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124151958
+2025-02-11	Ticket Activity Log	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150822
+2025-02-11	API Request and Response Design for Monthly Profits	Other	/api/monthly-profits	OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124150717
+2025-02-11	Endpoint Update	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152148
+2025-02-11	Cancel An order api	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150770
+2025-02-11	Payment Success Email sent multiple times	Other		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124155763
+2025-02-11	Implement Job for Order Cancellation After 30 Days of Non-Activation and Endpoint for Reset	Enhancement		OSS	Deploy	Open	ALI Outworker	https://app.asana.com/0/0/1209381124157065
+2025-02-11	Implement CRUD Endpoints for Device Make and Model with Combo Creation/Update	Enhancement		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124155813
+2025-02-11	Enhance Email Template Flexibility with Dynamic Variable Passing	Enhancement		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154596
+2025-02-11	Notification Types with Redirected Page URL	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124151959
+2025-02-11	Add Customer status in suibscription list & Download subscription	Enhancement		OSS	Complete	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155814
+2025-02-11	Export all orders	Other		OSS	Complete	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150771
+2025-02-11	Date timezone mismatch in api and response and DB record	Other		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155765
+2025-02-11	Addressing Non-Real-Time getNotificationList API	Enhancement		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124151960
+2025-02-11	Include Order Tags Array in Order-Related Endpoints	Bug Fix	/api/orders?tags=Urgent,Delayed	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124153403
+2025-02-11	Update Columns to Default shipmentOrder Type	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150772
+2025-02-11	Customer current planId is not avalialable in getPrepaidPlans() API	Other		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124155766
+2025-02-11	All Read Endpoint	Other		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124151961
+2025-02-11	TRANSFER-OUT	Bug Fix		OSS	Cancelled	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150826
+2025-02-11	We are encountering a error when attempting to update the column for the second time.	Bug Fix		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150773
+2025-02-11	Enhance Bulk SIM Swap Feature to Support eSIM Swap	Bug Fix		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154601
+2025-02-11	CSV Download Staging record based on status	Other	api/system/getStagingRecords	OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150827
+2025-02-11	Api for add comment on order timeline	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150774
+2025-02-11	Get Tickets: Assignee Name	Other	/api/tickets/getTicketsByStatus	OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155819
+2025-02-11	CSV Download Processing record based on status	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150828
+2025-02-11	Sentry: Unity Backend	Other		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124150775
+2025-02-11	Customer/GetPortIns?companyId=UNITYCRM0021&userID=176&search=&perPage=50&page=1	Enhancement		OSS	In-Review	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154515
+2025-02-11	Account Status change Reason: CSR dropdown	Enhancement		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154606
+2025-02-11	Sentry: Mingle Backend	Other		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124150776
+2025-02-11	Customer/GetAllPortOuts?companyId=UNITYCRM0021&userID=176&perPage=50&page=1	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154516
+2025-02-11	Subscription Wrong Amount	Bug Fix	/api/transactions/viewInvoice/2399	OSS	In-Progress	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124153408
+2025-02-11	Shipment Status and Account Status Not Updated After Upload to Shipstation	Bug Fix		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155855
+2025-02-11	Suspend all declined customers for 30 days.	Other		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124150831
+2025-02-11	manage-api.aqsatel.com/api/unity/update-user/224	Enhancement	/api/unity/update-user/224	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154517
+2025-02-11	Payment Status	Other		OSS	Done	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381123630962
+2025-02-11	Children resource permission issue	Bug Fix		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154518
+2025-02-11	Order source and currency	Enhancement		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381123630963
+2025-02-11	Develop API to Return Payable Amount for Subscription Renewal	Other		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124155857
+2025-02-11	optimize response time in "api/report/interActiveReport" API	Bug Fix	api/report/interActiveReport"	OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155776
+2025-02-11	Add color codes in backend tables	Enhancement		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124151917
+2025-02-11	Enable Login via Username and Password or MDN and Password	Enhancement	/api/Authorization/authUserLogin	OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155858
+2025-02-11	Broadcast Notification Improvement	Enhancement		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124153411
+2025-02-11	Add searchTerm for filteration in "api/subscription/getTransactionsByStatus"	Enhancement	api/subscription/getTransactionsByStatus"	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150731
+2025-02-11	Customer Line Status Report	Enhancement		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124155778
+2025-02-11	Tickets	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124159332
+2025-02-11	Authentication & Authorization Improvement	Bug Fix		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124153413
+2025-02-11	Api response time optimisation	Other		OSS	Cancelled	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155779
+2025-02-11	Dashboard Activity issue	Bug Fix		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154553
+2025-02-11	Add Note Type	Bug Fix	/api/note/add-note-type	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124153261
+2025-02-11	Job: SaveOrdersInShipment	Bug Fix		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150782
+2025-02-11	Device Order in Buyflow: Test	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154681
+2025-02-11	Need Adjustment in globalSearch API	Other		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154554
+2025-02-11	Subscription filters (monthly, quarterly, etc.)	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155781
+2025-02-11	Ticket Status	Enhancement	/api/tickets/update/3	OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155862
+2025-02-11	Order Cancellation	Enhancement		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124152007
+2025-02-11	Awaiting shipment tab is not accurate	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381123630968
+2025-02-11	CustomerController	Other		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124150783
+2025-02-11	Invoice PDF: UNITY	Bug Fix		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155782
+2025-02-11	TicketsByStatus Bug Fix and Modification	Bug Fix		OSS	Complete	Open	ALI Outworker	https://app.asana.com/0/0/1209381124157092
+2025-02-11	Subscription List	Bug Fix	api/subscription/subscriptionsList	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124157129
+2025-02-11	Add customerId attribute in each record return by getSentEmails api	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150744
+2025-02-11	Bulk Process: File Process Script	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124160363
+2025-02-11	Advanced Search Issue	Bug Fix		OSS	Complete	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124157134
+2025-02-11	Group Tickets: Backend	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150751
+2025-02-11	Implement Circuit Breaker for 3rd-Party System Failures	Enhancement		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154687
+2025-02-11	Billing Cycle Change	Bug Fix		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124154691
+2025-02-11	Add features into Buyflow	Enhancement	api/Customer/GetDeviceCombos	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154693
+2025-02-11	Activity Log: Orders	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381123630972
+2025-02-11	Activity Log: Subscription	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150653
+2025-02-11	Send login credential email to all the active customers	Other		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124150660
+2025-02-11	High Usage Email: Bulk Process	New API	/api/Customer/bulk-email-upload)	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150670
+2025-02-11	Customer Activity Log Date/Time Conflicts	Other		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124153417
+2025-02-11	CAS Login or Connectivity Improvement	Enhancement		OSS	Ready	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124153419
+2025-02-11	Meeting Discussion - 2024-12-27	Bug Fix		OSS	In-Review	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124153422
+2025-02-11	Subscription customer info	Bug Fix	/api/subscription/subscriptionsLis	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124153423
+2025-02-11	Unified API for Invoice Management	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154496
+2025-02-11	Activation Report	Other		OSS	Cancelled	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124153342
+2025-02-11	Customer Line status	Other		OSS	Cancelled	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124153344
+2025-02-11	Research and Planning for SSO	Other		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124151939
+2025-02-11	1. Design Authentication Server	Other		OSS	Ready	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124151940
+2025-02-11	3. Backend Integration (Laravel)	Other		OSS	Ready	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124151942
+2025-02-11	4. Database Management	Other		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124151943
+2025-02-11	Subscriber ID: Advanced Search Query Param	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152029
+2025-02-11	Refresh Token Expiry	Other		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124150879
+2025-02-11	Session Timeout	Other		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124150880
+2025-02-11	Download CSV Customization	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152033
+2025-02-11	Generate Invoice for transactions	Other		OSS	In-Review	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150885
+2025-02-11	On-demand (adhoc) Invoice generation	Bug Fix		OSS	Ready	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124150886
+2025-02-11	New Invoice Logic	Other		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124150887
+2025-02-11	Invoice Items amount add from backend	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150888
+2025-02-11	Activation Report	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152038
+2025-02-11	Payment Link Add Email Send	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150889
+2025-02-11	Based on ACP Activation Date	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152039
+2025-02-11	Filter option list api for payment status , delivery method , card brand (visa ,mastercard etc)	Enhancement		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150891
+2025-02-11	Based on ACP Order Approval Date	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152040
+2025-02-11	add filter in list  date and time , amount ,status,payment method , searchterm	Enhancement		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150892
+2025-02-11	Column list get api	Other		OSS	Done	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150893
+2025-02-11	Inventory Report	Enhancement		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152041
+2025-02-11	Column rearrange api	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150894
+2025-02-11	Export table data api	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150895
+2025-02-11	Add Search Filter	Enhancement	/api/product/getProductCombo	OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154556
+2025-02-11	Send receipt api	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150896
+2025-02-11	manage-api.aqsatel.com/api/unity/viewAccountDetail/1	Other	/api/unity/viewAccountDetail/1	OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154557
+2025-02-11	Add  image , Name in invoive_items array	Enhancement	/api/transactions/getDetail?companyId=UNITYCRM0021&userID=176&paymentId=359	OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150897
+2025-02-11	Update Agent info API	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154558
+2025-02-11	Token Expiry: Mingle	Other		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124154559
+2025-02-11	Roles and Permission - Security vulnerability	Enhancement		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124155786
+2025-02-11	Subscription: Payment Profile	Bug Fix		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124154561
+2025-02-11	Renew Subscription Issue	Bug Fix		OSS	In-Review	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155789
+2025-02-11	Transaction List	Bug Fix		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155791
+2025-02-11	Validity Period: Top-ups	Enhancement		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155792
+2025-02-11	Customer Account Status	Enhancement		OSS	Cancelled	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124153351
+2025-02-11	api/system/agents-list	Bug Fix	api/system/agents-list	OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124154569
+2025-02-11	Adhoc Invoice	Enhancement		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124155798
+2025-02-11	Order Fulfillment: Partial Complete	Bug Fix		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155799
+2025-02-11	while entering extra dot "." it shows error at the first attempt	Bug Fix		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154574
+2025-02-11	List down tickets closed in last 15 days only	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124154577
+2025-02-11	Vulnerabilities on outworktechinc/TIBSS-OSS-API	Other	API/security/dependabot	OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124154580
+2025-02-11	3	Bug Fix	API/src/vendor/nesbot/carbon/src/Carbon/Traits/Creator.php(713):	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150786
+2025-02-11	Pagination: Combo Items List	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150788
+2025-02-11	Laravel Log: Exception 1	Bug Fix	API/src/vendor/laravel/framework/src/Illuminate/Database/Connection.php(580):	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150789
+2025-02-11	Laravel Log: Exception 2	Bug Fix	API/src/vendor/laravel/framework/src/Illuminate/Database/Connection.php(605):	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150790
+2025-02-11	Laravel Log: Exception 3	Other	API/src/vendor/laravel/framework/src/Illuminate/Database/Connection.php(580):	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150791
+2025-02-11	Laravel Log: Exception 4	Bug Fix	API/src/app/Jobs/PlanRenew.php(93):	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150792
+2025-02-11	Home screen APIs	Other		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150793
+2025-02-11	1. api/system/resource-permission-detail	Other	api/system/resource-permission-detail	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150794
+2025-02-11	2. api/analytics/getTicketStatsByAgent	Other	api/analytics/getTicketStatsByAgent	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150795
+2025-02-11	3. api/get-carousel-updates	Enhancement	api/get-carousel-updates	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150796
+2025-02-11	4. api/unity/viewAccountDetail	Other	api/unity/viewAccountDetail	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150797
+2025-02-11	Add notes & activity log in customer account	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152053
+2025-02-11	5. api/Customer/getActivityInfo	Other	api/Customer/getActivityInfo	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150798
+2025-02-11	6.  api/Pre-paid/NotificationList	Other	api/Pre-paid/NotificationList	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150799
+2025-02-11	https://manage-api.aqsatel.com/api/orders/shipmentOrders?companyId=UNITYCRM0021&userID=176&per_page=50&page=3&searchTerm=prepaid&orderBy=asc	Other	/api/orders/shipmentOrders?companyId=UNITYCRM0021&userID=176&per_page=50&page=3&	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150802
+2025-02-11	Last view and pinning api	Other		OSS	Done	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150809
+2025-02-11	Ticket System: Subtask Handling	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124150812
+2025-02-11	Detail Endpoint	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152069
+2025-02-11	Dropship: GET Enrollment Records	Other	/api/orders/enrollments	OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155867
+2025-02-11	SIM Swap	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152072
+2025-02-11	Payment and Transaction history	Other		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124155870
+2025-02-11	Batch Report	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152077
+2025-02-11	2. Generate QR Code	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152081
+2025-02-11	4. Ensure the route /prepaid.minglemobile.com/generate-link/{CustomerID} remains functional for generating dynamic links.	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152013
+2025-02-11	5. Redirect all other routes (that lead to buyflow forms) to minglemobile.com.	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152014
+2025-02-11	Order Type And Account Status	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152018
+2025-02-11	Additional Endpoint to get Advanced Search Count.	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152020
+2025-02-11	Advanced Search Result	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152024
+2025-02-11	Update Layout and Redirect Routes for TIBSS-OSS-MINGLE to Match Mingle Mobile Website	Enhancement		OSS	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124157140
+2025-02-11	Notification: Tickets	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124157148
+2025-02-11	Notes & Events	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124157150
+2025-02-11	Advanced Search	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124157153
+2025-02-11	3. Save QR Code Image	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152082
+2025-02-11	Order Fulfillment: Equipment Purchases	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124157155
+2025-02-11	4. Send Email to Customer	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152083
+2025-02-11	Update queries on Review and Dropship landing page	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124157156
+2025-02-11	Backend Endpoints	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152087
+2025-02-11	Subscription Details	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152098
+2025-02-11	Edit Subscription	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152099
+2025-02-11	Update payment details	Enhancement	/api/subscription/{id}/edit	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152106
+2025-02-11	Bulk Process: Process File Service	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124158257
+2025-02-11	Batch Report: Transfer-Out	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124158261
+2025-02-11	Delete APIs: Manage Combos	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124158264
+2025-02-11	eSim Activation	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124158265
+2025-02-11	Automated Recurring Billing	Enhancement	/api/reference/features/recurring-billing.html	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124158269
+2025-02-11	Notifications: Customer Activated	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152117
+2025-02-11	Ticket List By Status	Other	/api/tickets/get-tickets?companyId=UNITYCRM0021&userID=1&per_page=10&StatusID%5B	OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152121
+2025-02-11	Download Tickets and Download Report	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152123
+2025-02-11	Ticket Status	Enhancement		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152124
+2025-02-11	Ticket List - Sorting	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152129
+2025-02-11	Ticket: Email Notification	Other		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152132
+2025-02-11	Delete Combos	New API		OSS	Complete	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124152133
+2025-02-11	Subscriptions Automation	Other		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124156902
+2025-02-11	Billing and Invoice	Enhancement		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209381124156912
+2025-02-11	api to generate adhoc invoice for eqipments, plan change, plan renewal and custom	Enhancement		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124156918
+2025-02-11	Billing and Renewal Date Discrepancy	Bug Fix		OSS	In-Progress	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124156920
+2025-02-11	Inventory Management System	Other		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124156921
+2025-02-11	Subscription Restoration - Bulk Process	Bug Fix		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124156922
+2025-02-11	Global search filter api	Enhancement		OSS	In-Progress	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124156925
+2025-02-11	Subscription Process Re-design	Enhancement		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124156926
+2025-02-11	Customer Replication	Enhancement		OSS	In-Progress	Open	ALI Outworker	https://app.asana.com/0/0/1209381124156929
+2025-02-11	Combine Customer notes and Customer Events Endpoints	Other		OSS	Done	Open	ALI Outworker	https://app.asana.com/0/0/1209381124156970
+2025-02-11	Host Header Poisoning	Bug Fix		OSS	Done	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124156972
+2025-02-11	Authentication Bypass via Response Manipulation	Bug Fix		OSS	Done	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124156973
+2025-02-11	CWE-287: Authentication Bypass via Response Manipulation	Bug Fix		OSS	Done	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124156974
+2025-02-11	Dynamic Link: Payment Screen enhancement	Enhancement		OSS	Done	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124156979
+2025-02-11	IDOR Leading to PII and Credentials Leak	Bug Fix	/api/system/agents-list-no-page?companyId=UNITYCRM0021	OSS	In-Review	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124156983
+2025-02-11	IDOR Exposing PII in User Profiles	Bug Fix	/api/unity/viewAccountDetail/4297?companyId=UNITYCRM0021&userID=4297	OSS	In-Review	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209381124156984
+2025-02-11	Missing Brute Force Protection	Bug Fix		OSS	In-Review	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124156985
+2025-02-11	Cross-origin resource sharing: arbitrary origin trusted	Bug Fix		OSS	In-Review	Completed	ALI Outworker	https://app.asana.com/0/0/1209381124156986
+2025-02-24	Invoicing, Payments & Renewal Optimization	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1209480923058521
+2025-02-24	Identify & List Down Recent Issues	Bug Fix				Open	ALI Outworker	https://app.asana.com/0/0/1209480923058523
+2025-02-24	Root Cause Analysis (RCA) for Each Issue	Bug Fix				Open	ALI Outworker	https://app.asana.com/0/0/1209480923058524
+2025-02-24	Centralized Payment Handling Based on Invoice	Other				Open	ALI Outworker	https://app.asana.com/0/0/1209480923058525
+2025-02-24	Alignment of Dynamic Link & Ad-Hoc Payments	Enhancement				Open	ALI Outworker	https://app.asana.com/0/0/1209480923058526
+2025-02-24	Bulk Process for Issue Resolution	Bug Fix				Open	ALI Outworker	https://app.asana.com/0/0/1209480923058527
+2025-03-06	Backend Update: Port-In and Port-Out	Enhancement				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209588507881232
+2025-03-06	Magic Login Link	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209588645438456
+2025-03-11	Fix Discrepancy Between Invoice and Payment Amount from Shopify Subscription	Bug Fix		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1209636378916092
+2025-03-11	Implementation Steps	Bug Fix				Open	ALI Outworker	https://app.asana.com/0/0/1209636378916094
+2025-03-13	Subscription ID in Top-Up PO	Other		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209657369907637
+2025-03-21	Customer Support	Bug Fix				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209757965788779
+2025-03-22	Enhance PO Logs & Merge into Customer Notes for Unified Activity Tracking	Enhancement		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209757345883460
+2025-03-22	Enhance PO Logs & Merge into Customer Notes for Unified Activity Tracking	Enhancement		Wildly Important Goals	To do	Completed	ALI Outworker	https://app.asana.com/0/0/1209759190609137
+2025-03-26	Sentry to Asana Ticket Handler	Bug Fix		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209786642967064
+2025-03-26	Order Logs	Other		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209794184752357
+2025-04-04	Proactive Customer Issue Detection	Bug Fix	/api/customer/issues	Wildly Important Goals	In progress	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1209897938851463
+2025-04-16	System Integrity & Outage Monitor (SIOM)	Bug Fix		OSS	Ready	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210005558027329
+2025-04-21	Checklist Items	Bug Fix				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210038436584825
+2025-04-22	CRM Call Disposition Webhook Integration	Bug Fix	/api/3cx/call-disposition).	Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210049966689232
+2025-05-02	advance search api bugs	Bug Fix		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210142434081109
+2025-05-16	Resource permission issue 	Bug Fix		OSS	Staging	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210266901321319
+2025-05-20	ShipStation API Key Rotation	Enhancement		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210331096442342
+2025-05-24	Fix Customer Line Status Report Discrepancies	Bug Fix		OSS	Ready	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210371069590362
+2025-05-24	Phase 2 — Expand Equipment Ordering as Standalone Sidebar Module	Other				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210371069590367
+2025-05-24	Performance Optimization – Order Review APIs & Background Submission Services	Enhancement		OSS	Ready	Open	ALI Outworker	https://app.asana.com/0/0/1210371069590375
+2025-05-27	Enhance Checklist API Responses with Title and Description from california_checklist Table	Enhancement		Wildly Important Goals	Complete	Completed	ALI Outworker	https://app.asana.com/0/0/1210385002066085
+2025-05-28	Sentry Issue: A lot of errors captured by sentry of unity api projects	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210392638695799
+2025-05-29	Separate Endpoint for Payment and Create Customer	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210414417175564
+2025-05-30	Immediate Plan Change Issue	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210426291599447
+2025-05-30	Account Restoration/Submission	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210426291599452
+2025-06-02	api to get Activity log in Order	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210440292245179
+2025-06-02	Activity Log Improvement	Enhancement				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210443691549973
+2025-06-03	Add TopupTypeCode to GetTopUps API Response	Enhancement	/api/MyAccount/GetTopUps	OSS	Staging	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210451412369444
+2025-06-05	Enhance Order Review Module – Manual Status Update & Automated Order Cancellation	Enhancement		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210465434760921
+2025-06-09	Dropship: Investigate and Resolve Latency in Order Upload to ShipStation	Enhancement		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210501603110160
+2025-06-09	Display Device Info on Customer Dashboard	Enhancement		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210501603110161
+2025-06-09	Set Account Identifier for SIM Only vs SIM + Device Accounts	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210501603110162
+2025-06-09	Capture and Display IMEI Attached to ICCID	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210501603110164
+2025-06-09	Segment and Tag Device as Benefit, Ordered, or ICCID-Attached	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210501603110165
+2025-06-09	Rotate Existing ShipStation API Keys Securely	Enhancement		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210501603110166
+2025-06-15	PO: New PO for every transaction	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210550729407823
+2025-06-17	Develop Transfer-Out Report Aggregation Service	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575412325882
+2025-06-17	Create Transfer-Out Report View in Admin Panel	Enhancement		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575412325883
+2025-06-17	Add Resume Enrollment Button with Link to Exception Form	Enhancement		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575412325884
+2025-06-17	Implement SMS and Email Trigger for Reconnect Offer	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575412325885
+2025-06-17	Webhook & API Integration	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575557738742
+2025-06-17	Draft High-Level Architecture	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575557738732
+2025-06-17	Add Custom Back-Half Support	Bug Fix		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575557738734
+2025-06-17	Rate Limiting & Spam Protection	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575557988155
+2025-06-17	Expose REST API Endpoints	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575557738736
+2025-06-17	SSO & SAML Support	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210575557988156
+2025-06-19	Implement Reconnect Alert System in Customer Dashboard	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210594377094428
+2025-06-19	Implement Lock-In Logic for Freeze Errors (24 Hours)	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210594377094430
+2025-06-19	Handle Distinct Lock Durations Upon Confirmation	Enhancement		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210594377094431
+2025-06-19	Handle 'Customer Already Exists' with Account Restoration Option	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210594377094432
+2025-06-19	Implement Validation to Detect BQP and Subscriber Conflict	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210594377094433
+2025-06-19	Test Error Triggers and Alerts for Reconnect and Freeze	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210594377094434
+2025-06-19	Create Transfer-Out Report with Reconnect Tracking	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210594377094435
+2025-06-19	Enable Reconnect Email/SMS Trigger from Transfer-Out Report	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210594377094436
+2025-06-23	Implement Optional SIM Type Checklist (Physical SIM vs eSIM Preference)	Enhancement		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1210617762494978
+2025-06-24	non-sync api behaviour	Other		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210624966200687
+2025-07-02	System setting APIs Fixes	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210687636007295
+2025-07-02	We need Apis for Combo type and  list of Applications 	Other				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210687636007297
+2025-07-02	Credit Card: Primary Secondary	Bug Fix		Wildly Important Goals, AI Powered CRM - TIBSS V2	Staging, Backlog	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210690013334960
+2025-07-02	Resource: Array object V2	Other		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210690013334964
+2025-07-07	Order Status: Reconnect Module	Enhancement		Wildly Important Goals	To do	Completed	ALI Outworker	https://app.asana.com/0/0/1210727658176763
+2025-07-07	Tags Manager api modifications	Other	/api/tickets/createTag	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210732842661862
+2025-07-08	Resolve Payment Data Vulnerability in SaveDeviceCombos API	Bug Fix	/api/Customer/SaveDeviceCombos	Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210744033540802
+2025-07-08	20-days deactivation? Are we also deactivating the accounts that has been already activated? Were we not supposed to only cancel the pending order and change account status to Deactivated for orders older than 20-days (sys_param)	Enhancement		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210744033540807
+2025-07-09	More Endpoints Veulnerabilities	Enhancement	api/Customer/AddCustomerTopUp			Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210744033540811
+2025-07-09	Allocate Esim unauthorized issue 	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Open	ALI Outworker	https://app.asana.com/0/0/1210753411863160
+2025-07-10	Slow DB Queries	Other		Wildly Important Goals	To do	Open	Robin	https://app.asana.com/0/0/1210765056299561
+2025-07-10	Authentication	Other				Open	Robin	https://app.asana.com/0/0/1210765056299563
+2025-07-10	Get Activity and Notes	Bug Fix				Open	Robin	https://app.asana.com/0/0/1210765056299569
+2025-07-10	Get Activity Info	Bug Fix				Open	Robin	https://app.asana.com/0/0/1210765056299575
+2025-07-11	Feature Request: Add Dashboard Filter by TransactionTypeCode	Bug Fix		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210774678080653
+2025-07-11	Need to improve this api : /api/subscription/subscriptionsList	Enhancement	/api/subscription/subscriptionsList	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210776764259953
+2025-07-23	Inventory Integration to Existing System 	Other		OSS	Staging	Open	ALI Outworker	https://app.asana.com/0/0/1210869140817827
+2025-08-06	Order Mismatch: Dropship	Other		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1210987862732711
+2025-08-07	La Migration	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1211000893663004
+2025-08-20	Implement basic tenant registry API (create/read/update)	Enhancement		Wildly Important Goals	To do	Completed	ALI Outworker	https://app.asana.com/0/0/1211098191656017
+2025-09-17	Prevent Duplicate SimSwap Tickets and Multiple SIM Shipments	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1211378630861680
+2025-10-31	Change Free Plan Bug/Error	Bug Fix		OSS	Staging	Completed	Robin	https://app.asana.com/0/0/1211807123081208
+2025-11-04	Global Search Enhancement – Filter Results by Tab, Prioritize Customer-Specific Matches, and Add Match Metadata	Enhancement	/api/orders/globalSearch	Wildly Important Goals	To do	Completed	Robin	https://app.asana.com/0/0/1211839032816810
+2025-11-14	Implement Equipment Purchase API Endpoint (Shopify Integration)	New API		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1211950324270756
+2025-12-08	API Endpoint for Dashboard Statistics	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	Robin	https://app.asana.com/0/0/1212342443363925
+2025-12-08	API for Fetching New Tickets List	Enhancement				Completed	Robin	https://app.asana.com/0/0/1212342443363928
+2025-12-08	New Executive Dashboard Api 	Other		AI Powered CRM - TIBSS V2	To Do	Open	ALI Outworker	https://app.asana.com/0/0/1212342443363946
+2025-12-15	pagination issues 	Bug Fix	api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	https://app.asana.com/0/0/1212456451213422
+2025-12-16	Enable KPI Card Click-Based Filtering Within Selected Shipment Status	Enhancement	api/orders/shipmentOrders	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212478242048989
+2025-12-16	Date filter not works in  api/orders/getOrderMetrics	Bug Fix	api/orders/getOrderMetrics			Completed	Robin	https://app.asana.com/0/0/1212478242048998
+2025-12-17	Add date range for each metrics in api/orders/getOrderMetrics 	Enhancement	api/orders/getOrderMetrics			Completed	Robin	https://app.asana.com/0/0/1212498786105910
+2025-12-17	Fix inconsistent KPI attribute mapping in api/orders/getOrderMetrics response	Bug Fix	api/orders/getOrderMetrics.			Open	Robin	https://app.asana.com/0/0/1212498786105914
+2025-12-18	Add isExport Parameter to api/system/getFiles for Export Functionality	Enhancement	api/system/getFiles			Completed	Robin	https://app.asana.com/0/0/1212519153621836
+2025-12-18	Return Activity IDs, PO ID, Invoice ID, Transaction ID etc on every notes and activity	Other				Open	ALI Outworker	https://app.asana.com/0/0/1212494884235285
+2025-12-23	Review these apis for editable and non-editable fields 	Enhancement	api/Customer/getMinimalProfileData			Open	ALI Outworker	https://app.asana.com/0/0/1212564545265208
+2025-12-26	pagination issue	Bug Fix	api/system/agents-list			Completed	Robin	https://app.asana.com/0/0/1212591047026405
+2025-12-26	Add pagination data in api response	Enhancement	api/system/groups-list			Completed	Robin	https://app.asana.com/0/0/1212591047026412
+2025-12-27	Naming convention of API Response	Other	/api/dashboard/executiveDashboard			Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212598872072554
+2025-12-27	Api error in getEligibilityInfo	Bug Fix	/api/Customer/getEligibilityInfo?CustomerId=112&companyId=UNITYCRM0021&userID=88			Completed	ALI Outworker	https://app.asana.com/0/0/1212598872072562
+2025-12-27	Add total order growth percentage	Enhancement				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212598872072565
+2025-12-27	frequency DAILY is not working	Bug Fix				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212598872072570
+2025-12-30	Need two varient of cmds ORDERS	Other				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212583872104562
+2025-12-31	Add searchTerm	Enhancement	api/orders/review-details			Open	Robin	https://app.asana.com/0/0/1212584698565861
+2026-01-02	EDGE-PAYMENT — Tenant-Aware Conversion	Other		Wildly Important Goals	In progress	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212640109639565
+2026-01-02	Tenant Context Enforcement for Payments (Builder)	Other				Open	ALI Outworker	https://app.asana.com/0/0/1212640109639567
+2026-01-02	Tenant-Scoped Gateway Configuration Model (Builder)	Enhancement				Open	ALI Outworker	https://app.asana.com/0/0/1212640109639568
+2026-01-02	Gateway Routing & Selection Logic (Builder)	Enhancement				Open	ALI Outworker	https://app.asana.com/0/0/1212640109639569
+2026-01-02	Data Isolation & Ledger Separation (Builder)	Other				Open	ALI Outworker	https://app.asana.com/0/0/1212640109639570
+2026-01-02	Webhook Tenant Resolution Strategy (Builder)	Other				Open	ALI Outworker	https://app.asana.com/0/0/1212640109639571
+2026-01-06	Api Error in Customer/CustomerStatus	Bug Fix	/api/Customer/CustomerStatus			Completed	Robin	https://app.asana.com/0/0/1212665307220213
+2026-01-06	Api response modification in Customer/GetPlansDetails	Enhancement				Completed	Robin	https://app.asana.com/0/0/1212665307220214
+2026-01-09	Customer not found in Customer/adhoc/invoices 	Enhancement	/api/Customer/adhoc/invoices			Completed	ALI Outworker	https://app.asana.com/0/0/1212716428459911
+2026-01-09	CORS ERROR in https://prepaid.unitywireless.com/generate-link/2108245	Bug Fix				Open	ALI Outworker	https://app.asana.com/0/0/1212716428459918
+2026-01-13	Multi Gateway payment  implementation	Other				Completed	Robin	https://app.asana.com/0/0/1212770023084252
+2026-01-13	EDGE-ORDER	Enhancement		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212770024320840
+2026-01-13	Make Orders Tenant Aware	Other				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212770024320842
+2026-01-13	EDGE-BILLING	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212778172545756
+2026-01-13	EDGE-INVOICE	Enhancement		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212778172545765
+2026-01-13	EDGE-SUBSCRIPTION	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1212769401070945
+2026-01-15	Api missing in mingle production env 	Other	/api/v2/tickets/getTicket			Completed	Robin	https://app.asana.com/0/0/1212827417069662
+2026-01-16	EDGE-CORE: Tenant Aware 	Enhancement		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1212830864799245
+2026-02-03	Fix Global Search: decode URL-encoded spaces in search query param	Bug Fix	/api/Customer/search			Open	Robin	https://app.asana.com/0/0/1213055143494366
+2026-02-03	Invoice Item empty issue in api/transactions/getDetail	Bug Fix	api/transactions/getDetail			Open	ALI Outworker	https://app.asana.com/0/0/1213055143494367
+2026-02-03	Tickets date range api issue 	Bug Fix	api/tickets/getTicketsByStatus			Completed	ALI Outworker	https://app.asana.com/0/0/1213055143494369
+2026-02-04	Naming convention issues	Bug Fix	api/transactions/getInvoicePaymentsStatusCount			Open	ALI Outworker	https://app.asana.com/0/0/1213111271010996
+2026-02-04	missing response in api/transactions/list	Enhancement	api/transactions/list			Open	ALI Outworker	https://app.asana.com/0/0/1213111271011004
+2026-02-05	api/Customer/getActivityInfo	Other	api/Customer/getActivityInfo			Completed	Robin	https://app.asana.com/0/0/1213134539224722
+2026-02-09	Refinement of Order Analytics and Filtering	Enhancement	api/orders/shipmentOrders	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213189056406302
+2026-02-09	Bug: Total Count Mismatch (Summary vs. List API)	Bug Fix				Open	ALI Outworker	https://app.asana.com/0/0/1213189056406309
+2026-02-10	Customer ID missing in Login API response	Bug Fix	/api/Authorization/authUserLogin	Wildly Important Goals	To do	Open	Robin	https://app.asana.com/0/0/1213159938429921
+2026-02-10	Data Mismatch: Prepaid SIM Card Count vs. Shipment Orders List	Bug Fix				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213212660847091
+2026-02-10	Incorrect error message shown on “tabs” click	Bug Fix				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213159938429926
+2026-02-12	API Fix	Bug Fix				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213247086208144
+2026-02-12	Order Count Incorrect	Enhancement				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213247394999854
+2026-02-15	Penetration Test Remediation Program	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213284536758382
+2026-02-15	Harden Authorization & Access Controls	Other				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213284536758394
+2026-02-15	Secure CORS & Browser Security Headers	Other				Open	ALI Outworker	https://app.asana.com/0/0/1213284544212567
+2026-02-15	WPT-006: Protect File Download Endpoint	Other				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213284544212565
+2026-02-15	WPT-005: Remove reCAPTCHA Secret from Client	Other				Completed	ALI Outworker	https://app.asana.com/0/0/1213284536758386
+2026-02-15	WPT-028: Replace Stripe Test Key in Production	Enhancement				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213284536758387
+2026-02-15	WPT-007: Remove Wildcard CORS on Login	Other				Completed	ALI Outworker	https://app.asana.com/0/0/1213284544212568
+2026-02-15	WPT-013: Secure Refresh Token Handling	Bug Fix				Completed	ALI Outworker	https://app.asana.com/0/0/1213284536758388
+2026-02-15	WPT-009: Restrict Insecure CORS Domain	Other				Completed	ALI Outworker	https://app.asana.com/0/0/1213284544212569
+2026-02-15	WPT-016: Prevent Host Header Poisoning	Enhancement				Completed	ALI Outworker	https://app.asana.com/0/0/1213284544212570
+2026-02-15	WPT-010: Implement JWT Revocation on Logout	Enhancement				Open	ALI Outworker	https://app.asana.com/0/0/1213284536758391
+2026-02-15	WPT-027: Add Audience Claim to JWT	Enhancement				Completed	ALI Outworker	https://app.asana.com/0/0/1213284536758393
+2026-02-15	Conduct Post-Remediation Validation & Re-Test	Bug Fix				Open	ALI Outworker	https://app.asana.com/0/0/1213284544212587
+2026-02-15	WPT-015: Sanitize CSV Uploads	Bug Fix				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213284544212573
+2026-02-16	Create /logout API for system security	Other		AI Powered CRM - TIBSS V2	To Do	Open	Robin	https://app.asana.com/0/0/1213295589077354
+2026-02-17	Secure Refresh Token Handling in Laravel Backend	Enhancement				Completed	ALI Outworker	https://app.asana.com/0/0/1213309499410391
+2026-02-19	PREPAID BUYFLOW - The Workflows	Enhancement		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213362345798685
+2026-02-20	Date range filter does not return data for same start and end date	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Open	Robin	https://app.asana.com/0/0/1213329306393253
+2026-02-21	ValidateCustomerByRequest	Other				Open	ALI Outworker	https://app.asana.com/0/0/1213383905483900
+2026-02-23	WPT-010: Implement JWT Revocation on Logout	Other				Completed	ALI Outworker	https://app.asana.com/0/0/1213409322928819
+2026-02-24	API Enhancement Request – Support Icon Upload for Resources	Enhancement				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213418535119047
+2026-02-27	ECT-002: EDGE PAYMENT	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213469236618403
+2026-02-27	ECT-003: EDGE ORDER	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213469236618408
+2026-02-27	ECT-004: EDGE SUBSCRIPTION	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213469236618410
+2026-02-27	ECT-005: EDGE INVOICE	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213469236618412
+2026-02-27	ECT-009: EDGE PAYMENT	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213469236618420
+2026-02-27	ECT-014: EDGE TICKET	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213469236618432
+2026-03-10	Api response typo err and Customer userName static	Other		Ui UX Review	To Do 	Completed	ALI Outworker	https://app.asana.com/0/0/1213601595074886
+2026-03-10	Activity api response update need to add the customer details in response 	Enhancement	api/Customer/getActivityInfo	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	https://app.asana.com/0/0/1213601595074892
+2026-03-10	Settings module backend issues 	Bug Fix		Wildly Important Goals	To do	Open	Robin	https://app.asana.com/0/0/1213587423534993
+2026-03-10	Send Username & Password Generate Link to User	Other				Open	ALI Outworker	https://app.asana.com/0/0/1213587423534995
+2026-03-11	DisplayPrice Format Inconsistent in API Response	Other				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213612654493343
+2026-03-12	Fix Pending Applications count changing on page load (Landing Screen)	Bug Fix		Ui UX Review	To Do 	Open	Robin	https://app.asana.com/0/0/1213637632324292
+2026-03-13	File Download, Export, Import Secured by Auth/Token  or Access Key	Enhancement				Completed	ALI Outworker	https://app.asana.com/0/0/1213644822372733
+2026-03-13	Braintree Gateway SDK v3 Implementation	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213644822372735
+2026-03-13	Buyflow SDK v3 implementation	Enhancement				Completed	ALI Outworker	https://app.asana.com/0/0/1213644822372738
+2026-03-13	API Required for Historical User List of Customer Visitors	Other		AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213645830767683
+2026-03-13	Bulk process export api 404	Other	/api/bulk-operations/export?operationCode=BULK_SIM_SWAP&page=1&pageSize=10&searc	Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213643628612215
+2026-03-13	Backend Grouping for Customer Activities and Notes	Enhancement		Ui UX Review	To Do 	Open	ALI Outworker	https://app.asana.com/0/0/1213645830767689
+2026-03-13	Rearrange and update the title of tickets 	Enhancement				Completed	Robin	https://app.asana.com/0/0/1213645830767693
+2026-03-14	CORS error in https://prepaid.unitywireless.com/generate-link/112	Bug Fix		Ui UX Review	 🏁 Complete	Completed	Robin	https://app.asana.com/0/0/1213650617032726
+2026-03-16	tokenrefresh Api error 	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Open	ALI Outworker	https://app.asana.com/0/0/1213697795252974
+2026-03-16	Implement SSN/DOB masking w/ permissioned View; ensure backend supports full values	Other	/api/Customer/getCustomerPersonalInfo	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	https://app.asana.com/0/0/1213697795252978
+2026-03-16	Abort or cancel api	Other				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213697841837170
+2026-03-16	upload apis upadtion	Other				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213697841837171
+2026-03-19	Port-in , port out date filter not working 	Bug Fix	/api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213737121501328
+2026-03-19	Return created by Name 	Other	/api/system/getStagingRecords/4332?			Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213737121501333
+2026-03-23	Fix and Standardize orderActivityLogTimeline API Response for User-Friendly Activity Logs	Bug Fix	api/orders/orderActivityLogTimeline	AI Powered CRM - TIBSS V2	To Do	Open	Robin	https://app.asana.com/0/0/1213780843460802
+2026-03-25	Interactive Report API Always Pending (497_REPORT)	Bug Fix	/api/report/interActiveReport	Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213808322635328
+2026-03-25	Payment/Subscription Gateway Clone from Unity - Legacy	Enhancement				Open	Robin	https://app.asana.com/0/0/1213811864458168
+2026-03-26	PO Account Suspension Missed	Enhancement		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213825623109538
+2026-03-27	Account Reconnection for Prepaid Customers	Other		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213837421585142
+2026-03-30	PO Activities Grouping	Enhancement		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213864708863342
+2026-03-30	Topup Activity	Other				Open	ALI Outworker	https://app.asana.com/0/0/1213864708863344
+2026-03-30	Tenant Specific	Other				Open	ALI Outworker	https://app.asana.com/0/0/1213864708863352
+2026-03-30	Payment methods & gateways	Other				Open	ALI Outworker	https://app.asana.com/0/0/1213864708863359
+2026-03-30	Dynamic Link: Address Update Availability	Enhancement		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213871222173986
+2026-03-31	Ticket System - Backend Issues 	Bug Fix		Ui UX Review	To Do 	Open	Robin	https://app.asana.com/0/0/1213886571079460
+2026-04-01	Fix Search Filter Issue manage user and manage agent 	Bug Fix				Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213896507303311
+2026-04-02	User Status Not Updating in View API	Enhancement	/api/unity/update-user/1710050			Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213911253566318
+2026-04-04	Mismatch Between tickets/analytics Count and getTicket API Response	Bug Fix	api/v2/tickets/analytics	AI Powered CRM - TIBSS V2	To Do	Open	Robin	https://app.asana.com/0/0/1213945980386969
+2026-04-04	Mismatch in Order Counts Between status-counts and review-details APIs + per_page Not Working	Bug Fix	api/orders/status-counts	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213947388651407
+2026-04-06	Add an new column for Created by me in ticket system 	Enhancement	/api/tickets/getTicketsByStatus	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213947467214338
+2026-04-06	Update the logic for api/system/agents-list-no-page to send only active agent list 	Enhancement	api/system/agents-list-no-page	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213947467214344
+2026-04-06	Getting unauthorised error in api/Customer/CheckCustomerDMD 	Bug Fix	api/Customer/CheckCustomerDMD	AI Powered CRM - TIBSS V2	To Do	Open	ALI Outworker	https://app.asana.com/0/0/1213947467214349
+2026-04-06	upload attachment api issue (scenario based failure-> in some cases when png uploaded , it failed)	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Open	Robin	https://app.asana.com/0/0/1213946119507629
+2026-04-06	Currently, export functionality across multiple report APIs supports CSV format only.	Enhancement	api/report/renewalCustomers	AI Powered CRM - TIBSS V2	To Do	Open	ALI Outworker	https://app.asana.com/0/0/1213946119507631
+2026-04-07	Add combo 	Enhancement				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213947556293103
+2026-04-07	Group not returning in Group List API 	Bug Fix				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213947556293109
+2026-04-07	Subscription/Payment Gateway Migration Issues	Bug Fix		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213971719215394
+2026-04-07	Dynamic Payment Link Issue	Bug Fix				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213971719215398
+2026-04-07	Webhook Reliability	Bug Fix				Open	Robin	https://app.asana.com/0/0/1213971719215400
+2026-04-07	Renewal & Suspension Processing	Enhancement				Open	ALI Outworker	https://app.asana.com/0/0/1213971719215402
+2026-04-07	Subscription Reconciliation (Gateway vs System)	Other				Open	ALI Outworker	https://app.asana.com/0/0/1213971719215404
+2026-04-07	Payment/Txn Verification System Needs Improvements	Enhancement		Wildly Important Goals	To do	Open	ALI Outworker	https://app.asana.com/0/0/1213971719215408
+2026-04-07	Environment Variables Access by Config-Service	Enhancement				Open	ALI Outworker	https://app.asana.com/0/0/1213971719215412
+2026-04-08	Mange agent  data not updated 	Enhancement	/api/system/update-agent/38			Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213983396420506
+2026-04-09	Slug validation & unique slug suggestion API required for Group creation	Enhancement				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1213983561929198
+2026-04-09	Mismatch Subscription COUNT at ADN(AuthorizeDotNet) Gateway	Other		Wildly Important Goals	To do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1214014630504642
+2026-04-10	Mismatch in Renewal Counts Between renewal/summary and renewalCustomers APIs	Bug Fix	api/subscription/renewal/summary	AI Powered CRM - TIBSS V2	To Do	Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1214023977684185
+2026-04-10	Public Accessible GET URL Should be TenantAware	Other				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1214024033756227
+2026-04-10	Export Files and Responses should have Tenant Info	Other				Open	wajidirshad92@gmail.com	https://app.asana.com/0/0/1214024033756228
+2026-04-13	Toal amount and item amount mismatch 	Other	api/transactions/viewInvoice/17905	OSS	Staging	Completed	wajidirshad92@gmail.com	https://app.asana.com/0/0/1214037067393652

@@ -70,18 +70,22 @@ def discover_jobs(
         keyword = search.get("keyword", "Software Engineer")
         location = search.get("location", "Remote")
         results_wanted = search.get("results", 25)
+        country = search.get("country", None)
 
         logger.info(f"Searching: '{keyword}' in '{location}' ({results_wanted} results)")
 
         try:
-            jobs_df = scrape_jobs(
-                site_name=site_names,
-                search_term=keyword,
-                location=location,
-                results_wanted=results_wanted,
-                hours_old=hours_old,
-                country_indeed="USA",
-            )
+            scrape_kwargs = {
+                "site_name": site_names,
+                "search_term": keyword,
+                "location": location,
+                "results_wanted": results_wanted,
+                "hours_old": hours_old,
+            }
+            if country:
+                scrape_kwargs["country_indeed"] = country
+
+            jobs_df = scrape_jobs(**scrape_kwargs)
 
             for _, row in jobs_df.iterrows():
                 url = str(row.get("job_url", ""))

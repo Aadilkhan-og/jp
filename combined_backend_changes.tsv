@@ -1,0 +1,83 @@
+Date	Task/Change	Type	Endpoint	Project	Section	Status	Assignee	Created By	Source	Dependency	Asana Link
+2025-02-12	Implement AES-128-CBC encryption (Laravel-compatible) for card fields using key with HMAC-SHA256 MAC	Other	All card payment APIs			From Slack	Irfan Ali		Slack DM	Backend encrypt/decrypt helpers	
+2025-03-19	Shared cardAuthorization validation rules (cardNumber, expirationDate, cardCode, nameOnCard, cardZipCode, cardBillingAddress, cardState, cardCity)	Enhancement	cardAuthorization			From Slack	Robin		Slack DM	None	
+2025-04-02	BuyFlow/CreateCustomer validation errors — card fields and billingAddress fields must match expected format	Bug Fix	BuyFlow/CreateCustomer			From Slack	Irfan Ali		Slack DM	Encryption required for card fields	
+2025-05-02	advance search api bugs	Bug Fix		Wildly Important Goals	To do	Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1210142434081109
+2025-05-16	Resource permission issue 	Bug Fix		OSS	Staging	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1210266901321319
+2025-06-02	Shared getActivityInfo validation rules: reportType (Customer/User), CustomerId, NoteTypeID, logType array (activity/note/ticketLog/poLog), range filter	Enhancement	Customer/getActivityInfo	AI Powered CRM - TIBSS V2		From Slack	Irfan Ali	Aadil Khan	Slack DM	None	https://app.asana.com/0/0/1213601595074892
+2025-06-03	Add TopupTypeCode field to response (keep existing TopupTypeID)	Enhancement	api/MyAccount/GetTopUps	OSS		From Slack	Wajid	Aadil Khan	Slack DM	Also apply to Mingle staging	https://app.asana.com/0/0/1210451412369444
+2025-06-19	Shared ticket create validation: Title, CustomerId, AssignmentType, CreatedBy required	Other	tickets/create	AI Powered CRM - TIBSS V2		From Slack	Robin	Mihir Gupta	Slack DM	None	https://app.asana.com/0/0/1210732842661862
+2025-06-19	Shared ticket update validation: AssignmentType, UpdatedBy required; add-ticket-comment: CommentText, IsInternalNote, CreatedBy	Enhancement	tickets/update, add-ticket-comment			From Slack	Robin		Slack DM	None	
+2025-06-24	non-sync api behaviour	Other		Wildly Important Goals	To do	Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1210624966200687
+2025-07-02	System setting APIs Fixes	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1210687636007295
+2025-07-02	We need Apis for Combo type and  list of Applications 	Other				Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1210687636007297
+2025-07-11	Feature Request: Add Dashboard Filter by TransactionTypeCode	Bug Fix		Wildly Important Goals	To do	Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1210774678080653
+2025-07-11	Need to improve this api : /api/subscription/subscriptionsList	Enhancement	/api/subscription/subscriptionsList	AI Powered CRM - TIBSS V2	To Do	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1210776764259953
+2025-08-06	Build custom payment nonce — save encrypted card details (cardNumber, cardCode, expirationDate) using backend encrypt/decrypt helpers	Other	Payment nonce / card storage APIs			From Slack	Wajid		Slack DM	Backend encrypt/decrypt helpers from userOnboarding module	
+2025-09-04	Fix customerID filter not working in ticket list API	Bug Fix	Ticket list API			From Slack	Wajid		Slack DM	None	
+2025-10-08	Add navicon property (company-specific logo) to company API response	Enhancement	Company info API			From Slack	Irfan Ali		Slack DM	None	
+2025-10-08	Fix: Ombee logo missing in API response	Bug Fix	Company info API			From Slack	Irfan Ali		Slack DM	None	
+2025-10-15	Shared createCustomerSession endpoint for Stripe checkout sessions with companyId + origin payload	Other	stripe/createCustomerSession			From Slack	Robin		Slack DM	None	
+2025-10-16	Fix: 403 Access Denied on agents-list-no-page and viewAccountDetail endpoints (user permission issue)	Bug Fix	system/agents-list-no-page, unity/viewAccountDetail	AI Powered CRM - TIBSS V2		From Slack	Irfan Ali	Aadil Khan	Slack DM	User permissions	https://app.asana.com/0/0/1213947467214344
+2025-10-17	Add customerId field to createCheckoutSession payload for charging existing customers instantly	Enhancement	createCheckoutSession			From Slack	Robin		Slack DM	None	
+2025-10-18	Fix: SaveDeviceCombos was calling /createCheckoutSession instead of /createCustomerSession	Bug Fix	Customer/SaveDeviceCombos			From Slack	Robin		Slack DM	stripe/createCustomerSession	
+2025-10-18	Fix: staging CRM pointing to production login API — change from identity.aqsatel.com to identity-stg.aqsatel.com	Bug Fix	CAS/login			From Slack	Robin		Slack DM	None	
+2025-10-22	Add gatewayId field to getAuthorizeNetSubscription endpoint	Enhancement	subscription/getAuthorizeNetSubscription			From Slack	Robin		Slack DM	None	
+2025-10-30	Shared valid status values for ChangeStatusSystem: Active, Restore, Suspend, Deactivated	Enhancement	Customer/ChangeStatusSystem			From Slack	Robin		Slack DM	None	
+2025-10-30	Fix: subscription/edit returning "Trying to access array offset on value of type bool" on Unity staging	Bug Fix	subscription/{id}/edit			From Slack	Robin		Slack DM	None	
+2025-11-04	Global Search Enhancement – Filter Results by Tab, Prioritize Customer-Specific Matches, and Add Match Metadata	Enhancement	/api/orders/globalSearch	Wildly Important Goals	To do	Completed	Robin	Rajnish	Asana		https://app.asana.com/0/0/1211839032816810
+2025-11-07	Fix: SaveDeviceCombos returning "Something is wrong while taking payment" error	Bug Fix	Customer/SaveDeviceCombos			From Slack	Robin		Slack DM	None	
+2025-12-08	API Endpoint for Dashboard Statistics	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Aadil Khan	Asana		https://app.asana.com/0/0/1212342443363925
+2025-12-09	Fix: RefreshToken API always returning 401 error	Bug Fix	Authorization/RefreshToken			From Slack	Irfan Ali		Slack DM	None	
+2025-12-11	Shared getTicketsByStatus full response structure with status groups and pagination	Other	tickets/getTicketsByStatus			From Slack	Robin	Aadil Khan	Slack DM	None	https://app.asana.com/0/0/1213055143494369
+2025-12-15	New endpoint for fetching single ticket	New API	api/v2/tickets/getTicket			From Slack	Robin	Aadil Khan	Slack DM	None	https://app.asana.com/0/0/1212827417069662
+2025-12-15	pagination issues 	Bug Fix	api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Rajnish	Asana		https://app.asana.com/0/0/1212456451213422
+2025-12-17	Add date range for each metrics in api/orders/getOrderMetrics 	Enhancement	api/orders/getOrderMetrics			Completed	Robin	Rajnish	Asana		https://app.asana.com/0/0/1212498786105910
+2025-12-18	Add isExport Parameter to api/system/getFiles for Export Functionality	Enhancement	api/system/getFiles			Completed	Robin	Rajnish	Asana		https://app.asana.com/0/0/1212519153621836
+2025-12-27	Naming convention of API Response	Other	/api/dashboard/executiveDashboard			Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1212598872072554
+2025-12-27	Add total order growth percentage	Enhancement				Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1212598872072565
+2025-12-27	frequency DAILY is not working	Bug Fix				Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1212598872072570
+2025-12-30	Need two varient of cmds ORDERS	Other				Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1212583872104562
+2025-12-31	Fix: subscription/renewSubscription XmlNodeConverter error with empty cardCode property name	Bug Fix	subscription/renewSubscription			From Slack	Robin		Slack DM	None	
+2025-12-31	Fix: subscription/edit returning "The transaction was unsuccessful" (E00027)	Bug Fix	subscription/{id}/edit			From Slack	Robin		Slack DM	None	
+2026-01-06	Add isPrimary field (value: "true") to saveCustomerCard endpoint	Enhancement	report/saveCustomerCard			From Slack	Robin		Slack DM	None	
+2026-01-06	Api Error in Customer/CustomerStatus	Bug Fix	/api/Customer/CustomerStatus			Completed	Robin	Aadil Khan	Asana		https://app.asana.com/0/0/1212665307220213
+2026-01-29	New GET endpoint for Braintree client token generation	Other	api/braintree/token			From Slack	Robin		Slack DM	None	
+2026-02-04	Updated ticket create validation — most fields now nullable; PriorityId, tags added; CreatedBy/AssignmentType commented out	Enhancement	api/tickets/create			From Slack	Robin		Slack DM	None	
+2026-02-05	Add reportType: "User" payload to getActivityInfo endpoint (GET)	Enhancement	api/Customer/getActivityInfo			From Slack	Robin		Slack DM	None	
+2026-02-09	Fix: ticket attachment upload failing — "Unable to write in attachments/tickets/ directory"	Bug Fix	Ticket file upload			From Slack	Robin		Slack DM	PR pending review	
+2026-02-10	Add orderType (array) and orderStatus filters; fix payload variable spelling (orderType, orderStatus)	Bug Fix	shipmentOrders API			From Slack	Wajid		Slack DM	None	
+2026-02-11	Fix: customer_id field name (not CustomerId) in payload	Bug Fix	Various customer APIs			From Slack	Robin		Slack DM	None	
+2026-02-11	Fix count mismatch — add provision=pending condition to match ordersCountByType logic	Bug Fix	shipmentOrders API			From Slack	Wajid		Slack DM	ordersCountByType API	
+2026-02-11	Fix: cancelSubscription — SubscriptionId must be integer (was receiving string)	Bug Fix	subscription/cancelSubscription			From Slack	Robin		Slack DM	None	
+2026-02-12	Proposed: create new dedicated API for shipmentOrders page (stop sharing ordersCountByType)	Other	New shipment orders count API			From Slack	Wajid		Slack DM	ordersCountByType (shared, should not be modified)	
+2026-02-12	Fix: subscription/edit returning "Undefined array key cardNumber" when using Stripe payment token	Bug Fix	subscription/{id}/edit			From Slack	Robin		Slack DM	None	
+2026-02-12	Fix: tbl_subscription_gateways table missing in Unity_Tibss_Mig database	Bug Fix	Database migration			From Slack	Robin		Slack DM	None	
+2026-02-12	Shared getCustomerCards endpoint with payload: companyId, CustomerId, isPrimary	Other	report/getCustomerCards			From Slack	Robin		Slack DM	None	
+2026-02-12	Fix: TopUp-Profile requiring topUpID and cvv fields	Bug Fix	Plan/TopUp-Profile			From Slack	Robin		Slack DM	None	
+2026-02-12	Added isPrimary field requirement to getCustomerCards	Enhancement	report/getCustomerCards			From Slack	Robin		Slack DM	None	
+2026-02-17	Secure Refresh Token Handling in Laravel Backend	Enhancement				Completed	Irfan Ali	Aadil Khan	Asana		https://app.asana.com/0/0/1213309499410391
+2026-02-24	API Enhancement Request – Support Icon Upload for Resources	Enhancement				Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213418535119047
+2026-02-25	Fix: CORS error on CAS/tokenRefresh — HandleCors middleware must be first in Kernel.php; paths must cover api/CAS/*	Bug Fix	api/CAS/tokenRefresh			From Slack	Irfan Ali		Slack DM	CORS config, Kernel.php middleware order	
+2026-02-25	Add X-Client-Code: CRM header requirement for CAS API calls	Enhancement	CAS APIs			From Slack	Irfan Ali		Slack DM	None	
+2026-02-27	Implement cookie-based token refresh via CAS (HttpOnly cookie stores refresh token); add local proxy config	Enhancement	api/CAS/tokenRefresh			From Slack	Irfan Ali		Slack DM	CAS_BASE_RUL config, proxy.local.json	
+2026-03-11	Fix: GetCustomerInfo response typo and static Customer userName	Bug Fix	Customer/GetCustomerInfo			From Slack	Robin		Slack DM	None	
+2026-03-11	Fix: shipTrackingNo field name (was shiprackingNo typo)	Bug Fix	Order/shipment related API			From Slack	Robin		Slack DM	None	
+2026-03-13	Bulk process export api 404	Other	/api/bulk-operations/export?operationCode=BULK_SIM_SWAP&page=1&pageSize=10&searc	Wildly Important Goals	To do	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213643628612215
+2026-03-13	Rearrange and update the title of tickets 	Enhancement				Completed	Robin	Aadil Khan	Asana		https://app.asana.com/0/0/1213645830767693
+2026-03-16	Implement SSN/DOB masking w/ permissioned View; ensure backend supports full values	Other	/api/Customer/getCustomerPersonalInfo	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Aadil Khan	Asana		https://app.asana.com/0/0/1213697795252978
+2026-03-18	Fix: getEligibilityInfo returning "Undefined property: stdClass::$EnrollmentID"	Bug Fix	Customer/getEligibilityInfo			From Slack	Robin	Rajnish	Slack DM	Test with CustomerId 2102181	https://app.asana.com/0/0/1212598872072562
+2026-03-18	Fix: ticket file upload directory write permission on production	Bug Fix	Ticket file upload			From Slack	Robin		Slack DM	Server permissions	
+2026-03-19	Port-in , port out date filter not working 	Bug Fix	/api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213737121501328
+2026-03-19	Return created by Name 	Other	/api/system/getStagingRecords/4332?			Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213737121501333
+2026-03-27	Fix: CRM-v1 change customer free plan calling wrong endpoint (refer to CRM-v2)	Bug Fix	Customer plan change API			From Slack	Robin		Slack DM	None	
+2026-03-31	Fix API issue; code merged to development branch (Unity staging)	Bug Fix	Unspecified API (discussed via call)			From Slack	Wajid		Slack DM	Branch: development (Unity staging)	
+2026-03-31	Add activity array to single-ticket endpoint response	Enhancement	api/tickets/single-ticket/{id}			From Slack	Robin		Slack DM	None	
+2026-04-01	Fix Search Filter Issue manage user and manage agent 	Bug Fix				Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213896507303311
+2026-04-06	Add createdById optional filter — filters tickets created by logged-in user	Enhancement	api/tickets/getTicketsByStatus			From Slack	Wajid		Slack DM	None	
+2026-04-06	Deprecate agentId filter — use assigneeId instead for assigned tickets	Enhancement	api/tickets/getTicketsByStatus			From Slack	Wajid		Slack DM	None	
+2026-04-07	Fix: staging CRM-v1 running on production API — switch to staging API	Bug Fix	CRM-v1 config			From Slack	Robin		Slack DM	None	
+2026-04-07	Add cvv required field when chargeFrom is "profile" in adhoc payNow	Enhancement	api/Customer/adhoc/invoices/payNow			From Slack	Robin	Aadil Khan	Slack DM	None	https://app.asana.com/0/0/1212716428459911
+2026-04-07	Add new created_by_me object in response with own ticket cards; excluded from other groups; same filters apply	Enhancement	api/tickets/getTicketsByStatus			From Slack	Wajid		Slack DM	None	
+2026-04-08	Merge latest production changes (including security) to main-qa branch	Enhancement	All APIs			From Slack	Irfan Ali		Slack DM	TE-NG-CRM repo, identity-qa.aqsatel.com	
+2026-04-13	Toal amount and item amount mismatch 	Other	api/transactions/viewInvoice/17905	OSS	Staging	Completed	Wajid	Aadil Khan	Asana		https://app.asana.com/0/0/1214037067393652

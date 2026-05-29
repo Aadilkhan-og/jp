@@ -1,0 +1,55 @@
+{
+  "contact": {
+    "name": "Aadil",
+    "email": "aadilmalik96672@gmail.com",
+    "phone": "+919667267416",
+    "location": "India",
+    "linkedin": "https://www.linkedin.com/in/aadilkhan0/",
+    "github": ""
+  },
+  "summary": "AI Automation Engineer with 4+ years of experience building scalable automation systems, APIs, and web applications. Strong background in Python, Angular, and backend systems, with a focus on improving efficiency through automation and AI-driven solutions.",
+  "skills": {
+    "languages": ["Python", "JavaScript", "TypeScript"],
+    "frameworks": ["Angular", "FastAPI", "Node.js"],
+    "tools": ["Git", "Docker", "AWS"],
+    "databases": ["PostgreSQL", "MongoDB"]
+  },
+  "experience": [
+    {
+      "title": "AI Automation Engineer",
+      "company": "Outworktech",
+      "dates": "2024 - Present",
+      "bullets": [
+        "Designed and implemented automation workflows using Python to improve operational efficiency",
+        "Developed and maintained REST APIs for internal and external systems",
+        "Built scalable web applications using Angular and TypeScript",
+        "Integrated AI-based solutions into existing systems to automate repetitive tasks",
+        "Collaborated with cross-functional teams to deliver production-ready features"
+      ]
+    },
+    {
+      "title": "Software Engineer",
+      "company": "Oges solutions",
+      "dates": "2023 - 2024",
+      "bullets": [
+        "Developed web applications using modern JavaScript frameworks",
+        "Worked on backend services and API integrations",
+        "Contributed to system design and performance optimization",
+        "Collaborated with team members to deliver product features on time"
+      ]
+    }
+  ],
+  "education": [
+    {
+      "degree": "B.Tech in Computer Science",
+      "school": "Hindu College of Engineering",
+      "year": "2020-2024"
+    }
+  ],
+  "certifications": ["Python Workshop", "Quick Learner Award in First Job in 2 Months of Joining"],
+  "resume_facts": {
+    "_note": "These facts are PRESERVED exactly during AI tailoring",
+    "companies": ["Outworktech", "Oges solutions"],
+    "metrics": []
+  }
+}

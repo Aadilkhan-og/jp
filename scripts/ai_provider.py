@@ -55,8 +55,14 @@ class GeminiProvider(AIProvider):
 
     async def generate(self, prompt: str, system: str = "", temperature: float = 0.7) -> str:
         import aiohttp
+        import asyncio
 
-        url = f"{self.base_url}/models/{self.model}:generateContent?key={self.api_key}"
+        # Rotate between keys if available
+        keys = [self.api_key]
+        key2 = os.environ.get("GEMINI_API_KEY_2", "")
+        if key2 and key2 != self.api_key:
+            keys.append(key2)
+
         parts = []
         if system:
             parts.append({"text": system})
@@ -67,17 +73,31 @@ class GeminiProvider(AIProvider):
             "generationConfig": {"temperature": temperature},
         }
 
-        async with aiohttp.ClientSession() as session:
-            async with session.post(url, json=payload) as resp:
-                if resp.status != 200:
-                    body = await resp.text()
-                    raise RuntimeError(f"Gemini API error {resp.status}: {body}")
-                data = await resp.json()
+        last_error = None
+        for attempt in range(4):  # max 4 retries
+            key = keys[attempt % len(keys)]
+            url = f"{self.base_url}/models/{self.model}:generateContent?key={key}"
 
-        try:
-            return data["candidates"][0]["content"]["parts"][0]["text"]
-        except (KeyError, IndexError) as exc:
-            raise RuntimeError(f"Unexpected Gemini response: {data}") from exc
+            async with aiohttp.ClientSession() as session:
+                async with session.post(url, json=payload) as resp:
+                    if resp.status == 429:
+                        body = await resp.text()
+                        wait = min(30, 10 * (attempt + 1))
+                        logger.warning(f"Rate limited (429), waiting {wait}s before retry {attempt + 1}...")
+                        await asyncio.sleep(wait)
+                        last_error = RuntimeError(f"Gemini API error {resp.status}: {body}")
+                        continue
+                    if resp.status != 200:
+                        body = await resp.text()
+                        raise RuntimeError(f"Gemini API error {resp.status}: {body}")
+                    data = await resp.json()
+
+            try:
+                return data["candidates"][0]["content"]["parts"][0]["text"]
+            except (KeyError, IndexError) as exc:
+                raise RuntimeError(f"Unexpected Gemini response: {data}") from exc
+
+        raise last_error or RuntimeError("Max retries exceeded for Gemini API")
 
     async def generate_json(self, prompt: str, system: str = "", temperature: float = 0.3) -> dict:
         system_with_json = (system + "\n" if system else "") + (

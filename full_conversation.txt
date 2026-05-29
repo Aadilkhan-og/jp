@@ -1,0 +1,249 @@
+﻿[2025-06-03 18:56] Wajid: give me payload of this api
+         ```<https://api.aqsatel.com/api/MyAccount/GetTopUps>```
+[2025-06-03 18:57] You: 1. companyId
+         2. UNITYCRM0021
+         3. userID
+         4. 8880
+         
+[2025-06-03 18:59] Wajid: these two are already returned
+[2025-06-03 18:59] You: no sir
+[2025-06-03 19:00] You: dont remove the TopupTypeID just add TopupTypeCode only make sure naming convention
+[2025-06-03 19:19] Wajid: ye thk hai?
+[2025-06-03 19:21] You: sir yeh bhar hi karde only code
+[2025-06-03 19:26] Wajid: ab thk hai
+[2025-06-03 19:28] You: yes sir but yeh to remove nhi kiya apne TopupTypeID ?
+[2025-06-03 19:29] Wajid: Remove kuch nhi kiya
+[2025-06-03 19:30] You: image m show nhi ho rha tha sir isley pucha apse
+[2025-06-03 19:31] Wajid: ok
+[2025-06-03 19:31] Wajid: ye change mingle mein b chahie?
+[2025-06-03 19:32] You: yes
+[2025-06-03 19:33] Wajid: You can check now on unity staging
+[2025-06-03 19:34] You: okay sir
+[2025-07-09 22:13] Wajid: Aslam o alaikum
+[2025-07-09 22:13] You: walkum salam sir
+[2025-07-09 22:13] Wajid: abi koi method use kr rhy encryption k liye aur wo backend pr decrypt b ho rha ho?
+[2025-07-09 22:14] You: hm ho rha h aisa
+[2025-07-09 22:14] Wajid: wohi use kr ly kaya
+[2025-07-09 22:15] You: hm kar skte hai pravinder se bat kare unhone api bnaye thi ek useronboarding something usme encryption use ho rhi h
+[2025-07-09 22:15] Wajid: backend pr to mujhy pta helper methods hai encrypt decrypt k liye
+[2025-07-09 22:16] You: hm wahi use karlete hai aap update karde apis
+[2025-07-09 22:16] Wajid: single field value encrypt kro gy only card info one by one?
+[2025-07-09 22:17] You: nhi m apko same payload m encryted value send karunga
+[2025-07-09 22:17] Wajid: ok
+[2025-07-09 22:19] Wajid: only these fields cardNumber, cardCode, expirationDate
+[2025-07-11 14:36] You: ok
+[2025-08-04 20:02] Wajid: Payment nonce create ho gya?
+[2025-08-04 20:03] You: no abhi karna hai
+[2025-08-04 20:04] Wajid: agr create na ho <http://authorize.net|authorize.net> se error ay then we need to do some changes in <http://authorize.net|authorize.net> account like this change may be we need to do.
+         ```Sandbox ΓåÆ Settings ΓåÆ Security Settings ΓåÆ Accept.js Domain Validation```
+[2025-08-04 20:05] You: okay m implemn larta hu [ehle fir btata hu
+[2025-08-05 23:38] Wajid: We can connect now
+[2025-08-06 21:49] Wajid: Payment nonce pr abi kuch na krna me custom payment nonce bna rha hu we will save encrypted card detail
+[2025-08-06 22:23] You: oaky
+[2025-08-08 21:39] Wajid: Aslam o Alaikum
+[2025-08-08 21:39] Wajid: we need to discus about bulk process wrong apis integrated share meeting link
+[2025-08-08 21:40] You: Sir I am on way to home
+[2025-08-08 21:40] You: Will connect later
+[2025-08-08 21:40] Wajid: okay
+[2025-09-04 20:17] Wajid: Aslam o Alaikum
+[2025-09-04 20:18] Wajid: customerID filter working in api but not working in ticket system
+[2025-09-04 20:20] Wajid: customerID passed in payload here. after I cleared filter still shows only one record and not calling api again. In this screenshot first I filtered a customerid, Now I want to see all tickets there is no refresh button and by default not displaying all tickets.
+[2025-09-04 20:21] Wajid: Second issue here is in list view tickets customerID not passed in payload when we filter by customerID.
+[2025-09-04 20:39] You: walekum salam
+[2025-09-04 20:54] You: fixed
+[2025-11-26 01:03] You: Sir kl aap jldi online aajana around 2-3 if possible
+[2025-11-26 01:04] Wajid: ok
+[2025-11-26 01:06] Wajid: 
+    [2025-11-26 15:24] Wajid: here is file
+    ---end thread---
+[2026-02-10 15:09] You: Asalam alekum sir
+    [2026-02-10 15:25] Wajid: walaikum salam
+    ---end thread---
+[2026-02-10 15:52] Wajid: I did the changes yesterday you can check
+[2026-02-10 16:32] You: Okay sir
+[2026-02-10 16:44] You: Sir i am passing teh ordertype but it will not filter the data
+    [2026-02-10 16:45] Wajid: Check on staging
+    [2026-02-10 16:45] You: yes please verify the payload variable spelling
+    [2026-02-10 16:46] Wajid: orderType spelling
+    [2026-02-10 16:46] You: and for orderstatus ?
+    [2026-02-10 16:47] Wajid: orderStatus
+    [2026-02-10 16:49] You: Sir still shwoing wrong data count
+    [2026-02-10 16:50] You: can you please connect
+    [2026-02-10 16:50] Wajid: Are you passing `orderType` as array?
+    [2026-02-10 16:50] You: yes
+    [2026-02-10 16:51] You: 
+    [2026-02-10 16:51] Wajid: wait
+    [2026-02-10 17:00] You: okay
+    [2026-02-10 17:01] Wajid: check now
+    [2026-02-10 17:03] You: count missmatch
+    [2026-02-10 18:28] Wajid: are you using any other filter?
+    [2026-02-10 18:28] You: No
+    [2026-02-10 18:29] You: 
+    [2026-02-10 18:30] Wajid: you are using date filter
+    [2026-02-10 18:30] You: Yes
+    [2026-02-10 18:31] Wajid: counts different may be due to date filter?
+    [2026-02-10 19:05] You: but it is teh issue ?
+    [2026-02-10 19:05] Wajid: have you passed same date filter in orders count by type api?
+    [2026-02-10 19:06] You: yes
+    [2026-02-10 19:06] Wajid: ok I will look into it and fix it if found any difference
+    [2026-02-10 19:07] Wajid: create asana task and assign me
+    [2026-02-10 19:07] You: Okay sir
+    [2026-02-10 19:07] Wajid: orderType filter working?
+    [2026-02-10 19:07] You: no count mismatch issue is in
+    [2026-02-10 19:08] Wajid: that is a different issue
+    [2026-02-10 19:08] You: yes
+    ---end thread---
+[2026-02-11 21:25] Wajid: Filter is working now in shipmentOrders api?
+[2026-02-11 21:30] You: no
+[2026-02-11 21:31] Wajid: I tried filter with orderType and its working
+[2026-02-11 21:31] You: what are you sending in filter
+[2026-02-11 21:32] Wajid: order type code
+[2026-02-11 21:34] You: Please try to pass PREPAID_SIM in ordertype then check the response it will return 46  total count but in orderstatus PREPAID_SIM is 24
+[2026-02-11 21:34] Wajid: yes I knew this working on it
+[2026-02-11 21:35] You: Okay then
+[2026-02-11 23:59] Wajid: counts difference reason is in ordersCountByType api we are fetching orders only which status orders but provision is pending. In shipmentOrders api we are not using this condition.
+[2026-02-12 01:04] Wajid: How many cards and how many types of cards we need to show in shipmentOrders we can create a new api for this page bcz ordersCountByType also used in another page
+[2026-02-24 23:50] Wajid: Aslam o Alaikum
+[2026-02-24 23:50] Wajid: Have you integrated multi payment gateway?
+[2026-02-24 23:54] You: yes
+[2026-02-24 23:54] You: walekum asalam sir
+[2026-02-24 23:57] Wajid: Braintree 3ds secure work with 3dsecure amount or its also working without amount?
+    [2026-02-25 02:34] Wajid: Have you tested Braintree 3d secure?
+    [2026-02-25 02:35] You: yes
+    [2026-02-25 02:36] You: but in crm there is no scenerio where we are not passing the amount
+    [2026-02-25 02:36] Wajid: In edit subscription are you passing amount?
+    [2026-02-25 02:38] You: no we are not passing the amount on edit
+    [2026-02-25 02:39] You: but it will work fine without amount
+    [2026-02-25 02:40] Wajid: Once try without amount and let me know
+    [2026-02-25 02:41] You: yes sir we are not passing the amount in edit subscription and this will work fine
+    [2026-02-25 02:42] Wajid: Have you tested with Braintree?
+    [2026-02-25 02:42] You: yes
+    [2026-02-25 02:44] Wajid: ok
+    ---end thread---
+[2026-03-07 01:37] Wajid: Aslam o Alaikum
+[2026-03-07 01:38] Wajid: Have you added any additional code in braintree dropin for OTP code popup?
+[2026-03-09 20:58] You: Asalama alekum sir , Robin said you are facing some issue when implementing the payment
+    [2026-03-09 21:02] Wajid: Walaikum salam
+    [2026-03-09 21:03] Wajid: Can you share braintree dropin code  just want to see OTP part in code
+    [2026-03-09 21:03] You: okay
+    ---end thread---
+[2026-03-09 21:04] You: 
+[2026-03-09 21:05] You: async createBraintreeDropin(container: string, threeDSecureEnabled: boolean = false): Promise&lt;any&gt; {
+         ┬á ┬á try {
+         ┬á ┬á ┬á if (!this.braintreeClient) {
+         ┬á ┬á ┬á ┬á await this.initializeBraintree();
+         ┬á ┬á ┬á }
+         
+         ┬á ┬á ┬á const config = this.gatewayConfigSubject.value;
+         ┬á ┬á ┬á if (config?.key !== 'token' || !config.token?.value) {
+         ┬á ┬á ┬á ┬á throw new Error('Braintree token not available in gateway config');
+         ┬á ┬á ┬á }
+         
+         ┬á ┬á ┬á const dropin = await import('braintree-web-drop-in');
+         
+         ┬á ┬á ┬á const dropinConfig: any = {
+         ┬á ┬á ┬á ┬á authorization: config.token.value,
+         ┬á ┬á ┬á ┬á vaultManager: true,
+         ┬á ┬á ┬á ┬á container: container
+         ┬á ┬á ┬á };
+         
+         ┬á ┬á ┬á // Only include 3DS if explicitly enabled
+         ┬á ┬á ┬á if (threeDSecureEnabled) {
+         ┬á ┬á ┬á ┬á dropinConfig.threeDSecure = true;
+         ┬á ┬á ┬á }
+         
+         ┬á ┬á ┬á const dropinInstance = await dropin.create(dropinConfig);
+         
+         ┬á ┬á ┬á console.log('[PaymentGateway] Braintree Drop-in created with vaultManager, 3DS:', threeDSecureEnabled);
+         ┬á ┬á ┬á return dropinInstance;
+         ┬á ┬á } catch (error) {
+         ┬á ┬á ┬á console.error('[PaymentGateway] Error creating Braintree Drop-in:', error);
+         ┬á ┬á ┬á throw error;
+         ┬á ┬á }
+         ┬á }\
+[2026-03-31 19:49] You: Asalam alekum sir
+    [2026-03-31 20:07] Wajid: Walaikum salam
+    [2026-03-31 20:44] You: this api have some issue
+    [2026-03-31 20:53] Wajid: can you tell the issue?
+    [2026-03-31 20:54] You: can we connect for 5 mint
+    [2026-03-31 20:54] Wajid: yes
+    [2026-03-31 20:54] You: <https://meet.google.com/pem-nwiv-xuk>
+    [2026-03-31 21:12] Wajid: I have updated it but code not merged in staging
+    [2026-03-31 21:12] Wajid: Is there anyone who knows which branch is staging branch?
+    [2026-03-31 21:12] You: development     for unity
+    [2026-03-31 21:17] Wajid: ok try now
+    [2026-03-31 21:18] You: on stging ?
+    [2026-03-31 21:18] Wajid: yes
+    [2026-03-31 21:22] You: fixed
+    ---end thread---
+[2026-04-02 21:40] Wajid: Aslam o Alaikum
+[2026-04-02 21:40] You: walekum asalam sir
+[2026-04-02 21:40] Wajid: You have created this task, Ticket activity log is working code is already written
+[2026-04-02 21:41] You: so why activity not return ?
+[2026-04-02 21:42] Wajid: This is api to fetch activity log api/tickets/getTicketLogs
+[2026-04-02 21:43] You: payload ?
+[2026-04-02 21:48] You: sir payload ?
+[2026-04-02 21:53] Wajid: wait
+[2026-04-02 21:53] Wajid: Pass only ticket id in payload. `ticketId`
+[2026-04-02 21:55] Wajid: There is another api api/tickets/getTicketWithCommentsAndActivities in payload pass ticketId its a ticket detail api
+[2026-04-02 21:56] You: sir mene yeh api/tickets/getTicketLogs and this return the data
+[2026-04-02 22:14] Wajid: Total tickets count ka jo asana pr mention kiya wo kis api mein hai?
+[2026-04-06 16:46] You: Asalam alekum sir
+    [2026-04-06 18:57] Wajid: Walaikum salam
+    [2026-04-06 18:57] You: Asana pe ticket create ki hai apke liye 2
+    [2026-04-06 18:57] Wajid: ok let me check
+    ---end thread---
+[2026-04-06 19:20] Wajid: Ye already active accounts return krta is task ko complete mark kr du?
+[2026-04-06 19:20] You: yes
+[2026-04-06 19:21] Wajid: CreatedBy Me kaya hai, we already have CreatedBy
+[2026-04-06 19:26] You: isme wo ticekt show hogi jo user ne create ki huye hai
+    [2026-04-06 19:28] Wajid: Ok payload mein filter add kr deta hu jahan required ho waha payload mein pass kr dena
+    [2026-04-06 19:28] Wajid: Ya default set kr du logged in user k liye?
+    [2026-04-06 19:28] You: default kardo
+    [2026-04-06 19:28] Wajid: Abhi b agr agentId pass kro agent id se filter hoga
+    [2026-04-06 19:29] Wajid: `assigneeId`  is se filter krna
+    [2026-04-06 19:30] Wajid: In 2 mein se jo sahi lagy wo filter use kr lo
+    [2026-04-06 19:32] You: sir isme chaiye /api/tickets/getTicketsByStatus
+    [2026-04-06 19:33] Wajid: isi mein ye filters use ho rhy hai
+    [2026-04-06 19:34] You: agentid pass karunga to yeh add hoga response m ya fir sirf agentid ke ticket dega ?
+             mujhe chaiye by default yeh bhi show ho
+    [2026-04-06 19:35] Wajid: agentId use nhi ho rhi this ik jaga me ne abi update ki hai .... can you try with assigneeId
+    [2026-04-06 19:46] You: sir assigneeid paas karne k bad kya hoga ?
+    [2026-04-06 19:46] Wajid: Just us assignee ko apni tickets he show hu gi
+    [2026-04-06 19:47] Wajid: AssigneeId wohi user hai jis ko ticket assign huwe hai right?
+    [2026-04-06 19:54] You: Sir hume ho ticket chaiye jis ticket ko create Kiya hai isleye hume new coloum add karna hai
+    [2026-04-06 19:56] Wajid: ok CreatedBy column hai us pr filter lga deta hu
+    [2026-04-06 19:56] You: Okay sir
+    [2026-04-06 23:10] Wajid: Added this is payload optional filter `createdById`
+    [2026-04-06 23:10] Wajid: In this field you can pass logged in user id where it required to pass in this api call.
+    [2026-04-06 23:11] You: Response share karenge aap postman se hit karke
+    [2026-04-06 23:18] Wajid: unity staging se ya localhost se?
+    [2026-04-07 01:57] You: kisi ka bhi share kardijiye ?
+    [2026-04-07 15:43] Wajid: 
+    [2026-04-07 15:53] You: Asalam alekum , isme created by me ticket column misssing hai jaise isme open , new , resolved aise hi created by me chaye
+    [2026-04-07 15:59] Wajid: CreatedBy hai is mein
+    [2026-04-07 16:02] You: kha hai response m
+    [2026-04-07 16:03] Wajid: 
+    [2026-04-07 16:04] You: sir mujhe yeh ek new object m chaiye jo ticket create ki hai mene with title created by me jaise other object hai new uske under cards hai aise hume created by me cahiye uske under cards
+    [2026-04-07 16:07] Wajid: ap mujhy pehly ik sample share krty jis se mujhy help hoti kesy krna hai
+    [2026-04-07 16:33] Wajid: Is mein jb filter use ho ga created_by_me object pr b same filter apply ho ga?
+    [2026-04-07 16:36] Wajid: These created_by_me tickets will be excluded from other tickets?
+    [2026-04-07 16:41] You: Yes
+    [2026-04-07 19:28] Wajid: Are you using pagination in this api?
+    [2026-04-07 19:29] Wajid: ```for example this response 
+             {
+                     "id": 1,
+                     "title": "Open",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 0
+                 },```
+    [2026-04-07 19:30] You: No
+    [2026-04-07 19:30] Wajid: ok
+    [2026-04-07 19:31] Wajid: Here is new response
+    [2026-04-07 19:31] You: Good
+    ---end thread---
+[2026-04-07 16:11] Slackbot: 
+[2026-04-07 16:11] You: <https://meet.google.com/ymf-nxte-xmm>
+[2026-04-07 16:12] You: sir connect kariye

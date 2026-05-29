@@ -1,22 +1,38 @@
-# Job search configuration
+# Job search configuration — AI/Automation roles, Global Remote
 
 searches:
-  - keyword: "Software Engineer"
+  # AI Engineer roles - Global Remote
+  - keyword: "AI Engineer remote"
+    location: "Remote"
+    results: 30
+
+  - keyword: "AI Automation Engineer"
     location: "Remote"
     results: 25
 
-  - keyword: "Python Developer"
+  - keyword: "Lead AI Engineer"
+    location: "Remote"
+    results: 20
+
+  - keyword: "AI Product Engineer"
+    location: "Remote"
+    results: 20
+
+  - keyword: "Machine Learning Engineer remote"
     location: "Remote"
     results: 25
 
-# Uncomment and customize:
-#  - keyword: "Full Stack Developer"
-#    location: "New York, NY"
-#    results: 20
-#
-#  - keyword: "Frontend Engineer"
-#    location: "San Francisco, CA"
-#    results: 15
+  - keyword: "AI Developer visa sponsorship"
+    location: "Remote"
+    results: 20
+
+  - keyword: "AI Engineer"
+    location: "Worldwide"
+    results: 20
+
+  - keyword: "Automation Engineer AI"
+    location: "Remote"
+    results: 20
 
 settings:
   hours_old: 72

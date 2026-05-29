@@ -1,0 +1,1109 @@
+[2024-12-23 23:00] U086A7MS6TU: aadil outworktech joined Slack ΓÇö take a second to say hello.
+[2024-12-30 17:46] U086A7MS6TU: 
+[2024-12-30 19:08] U086A1MVBKL: sub_action
+[2025-01-07 22:03] U086A1MVBKL: 
+[2025-01-09 21:02] U086A1MVBKL: PLans
+[2025-01-09 21:02] U086A1MVBKL: Notes
+[2025-01-09 21:04] U086A1MVBKL: Products/Devices
+[2025-01-09 21:25] U086A1MVBKL: Orders
+[2025-01-24 01:19] U086A7MS6TU: API Error: { status: false, message: 'CORS policy not allowed' }
+[2025-01-27 15:54] U086A1MVBKL: Hi aadil
+[2025-01-27 15:54] U086A1MVBKL: assalamoalykum
+[2025-01-27 15:54] U086A1MVBKL: are you there?
+[2025-01-27 15:54] U086A7MS6TU: walekum salam
+[2025-01-27 15:54] U086A7MS6TU: yes
+[2025-01-27 15:54] U086A1MVBKL: will you please connect for a moment only?
+         <https://meet.google.com/shv-awnx-puw>
+[2025-01-30 20:52] U086A7MS6TU: <https://files.slack.com/files-pri/T086C91LZHS-F08BPKS0UHE/image.png>
+[2025-02-11 17:03] U086A1MVBKL: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21pbmdsZS1zdGctYXBpLmFxc2F0ZWwuY29tL2FwaS9BdXRob3JpemF0aW9uL2F1dGhlbnRpY2F0ZSIsImlhdCI6MTczOTI3MzYwNSwiZXhwIjoxNzM5MzAzNjA1LCJuYmYiOjE3MzkyNzM2MDUsImp0aSI6Ijc4ZTc4MDBhWGo1dmI2bG0iLCJzdWIiOiIxNzMiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.Xg8wBUG2pyYtAW1NSrn7g8hEYmKet0OISrwEFaPUD2U
+[2025-02-11 17:11] U086A7MS6TU: 
+[2025-02-12 21:00] U086A7MS6TU: 
+[2025-02-12 21:01] U086A7MS6TU: {
+           "cardNumber": "eyJpdiI6ImpNb2dTVkFWYU8vVzNVNW4yWlFEM3c9PSIsInZhbHVlIjoibEZpcWRRdWREbFd5OVRTbWhIQ2g1WUFRTmQrRG5qbDFqaTJNL3YydzU4ND0iLCJtYWMiOiIwZmE0ZGU4NjYzOWRiNTVlYmIzYTBkNTNiYmMxNDAwOGNhM2UwMTc1Njk3NjgyMDFiZjZiNTIyNmI4NjdkMTRhIiwidGFnIjoiIn0=",
+           "expirationDate": "eyJpdiI6IlZ6VkdWVkIyTnRkdUFzUVJ3cHRWb3c9PSIsInZhbHVlIjoiNjFhZFBpVWhFczdhY2Q0YVVnc1RSdz09IiwibWFjIjoiN2ViOGRhYzM5OGFjOTI3M2EzZmZjZTIwMDJjOWNlY2NlOTFjYWNhOWRkZDExZDYzMDRjOTQ3YWYxODFhZmU4YyIsInRhZyI6IiJ9",
+           "cardCode": "eyJpdiI6ImpvcUFMQVg5VUNOQUxhOTRUQURQY2c9PSIsInZhbHVlIjoiUUE4Nml5UHBLSGkzaGh5ZHhoOGJLQT09IiwibWFjIjoiZTZmZTE1ZmJjY2QyZjBiMWM0MjM4ZDY5NmNjOWRhZGJiNzkwMDUxMmZlYmQzMTliNmEwNjEzNjI0ZTYyYTVhNSIsInRhZyI6IiJ9",
+           "nameOnCard": "eyJpdiI6ImwzeDJuY0hFNFVjUUxiOTlGTTN0cEE9PSIsInZhbHVlIjoic3FDS3p0WkNlcVJ0a2JlOTB6SzZzUT09IiwibWFjIjoiZTAyNzg2NDQwNjNjYWYxMDNhM2JiZTliZjZiYWYzODg4NjRiMWM3ODg2NjRiOTk1Nzg5YjVkMzA2M2EzNTE4MSIsInRhZyI6IiJ9",
+           "cardZipCode": "eyJpdiI6IlVvTk1FZjBaNy8xUnFBYU4xbHZ1Zmc9PSIsInZhbHVlIjoiRHNQQmFCaFVFZWhlZ0ZFWElVQTdFdz09IiwibWFjIjoiNjFmOTNjNjI0YThhZmIyZWE1YjM1ODg5NDE3YmEwZTk1ODYzNjVmMzAzMDVjYzJhOWRhYTUwMmM5OWQwZTQ3ZSIsInRhZyI6IiJ9",
+           "cardBillingAddress": "eyJpdiI6IjB3c080OUUzOTRiS1hkaGI3WWpTaWc9PSIsInZhbHVlIjoidlluVzNhTEFla1ZiNW1Cc3JaMTg2RytrTWJjM3FTaTJRQzNvV1RKaUJKUytuRG14M1UvalVrd3F2VzNmd1dJWiIsIm1hYyI6IjZjMWRhYTM2YTczZjczMjZhMGMyYjRmZGNjY2I5ZWZhMjUzY2NhY2ZjYzE4MjQ0YjJkZjA5YTM3ZDEzOWU3YmQiLCJ0YWciOiIifQ==",
+           "cardState": "eyJpdiI6IlZnYlVzbkYyay90N2ErWkUwTHFHUHc9PSIsInZhbHVlIjoib2lSaW9VWXloaUN1RWZBMVo5a2FVZz09IiwibWFjIjoiMjU1YWUxNDRhNGFjMjM3OTc3NjUyYTMwYzQ5YjU1YWU4YmU5ZjE0MmE1MDIwOWQxYTk1MzExOGI2MjRhNzZiNCIsInRhZyI6IiJ9",
+           "cardCity": "eyJpdiI6Ik1ndjJ2U1I2dDVkdjh0NVZ6TzRlY2c9PSIsInZhbHVlIjoib0dmK2NNTzVDU1VQWHUyb3dTWVpVQT09IiwibWFjIjoiYjA5NzMwZTQ1ZDJlZTBmYzExMmJhNzBkYThiMDg4Y2YwNmQ4MGQ3MzlmYjJmOTk3ZDMwMmQ4M2YwN2VjOWYwNyIsInRhZyI6IiJ9"
+         }
+[2025-02-12 21:01] U086A7MS6TU: 
+[2025-02-12 21:02] U086A7MS6TU: 
+[2025-02-12 21:05] U086A7MS6TU: b2u18f4l8o11w222
+         aes-128-cbc
+[2025-02-12 21:14] U086A1MVBKL: ```{"cardNumber":"eyJpdiI6Im5xeUF6cFE2UjVtVWMzQi9WNjFTSmc9PSIsInZhbHVlIjoiclZqVU1MZ1QycmV5dC9rMXU5aUJjYXhERkNQZ2NFWVdEOHFtUDh6dCswTT0iLCJtYWMiOiI3ODgwODM5ZGUxOGViZjM5NzdlMmI0M2FlMGFhMDM2ZjhhY2JmMWFmY2Y4YmZhZWVjYzQ2ZjZlMDQ3ZmU1ODI2IiwidGFnIjoiIn0=","expirationDate":"eyJpdiI6IldyeElXeTc2N2tCUnVqQWQ0STRvQkE9PSIsInZhbHVlIjoiY1VFbUhKV1pvYUc2dGp5TkhIamhHQT09IiwibWFjIjoiYWE1NzM1N2RhNTUyNDUwNWJjNDM3NjQ2YTBlNGUyOGQ1ZGRlMmNjOTRiYTczNmRjNTk3NDVjMTUxN2RlY2ZlYyIsInRhZyI6IiJ9","cardCode":"eyJpdiI6ImxOTWFkS0I2TE1FY3FYSEFxTnJ0VXc9PSIsInZhbHVlIjoiWXJ6S25hdkg4QkpQeG1xNUNjNTlmdz09IiwibWFjIjoiMzAwYTYyYzg2MjEzMmM4Y2NiNWI1ZGM3OGJkZDllNWM0ZDMyNjE2ZGRjYjBhNjlmNDg1NDY3NjFjMTE3ODQyNiIsInRhZyI6IiJ9","nameOnCard":"eyJpdiI6IlJveEJ4K0ttTEhZM1NiVkdSY0I3Vnc9PSIsInZhbHVlIjoiTGJ4MzA2cmJZNG9GcG13cWZURXVCcjFmZHRhaXBwRWdZVGdSem9GbXFVcz0iLCJtYWMiOiJjN2E1NGExOGJmMTM4ZjhlZDljNTAzNGNhMWNkZTA4MTY2MzNhMzgxN2JmMzFjZmQ4ZDA5NTM3OWVlOGFiNjcxIiwidGFnIjoiIn0=","cardZipCode":"eyJpdiI6IlE1UGNHRlQ5WGp1MkhmaUpNNlo1OHc9PSIsInZhbHVlIjoiU3p4T0lHTDJZR1U0TXBRNkdlWE0yZz09IiwibWFjIjoiYTcwYThjOTJlZmE1Yzc1YWViMjUwYjUwNGUwNTUzNDIzYjUxMzU2YmY5ZjNhM2I4YzBjMzdmNGNjOTAwZmViYSIsInRhZyI6IiJ9","cardBillingAddress":"eyJpdiI6IkpYTDUvcVBaR1k4WDlEMGJEK1cxSkE9PSIsInZhbHVlIjoiNXFZS3VUYTl1d3NubWZPQnFMUmp3bDZLdXA2RTdVbnFsZjdsNVlYejc5Yz0iLCJtYWMiOiJlODYwMTliOGIxZTg5M2MwODExNzM4YmY1NzYyZjI1NzcyOTQ5Mzg3ZGQzNjg2ZTM0MzZlN2FhYzk1NjYzOTQ0IiwidGFnIjoiIn0=","cardState":"eyJpdiI6Img5M1QwNDRuaWdkcnNtS1RxdUpSSlE9PSIsInZhbHVlIjoiNVorRmppOHMvWVlla1lUTG9VTytzZz09IiwibWFjIjoiNjU3ZGUwNjMyMWRjMzk4NjM3MTYzYTc1ODYwNTExNjhiZjUwYzQ0MDgyMmMwMjc1ZTdjYzM5ZmFjYjBmYmM5MCIsInRhZyI6IiJ9","cardCity":"eyJpdiI6Ik1qYlRRVVlWN3ZHTldkY1dZcVFlcmc9PSIsInZhbHVlIjoiUCtCKzBFa0QxaUdNYXZwa24wRWZNczZ3WjVLTFcycno5R0l6OWJnaUU3UT0iLCJtYWMiOiIyNjhjZTk2NmRjY2IzMTlhN2EyZjUxNThlYTg2MzcwZTM4ZGIwM2FhNGU4ZTQzYzRmOTU0ZTE0MmM2ZjJmMmQwIiwidGFnIjoiIn0="}```
+         
+[2025-02-12 21:26] U086A7MS6TU: const laravelEncrypt = (plaintext, keyString) =&gt; {
+             // 1. Remove the "base64:" prefix if it exists.
+             if (keyString.startsWith("base64:")) {
+               keyString = keyString.slice(7);
+             }
+             // Decode the key from Base64 to a CryptoJS WordArray.
+             const key = CryptoJS.enc.Base64.parse(keyString);
+         
+             // 2. Generate a random 16-byte IV.
+             const iv = CryptoJS.lib.WordArray.random(16);
+             const ivBase64 = iv.toString(CryptoJS.enc.Base64);
+         
+             // 3. Encrypt the plaintext using AES in CBC mode with PKCS7 padding.
+             //    (By providing a WordArray key and IV, CryptoJS will not add a salt.)
+             const encrypted = CryptoJS.AES.encrypt(plaintext, key, {
+               iv: iv,
+               mode: CryptoJS.mode.CBC,
+               padding: CryptoJS.pad.Pkcs7,
+             });
+         
+             // IMPORTANT: Use the raw ciphertext (encrypted.ciphertext) and encode it in Base64.
+             const cipherTextBase64 = encrypted.ciphertext.toString(CryptoJS.enc.Base64);
+         
+             // 4. Compute the MAC.
+             // Laravel computes it as:
+             //     hash_hmac('sha256', $iv . $value, $key)
+             // Here, we use the concatenation of the Base64 IV and ciphertext.
+             const mac = CryptoJS.HmacSHA256(ivBase64 + cipherTextBase64, key)
+               .toString(CryptoJS.enc.Hex);
+         
+             // 5. Build the payload object in LaravelΓÇÖs expected format.
+             const payloadObj = {
+               iv: ivBase64,
+               value: cipherTextBase64,
+               mac: mac,
+               tag: ""  // For CBC mode, the tag remains an empty string.
+             };
+         
+             // 6. JSON-stringify the payload object and then Base64 encode the JSON string.
+             const jsonStr = JSON.stringify(payloadObj);
+             const finalPayload = CryptoJS.enc.Base64.stringify(CryptoJS.enc.Utf8.parse(jsonStr));
+         
+             return finalPayload;
+           };
+[2025-02-12 21:34] U086A1MVBKL: ```import CryptoJS from "crypto-js";
+         
+         // Use the same encryption key as Laravel (Ensure it's exactly 16 bytes long)
+         const ENCRYPTION_KEY = "aralnas8e0e9ar9g"; // Must be 16 characters
+         const IV_LENGTH = 16; // IV must be 16 bytes
+         
+         /**
+          * Encrypt data using AES-128-CBC (compatible with Laravel)
+          * @param {string} text - Text to encrypt
+          * @returns {string} - Encrypted Base64 string
+          */
+         export function encryptData(text) {
+             // Generate a random IV
+             const iv = CryptoJS.lib.WordArray.random(IV_LENGTH);
+             
+             // Encrypt the text
+             const encrypted = CryptoJS.AES.encrypt(text, CryptoJS.enc.Utf8.parse(ENCRYPTION_KEY), {
+                 iv: iv,
+                 mode: CryptoJS.mode.CBC,
+                 padding: CryptoJS.pad.Pkcs7
+             });
+         
+             // Convert to Base64 (prepend IV)
+             return CryptoJS.enc.Base64.stringify(iv.concat(encrypted.ciphertext));
+         }
+         
+         /**
+          * Decrypt data using AES-128-CBC (compatible with Laravel)
+          * @param {string} encryptedData - Encrypted Base64 string
+          * @returns {string} - Decrypted text
+          */
+         export function decryptData(encryptedData) {
+             // Decode Base64
+             const rawData = CryptoJS.enc.Base64.parse(encryptedData);
+             
+             // Extract IV (first 16 bytes)
+             const iv = CryptoJS.lib.WordArray.create(rawData.words.slice(0, IV_LENGTH / 4));
+             
+             // Extract encrypted text
+             const encryptedText = CryptoJS.lib.WordArray.create(rawData.words.slice(IV_LENGTH / 4));
+         
+             // Decrypt
+             const decrypted = CryptoJS.AES.decrypt(
+                 { ciphertext: encryptedText },
+                 CryptoJS.enc.Utf8.parse(ENCRYPTION_KEY),
+                 {
+                     iv: iv,
+                     mode: CryptoJS.mode.CBC,
+                     padding: CryptoJS.pad.Pkcs7
+                 }
+             );
+         
+             return decrypted.toString(CryptoJS.enc.Utf8);
+         }```
+[2025-02-12 21:34] U086A1MVBKL: ```const encryptedText = encryptData("Hello Laravel!");
+         console.log("Encrypted:", encryptedText);
+         
+         const decryptedText = decryptData(encryptedText);
+         console.log("Decrypted:", decryptedText);```
+[2025-02-12 21:36] U086A7MS6TU: Encrypted: LWYzk7hu3JRe+IZcV3e8zpzg5wc4ILpDGEQhHMFjV70=
+         Decrypted: Hello Laravel!
+[2025-02-12 21:49] U086A1MVBKL: eyJpdiI6IklMK3JUL1QzUlZFdHJHMytvMDRCOHc9PSIsInZhbHVlIjoiMEF5VTdsQnQ2OVVCVXU5UW1zL283WlZrVzMzQXZ6Rjhpem43NUNTZzlocz0iLCJtYWMiOiIxMGMzODkxNWUzZWU5MWU2YTViOWVjMjBhMTUwNzU2MmZkMGIzMTYzNmI1YTZlNWE2MzBjMTRlN2ViMTU0N2JmIiwidGFnIjoiIn0=
+[2025-02-12 21:53] U086A7MS6TU: Encrypted: Rl++YSO4oWLDLv3AAV7hIEMHqT9qb3Fh7gH64cDyxIUv5DDt1ZqE3GhRwaO7jCls
+         Decrypted: Hello Laravel!
+[2025-02-12 22:00] U086A1MVBKL: import CryptoJS from "crypto-js";
+         
+         const ENCRYPTION_KEY = "aralnas8e0e9ar9g"; // Must be 16 bytes
+         const IV_LENGTH = 16;
+         
+         /**
+          * Encrypt Data (Laravel Compatible)
+          */
+         export function encryptData(text) {
+             // Generate IV
+             const iv = CryptoJS.lib.WordArray.random(IV_LENGTH);
+         
+             // Encrypt text
+             const encrypted = CryptoJS.AES.encrypt(text, CryptoJS.enc.Utf8.parse(ENCRYPTION_KEY), {
+                 iv: iv,
+                 mode: CryptoJS.mode.CBC,
+                 padding: CryptoJS.pad.Pkcs7
+             });
+         
+             // Create Laravel-compatible format
+             const payload = {
+                 iv: CryptoJS.enc.Base64.stringify(iv),
+                 value: encrypted.toString(),
+                 mac: CryptoJS.HmacSHA256(encrypted.toString(), ENCRYPTION_KEY).toString()
+             };
+         
+             return btoa(JSON.stringify(payload)); // Convert to Base64
+         }
+         
+         /**
+          * Decrypt Data (Laravel Compatible)
+          */
+         export function decryptData(encryptedData) {
+             const jsonPayload = JSON.parse(atob(encryptedData)); // Decode Base64
+         
+             const iv = CryptoJS.enc.Base64.parse(jsonPayload.iv);
+             const encryptedText = jsonPayload.value;
+         
+             // Decrypt
+             const decrypted = CryptoJS.AES.decrypt(encryptedText, CryptoJS.enc.Utf8.parse(ENCRYPTION_KEY), {
+                 iv: iv,
+                 mode: CryptoJS.mode.CBC,
+                 padding: CryptoJS.pad.Pkcs7
+             });
+         
+             return decrypted.toString(CryptoJS.enc.Utf8);
+         }
+[2025-02-12 22:00] U086A7MS6TU: Encrypted: eyJpdiI6Imx0ejhhSDFJOC9SVWZKck1GNEowZEE9PSIsInZhbHVlIjoiNUFzektSTHpYcERZYmlyV2ZpSytoZz09IiwibWFjIjoiYmI4NDBjZTY0YTg2ZmY3YzRlZWU0N2RiNWU5NDY4ZTQ1ZjhmN2M0YjczZTI3NTVmMTYxNjQ5MjA5ZmMzODFjOCJ9Decrypted: Hello Laravel!
+[2025-02-12 22:04] U086A1MVBKL: import CryptoJS from "crypto-js";
+         
+         const ENCRYPTION_KEY = CryptoJS.enc.Utf8.parse("aralnas8e0e9ar9g"); // Must be 16 bytes (128-bit key)
+         const IV_LENGTH = 16; // Laravel uses 16-byte IV
+         
+         /**
+          * Encrypt Data (Laravel Compatible)
+          */
+         export function encryptData(text) {
+             // Generate a random IV
+             const iv = CryptoJS.lib.WordArray.random(IV_LENGTH);
+         
+             // Encrypt text using AES-128-CBC
+             const encrypted = CryptoJS.AES.encrypt(text, ENCRYPTION_KEY, {
+                 iv: iv,
+                 mode: CryptoJS.mode.CBC,
+                 padding: CryptoJS.pad.Pkcs7
+             });
+         
+             // Generate MAC (HMAC-SHA256) for authentication
+             const mac = CryptoJS.HmacSHA256(
+                 iv.toString(CryptoJS.enc.Base64) + encrypted.toString(),
+                 ENCRYPTION_KEY
+             ).toString();
+         
+             // Create Laravel-compatible payload
+             const payload = {
+                 iv: CryptoJS.enc.Base64.stringify(iv),  // Base64 IV
+                 value: encrypted.toString(),            // Encrypted value
+                 mac: mac                                // MAC for integrity check
+             };
+         
+             return btoa(JSON.stringify(payload)); // Convert to Base64 string
+         }
+         
+         /**
+          * Decrypt Data (Laravel Compatible)
+          */
+         export function decryptData(encryptedData) {
+             const jsonPayload = JSON.parse(atob(encryptedData)); // Decode Base64
+         
+             const iv = CryptoJS.enc.Base64.parse(jsonPayload.iv);
+             const encryptedText = jsonPayload.value;
+         
+             // Verify MAC before decrypting
+             const macCheck = CryptoJS.HmacSHA256(
+                 jsonPayload.iv + encryptedText,
+                 ENCRYPTION_KEY
+             ).toString();
+         
+             if (macCheck !== jsonPayload.mac) {
+                 throw new Error("MAC validation failed. Data might be tampered with!");
+             }
+         
+             // Decrypt
+             const decrypted = CryptoJS.AES.decrypt(encryptedText, ENCRYPTION_KEY, {
+                 iv: iv,
+                 mode: CryptoJS.mode.CBC,
+                 padding: CryptoJS.pad.Pkcs7
+             });
+         
+             return decrypted.toString(CryptoJS.enc.Utf8);
+         }
+[2025-02-12 22:05] U086A7MS6TU: Encrypted: eyJpdiI6InplaHFDWUE4V3VOaTFZRlRMTm9FOGc9PSIsInZhbHVlIjoiWW81dE1NMjM0MFVtMnp6c0tpRTladz09IiwibWFjIjoiZTJmNmFhMjkyOGM3MjdhYmJkM2Y5NTk1YmUyMDEyNTgzOWIzNDQwODg1ODk1NmJlYTgxOTkxOTYxZmUxM2NiZiJ9Decrypted: Hello Laravel!
+[2025-02-24 21:37] U086A7MS6TU: 11360380846447
+[2025-04-02 21:34] U086A7MS6TU: {
+           "createTransactionRequest.transactionRequest.payment.creditCard.cardNumber": [
+             "The create transaction request.transaction request.payment.credit card.card number field must be a number."
+           ],
+           "createTransactionRequest.transactionRequest.payment.creditCard.expirationDate": [
+             "The create transaction request.transaction request.payment.credit card.expiration date field must be a valid date."
+           ],
+           "createTransactionRequest.transactionRequest.payment.creditCard.cardCode": [
+             "The create transaction request.transaction request.payment.credit card.card code field must be a number."
+           ],
+           "createTransactionRequest.transactionRequest.payment.creditCard.nameOnCard": [
+             "The create transaction request.transaction request.payment.credit card.name on card field format is invalid."
+           ],
+           "billingAddress.address1": [
+             "The billing address.address1 field must not be greater than 50 characters."
+           ],
+           "billingAddress.zipCode": [
+             "The selected billing address.zip code is invalid."
+           ]
+         }
+[2025-04-02 21:34] U086A7MS6TU: <https://mingle-stg-api.aqsatel.com/api/BuyFlow/CreateCustomer>
+[2025-04-02 21:34] U086A7MS6TU: {
+           "planId": 2044,
+           "orderType": "physical",
+           "billingPeriod": 30,
+           "paidAmount": "9.00",
+           "firstName": "aadil",
+           "lastName": "outworktech",
+           "email": "<mailto:aadilmalik96672@gmail.com|aadilmalik96672@gmail.com>",
+           "contactNo": "09999764493",
+           "orderTag": [
+             "Bundle"
+           ],
+           "service": {
+             "city": "Delhi",
+             "state": "Delhi",
+             "address1": "Azadpur delhi",
+             "address2": "",
+             "zipCode": "00051"
+           },
+           "mailing": {
+             "city": "Delhi",
+             "state": "Delhi",
+             "address1": "Azadpur delhi",
+             "address2": "",
+             "zipCode": "00051"
+           },
+           "creditCard": {
+             "cardNumber": "eyJpdiI6IndBR0l6ZHc5aTBJbldLWTFoY1hIVGc9PSIsInZhbHVlIjoiV2R3THViWG0wR2F4YjBmK2taSTNTZWVPWlkvM2tnQ2NEc242ZlZvWnR6WT0iLCJtYWMiOiI0NGRmYjNlNzgwYzY2Y2RkMGIzZjdkNTZmNzAwODY2MGQxYmRmODExM2JlOGQ0YjZlN2NhMjFjNjNmYTVkYTc5IiwidGFnIjoiIn0=",
+             "expirationDate": "eyJpdiI6ImM2Zk9ORXF3UUl2WVR3bldaVWxBbVE9PSIsInZhbHVlIjoidHVwVCtqYnl1VGhzeWRhMkRNSUZzQT09IiwibWFjIjoiOWM5M2E1OWE5NDc2NDc5OTk4YjFkZjAyZTEwY2VkYTA4YmM0ODRlZjVhNDZmYzc0ZmJiNjUzMDNiYTZjZjM0YiIsInRhZyI6IiJ9",
+             "cardCode": "eyJpdiI6IjEwdEFLaEZMTFo2R09uaDUva0g0bUE9PSIsInZhbHVlIjoiQldzaUVZWDdNRk9neWJ2REVPcUZKQT09IiwibWFjIjoiYjk1ZDhkMDJiZGRmODU3YmU1NWUxZDRmMTQxM2NkZjUyMjM0NGExYTdmOGUxZjQ3ZjBmODE0MDQ1NDJmMGYwMiIsInRhZyI6IiJ9",
+             "nameOnCard": "eyJpdiI6IkdvRDIzY013NGxTOFU5SVZXekFkMUE9PSIsInZhbHVlIjoiMUpOaG8rZ2t5eEtyWVE0QmRpNm5kcUhuUytPankrQWljOXVIR3FMVlBGYz0iLCJtYWMiOiIwYzgzYjhjMzQ3MTBmNDM5NTVmNWM0MmNjNDFjYzg2YmEwNGU5YmFmOTRhYThiZWFmYmRiYTk0OGFiMDA1YWQyIiwidGFnIjoiIn0=",
+             "cardZipCode": "eyJpdiI6Ikw1TVB6bDBoU0pHWnBWSExDaCtsbUE9PSIsInZhbHVlIjoidFhuUC9CaEsrYUd6RXUvTFB2T3VCZz09IiwibWFjIjoiMTkyMDBkZjA2NGQ4NGY3ZGQyZTQ3OWFiYTNmZGJmMmM4YjIyM2JiOTg0OWNmZjVlZDc2ZTMzNjkzYzYzNjY4MSIsInRhZyI6IiJ9",
+             "cardBillingAddress": "eyJpdiI6ImNjTTZsTXRKd2EzeDZnMHlHaWoyWnc9PSIsInZhbHVlIjoiOHg2RGdGV1VOZ245K0EvVjVkaHlRdXNWcjVpem1TQWJQVUtwTndpYmdMZz0iLCJtYWMiOiI3ZWMyNzYzZTU2Y2I4ZmQ0MGQwYTUxNDk5NWM4MDU2MzZmNDVmNGM4NmZkM2QxZmVmYjYwMjVmNWQ3MjQ3YmEwIiwidGFnIjoiIn0=",
+             "cardState": "eyJpdiI6InMwSGx5OHhXNUNTRzVlSk9RRFRHM0E9PSIsInZhbHVlIjoiUjlYVXJzeFViM1FjMTYzSHpyN251dz09IiwibWFjIjoiMmE4YzgxZjFjMTAxMGU2ZGMxZjViN2Y5ZTUxYTg5OWFhMzU3YjZiOWQ1NjMzYzc0YmNjZDY1MDhiMDZkZDQ5ZCIsInRhZyI6IiJ9",
+             "cardCity": "eyJpdiI6ImV5ZFRqN01rd2pXTC81UFVhK2Vvd3c9PSIsInZhbHVlIjoiM01ZVDIyRmRueWFKaTNNejZTcGdRQT09IiwibWFjIjoiMGUzMDY5MDc4NThhMDAxN2Y1MzZhMjk0N2QwMzk2MzRjMzA3MzdjZGVjM2YwMmRhNzgzZjhkNjNmMWZjZmU3MSIsInRhZyI6IiJ9"
+           },
+           "companyId": "UNITYCRM0021",
+           "userID": "1",
+           "source": "telco",
+           "usps": false
+         }
+[2025-04-07 18:36] U086A7MS6TU: URL - <https://mingle-stg-api.aqsatel.com/api/Pre-paid/OrderPortIn>,
+         
+         
+         
+         Payload - {
+           "CustomerId": "62",
+           "portInMdn": "3052994298",
+           "zipCode": "00051",
+           "ospAccountNumber": "31941",
+           "ospAccountPassword": "2034",
+           "companyId": "UNITYCRM0021",
+           "userID": "6"
+         }
+         
+         
+         
+         Response - {
+           "Status": false,
+           "msgCode": "API004",
+           "message": "Getting error from carrier.",
+           "error": {
+             "currentStep": 44,
+             "nextStep": "",
+             "portIn": "Failed",
+             "error": {
+               "error": "ICCID_NOT_FOUND"
+             }
+           },
+           "Token": null
+         }
+[2025-04-08 19:05] U086A7MS6TU: {
+           "Status": true,
+           "msgCode": "API000",
+           "message": "Success",
+           "data": {
+             "currentStep": 44,
+             "nextStep": 46,
+             "portIn": "Submitted"
+           },
+           "Token": null
+         }
+[2025-04-08 19:07] U086A7MS6TU: <https://docs.google.com/document/d/1oFhN1KtHRQCwv_1tdSXMiFkZTGpA0grINPXetRZt0eI/edit?usp=sharing>
+[2025-04-08 19:11] U086A7MS6TU: <https://docs.google.com/document/d/1-sWar0PouF_1O0w0vCHGcuS7gKRR6L_cJYYd4izNehE/edit?usp=sharing>
+[2025-04-16 21:13] U086A7MS6TU: 
+[2025-04-16 21:25] U086A7MS6TU: 80998943436
+[2025-05-02 01:02] U086A7MS6TU: irfan shab update kardena karne ke bad
+    [2025-05-02 21:04] U086A1MVBKL: Alright sir..
+    ---end thread---
+[2025-05-14 19:22] U086A7MS6TU: api/Plan/Plan-Profile
+[2025-05-14 19:28] U086A7MS6TU: 1. CustomerId
+         2. 62
+         3. planId
+         4. 6641
+         5. amount
+         6. 420
+         7. billingAddress[address1]
+         8. User Address
+         9. billingAddress[address2]
+         10. billingAddress[zipCode]
+         11. 10001
+         12. creditCard[cardNumber]
+         13. 4111111111111111
+         14. creditCard[expirationDate]
+         15. 2029-12
+         16. creditCard[cardCode]
+         17. 123
+         18. creditCard[nameOnCard]
+         19. Aadil Khan
+         20. scheduleDate
+         21. 05-14-2025 19:25:21
+         
+[2025-05-15 20:49] U086A7MS6TU: <https://api.aqsatel.com/api/Pre-paid/GetEncrypt>
+[2025-05-15 20:53] U086A7MS6TU: BuyFlow/CreateCustomer
+[2025-06-02 20:52] U086A1MVBKL: 'reportType' =&gt; 'nullable|in:Customer,User',
+                         'CustomerId' =&gt; 'nullable|integer|required_if:reportType,Customer,null|exists:tbl_customers,id',
+                         'page' =&gt; 'nullable|numeric',
+                         'companyId' =&gt; 'required',
+                         'userID' =&gt; 'required|integer',
+                         'NoteTypeID' =&gt; 'nullable|integer',
+                         'logType' =&gt; 'nullable|array',
+                         'logType.*' =&gt; 'in:activity,note,ticketLog,poLog',
+                         'range' =&gt; 'nullable|in:Today,Yesterday,Week,Month,Year'
+[2025-07-30 20:48] U086A1MVBKL: Make sure Origin  should be <http://localhost:3000>
+[2025-07-30 20:56] U086A7MS6TU: {
+             "status": false,
+             "message": "Access Denied? User not found! by Resource",
+             "data": null
+         }
+    [2025-07-30 20:57] U086A1MVBKL: Looking like User not available..
+    [2025-07-30 20:57] U086A1MVBKL: please share credentials...!
+    [2025-07-30 20:57] U086A7MS6TU: {
+                 "userName": "AailKhan",
+                 "password": "AadilKhan@123",
+                 "companyId": "UNITYCRM0021"
+             }
+    [2025-07-30 20:58] U086A7MS6TU: my bad spelling mistake
+    [2025-07-30 20:59] U086A1MVBKL: okay
+    [2025-07-30 20:59] U086A1MVBKL: User: AadilKhan
+    [2025-07-30 20:59] U086A1MVBKL: now working..:+1::skin-tone-2:
+    ---end thread---
+[2025-07-30 20:56] U086A7MS6TU: irfan shaab abh to login hi nhi ho rha h
+[2025-08-05 21:25] U086A7MS6TU: Here's the step-by-step process to get your Public Client Key for Accept.js:
+         
+           Step 1: Log into <http://Authorize.Net|Authorize.Net> Sandbox
+         
+           - Go to: <https://sandbox.authorize.net/>
+           - Log in with your sandbox merchant account credentials
+         
+           Step 2: Navigate to Security Settings
+         
+           1. Click on "Account" (top menu)
+           2. Select "Security Settings" from the dropdown
+           3. Look for "Manage Public Client Key" section
+         
+           Step 3: Generate Public Client Key
+         
+           1. In the "Manage Public Client Key" section:
+             - If you don't have one: Click "Generate New Public Client Key"
+             - If you already have one: You'll see it listed (it starts with letters/numbers)
+         
+           Step 4: Copy the Key
+         
+           - Copy the generated Public Client Key
+           - It will look something like: 9B2E9W3K4A5X7C8D2F1G3H4J5K6L7M8N
+         
+           Step 5: Update Your Environment File
+         
+           Replace this line in your environment.dev.ts:
+           PUBLIC_CLIENT_KEY: 'YOUR_SANDBOX_PUBLIC_CLIENT_KEY',
+           With your actual key:
+           PUBLIC_CLIENT_KEY: '9B2E9W3K4A5X7C8D2F1G3H4J5K6L7M8N', // Your actual key here
+         
+           Alternative Navigation Path:
+         
+           If you can't find "Manage Public Client Key":
+           1. Account ΓåÆ Settings ΓåÆ Security Settings
+           2. Account ΓåÆ API Credentials &amp; Keys
+           3. Look for "Public Client Key" or "Accept.js" section
+[2025-09-18 19:52] U086A7MS6TU: <https://manage-api.aqsatel.com/api/subscription/9609107/edit>
+         
+         
+         {
+           "userID": "default-user",
+           "companyId": "UNITYCRM0021",
+           "cardNumber": "4111111111111111",
+           "cardExpiryDate": "2029-12",
+           "cardCode": "123",
+           "subscriptionId": 9609107,
+           "CustomerId": 112,
+           "billingInfo": {
+             "firstName": "Aadil",
+             "lastName": "Khan",
+             "phone": "",
+             "address": "",
+             "address2": "",
+             "city": "",
+             "state": "",
+             "zip": "",
+             "country": "US"
+           }
+         }
+         
+         
+         
+         
+         {
+           "status": false,
+           "message": "Internal Server Error, please contact support",
+           "error": "Trying to access array offset on value of type bool"
+         }
+[2025-10-08 05:10] U086A1MVBKL: Hi adil,
+         You can test multiple company access with your UserName: *AadilKhan*
+[2025-10-08 11:55] U086A7MS6TU: Asalam alekum ,
+[2025-10-08 11:55] U086A7MS6TU: 
+    [2025-10-10 21:06] U086A1MVBKL: walekumassalam
+             
+             it is available now
+    ---end thread---
+[2025-10-08 11:55] U086A7MS6TU: ombeee logo missing in api response
+    [2025-10-10 21:06] U086A1MVBKL: available i think!
+    [2025-10-10 21:07] U086A7MS6TU: yes sir but jb msg kiya tha tb nhi tha
+    [2025-10-10 21:07] U086A1MVBKL: right
+    ---end thread---
+[2025-10-08 13:51] U086A7MS6TU: 
+[2025-10-08 13:51] U086A7MS6TU: 
+[2025-10-08 13:52] U086A7MS6TU: 
+[2025-10-08 13:53] U086A7MS6TU: irfan shaab in logo bhi add kardo ek property bnado navicon karke company specific
+[2025-10-08 13:53] U086A7MS6TU: 
+[2025-10-10 21:07] U086A1MVBKL: okay let me update you back!
+[2025-10-15 16:35] U086A7MS6TU: 
+[2025-10-15 17:23] U086A7MS6TU: <https://manage-api.aqsatel.com/api/integration/getDeafultSubscriptionType?companyId=UNITYCRM0021&amp;userID=176>
+[2025-10-15 17:24] U086A1MVBKL: paymentMethodToken: XXXXXXX
+[2025-10-16 14:39] U086A7MS6TU: Asalamalekum , these apis response 403 Forbidden
+         {
+           "status": false,
+           "message": "Access Denied"
+         }
+         
+         
+         
+         
+         <https://api-prepaid-omb.edgebss.com/api/system/agents-list-no-page?companyId=UNITYCRM0021>
+         <https://api-prepaid-omb.edgebss.com/api/unity/viewAccountDetail/5?companyId=UNITYCRM0021&amp;userID=5>
+    [2025-10-16 19:07] U086A1MVBKL: walekumassalam
+    [2025-10-16 19:07] U086A1MVBKL: which username you logged-in?
+    [2025-10-16 19:08] U086A7MS6TU: 5 in ombee
+    [2025-10-16 19:09] U086A1MVBKL: now check!
+    ---end thread---
+[2025-11-03 20:47] U086A7MS6TU: <https://api.aqsatel.com/api/system/resource/update/219>
+         
+         {
+           "Description": "Plan Change",
+           "DisplayName": "Plan Change",
+           "ResourceTypeID": 3,
+           "Name": "PLAN_CHANGE",
+           "NavIconClass": "",
+           "UrlRoute": "",
+           "IsActive": 1,
+           "ParentId": "",
+           "UpdatedBy": "8880",
+           "companyId": "UNITYCRM0021",
+           "userID": "8880"
+         }
+[2025-12-09 20:25] U086A7MS6TU: <https://api.aqsatel.com/api/Authorization/RefreshToken>
+         
+         every time it will give 401 error
+[2025-12-19 19:30] U086A1MVBKL: <https://app.asana.com/1/1208184324533131/project/1211010296418504/task/1208184193416777?focus=true>
+[2025-12-29 17:14] U086A7MS6TU: <https://app.asana.com/1/1208184324533131/task/1212598872072562>
+[2026-02-04 20:26] U086A7MS6TU: <https://docs.google.com/document/d/1lW06ZMRXbl7l7opu2_1b4RoWHj00Q5jMlgJEuDvhU1M/edit?usp=sharing>
+[2026-02-09 21:47] U086A1MVBKL: <https://meet.google.com/evb-dbms-jym>
+[2026-02-11 07:49] U086A1MVBKL: Aadil staging working fine!
+         you can test..
+         *Note:* We will also try to come asap today so we can collaborate!
+    [2026-02-11 07:49] U086A1MVBKL: Also you can call to robin for any query!
+    ---end thread---
+[2026-02-18 00:20] U086A7MS6TU: 
+[2026-02-24 02:47] U086A7MS6TU: 
+[2026-02-24 02:49] U086A7MS6TU: // import { CONTENT_CONFIG } from "src/assets/content_config";
+         export const environment = {
+           production: false,
+           version: '0.0.1',
+           //   content: CONTENT_CONFIG,
+           G_CAPTCHA_SITE_KEY: "6LfAuBgpAAAAAJNyzQNZS1qgS69LVWD37CcmH3D",
+           G_CAPTCHA_SECRET_KEY: "6LfAuBgpAAAAAFIf5zPZGy_yI54hAooCunpIrRre",
+           COMPANY_ID: "UNITYCRM0021",
+         
+           CAS_BASE_RUL:'<https://identity.aqsatel.com/>',
+           BASE_API: "<https://api.aqsatel.com/>",
+           AQSATEL_API: "<https://api.aqsatel.com/>",
+           Prepaid_Mingle_API: "<https://prepaid-api.aqsatel.com/>",
+         
+         
+           sentryAuthToken: '[REDACTED]',
+         
+           UNITY_BUYFLOW: "<https://prepaid.unitywireless.com>",
+           MINGLE_BUYFLOW: "<https://prepaid.minglemobile.com>",
+         
+           USER_ID: "1",
+           FETCH_DATA_REPORT_TABLE_INTERVAL: 3,
+           PREPAID_UNITYWIRELESS: "<https://prepaid.unitywireless.com/>",
+         
+           MINGLE_MOBILE: "<https://minglemobile.com>",
+           // session timeout or user inactivity constants
+           INACTIVITY_SCREEN_TIME_IN_MINIUTES: 60,
+           JWT_EXPIRATION_TIME_IN_MINUTES: 60,
+           JWT_EXPIRATION_WARNING_TIME_IN_MINUTES: 5,
+           INACTIVITY_SCREEN_TIMEOUT_TIME_IN_Millisconds: 60000,
+           // notification keys
+           REVERB_APP_KEY: 'l1ylkjx1fe40lqlskwce',
+           REVERB_HOST: '<http://prepaid-api.aqsatel.com|prepaid-api.aqsatel.com>',
+           REVERB_PORT: 8081,
+           REVERB_SCHEME: 'http',
+           //searchHistoryRetention Variables
+           searchHistoryStorageBasis: "days", // Use 'days' or 'login'
+           searchHistoryDaysToKeep: 2, // default days to retain records if day-based is selected
+           // searchHistoryDaysToKeep will totally irrelevent in case of searchHistoryStorageBasis= login
+           SENTRY_AUTH_TOKEN: '[REDACTED]',
+           // sentryAuthToken:'[REDACTED]',
+           // Logging controls
+           enableConsoleLogs: true,
+           TE_AGENT_BASE_URL: '<https://assistance.telcoedge.com>',
+           COMPANY_INFO: {
+             unityWireless: {
+               phoneNo: '<tel:9546136051|(954) 613 6051>',
+               officialName: 'Unity Wireless',
+               supportEmail: '<mailto:support@gounitywireless.com|support@gounitywireless.com>',
+               companyAddress: '21113 Johnson St. Ste 101 Pembroke Pines FL 33029',
+               copyrightDescription: '┬⌐ 2024 Unity Wireless All Rights Reserved.'
+             },
+             mingleMobile: {
+               phoneNo: '<tel:8009746122|(800) 974 6122>',
+               officialName: 'Mingle Mobile',
+               supportEmail: '<mailto:support@minglemobile.com|support@minglemobile.com>',
+               companyAddress: '21113 Johnson St. Ste 101 Pembroke Pines FL 33029',
+               copyrightDescription: '┬⌐ 2024 Mingle Mobile All Rights Reserved.'
+             }
+           },
+           AUTHORIZE_NET: {
+             API_LOGIN_ID: 'YOUR_DEV_API_LOGIN_ID', // Replace with actual dev API Login ID
+             PUBLIC_CLIENT_KEY: 'YOUR_DEV_PUBLIC_CLIENT_KEY', // Replace with actual dev Public Client Key
+             SCRIPT_URL: '<https://js.authorize.net/v1/Accept.js>',
+             API_ENDPOINT: '<https://apitest.authorize.net/xml/v1/request.api>'
+           },
+         
+           // Stripe Configuration (Development/Sandbox)
+           STRIPE_PUBLISHABLE_KEY: 'pk_test_f4XYknGSOAkXbyu3eYou13Tz00Q9GG6ILN', // Replace with actual Stripe test publishable key
+         
+           // Braintree Configuration (Development/Sandbox)
+           BRAINTREE: {
+             ENVIRONMENT: 'sandbox',
+             TOKENIZATION_KEY: 'YOUR_DEV_BRAINTREE_TOKENIZATION_KEY' // Replace with actual Braintree sandbox tokenization key
+           }
+         };
+         
+         // <http://Authorize.Net|Authorize.Net> Accept.js Configuration (Development)
+[2026-02-25 00:08] U086A7MS6TU: viewAccountDetail
+         
+         irfan shaab new api create karne ki jarurat nhi we have one for user details
+[2026-02-25 05:23] U086A7MS6TU: Irfan shaab
+[2026-02-25 05:24] U086A7MS6TU: Login cookies wala ho gya h to bta dijiye kya change karna
+[2026-02-25 06:05] U086A7MS6TU: irfan shab connect kare ?
+    [2026-02-25 06:13] U086A1MVBKL: <https://meet.google.com/caj-ynbk-ftv>
+    [2026-02-25 07:22] U086A1MVBKL: yes im here!
+             <https://meet.google.com/caj-ynbk-ftv>
+    ---end thread---
+[2026-02-25 06:15] U086A1MVBKL: <https://app.asana.com/1/1208184324533131/project/1209219048644094/task/1213409322928818?focus=true>
+[2026-02-25 06:37] U086A7MS6TU: REVERB_APP_KEY: 'l1ylkjx1fe40lqlskwce',
+    [2026-02-25 07:20] U086A1MVBKL: Done
+    ---end thread---
+[2026-02-25 07:02] U086A7MS6TU: irfan shab cors error arha hai
+    [2026-02-25 07:21] U086A1MVBKL: are you calling this one?
+             
+             <https://identity-stg.aqsatel.com/api/CAS/signout>
+    [2026-02-25 07:22] U086A7MS6TU: Please connct on meet
+    [2026-02-25 07:22] U086A7MS6TU: <https://meet.google.com/vui-wvkk-zqv>
+    ---end thread---
+[2026-02-25 07:08] U086A7MS6TU: <@U086A1MVBKL> Sir push nhi hua abhi ?
+[2026-02-25 07:22] U086A1MVBKL: yes im here!
+         <https://meet.google.com/caj-ynbk-ftv>
+[2026-02-25 07:45] U086A1MVBKL: X-Client-Code: CRM
+    [2026-02-25 07:46] U086A1MVBKL: 
+    ---end thread---
+[2026-02-25 07:53] U086A7MS6TU: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL0NBUy9sb2dpbiIsImlhdCI6MTc3MTk4NjIwNSwiZXhwIjoxNzcyMDcyNjA1LCJuYmYiOjE3NzE5ODYyMDUsImp0aSI6ImNaN3YwWXF3aW1YZWZ0eWUiLCJzdWIiOiIxNzYiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.8Vt_abp0SFvLvk6DiPNbyUd7qDzvSeGnK5KpbazuRB8
+[2026-02-25 08:06] U086A7MS6TU: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL0NBUy9sb2dpbiIsImlhdCI6MTc3MTk4Njk2NCwiZXhwIjoxNzcyMDczMzY0LCJuYmYiOjE3NzE5ODY5NjQsImp0aSI6Im4wTThHb1lacXdOdEZYMDciLCJzdWIiOiIxNzYiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3IiwiYXVkIjoiaHR0cHM6Ly9tYW5hZ2UtYXBpLmFxc2F0ZWwuY29tIn0.JKW5_scHeYGnIIbtF-4lfiDJZcQsvr-2McF2d2y7LlM
+[2026-02-25 09:06] U086A7MS6TU: The backend changes were made but aren't applying to api/CAS/tokenRefresh. Tell the backend
+           team to check these:
+         
+           1. Check paths in config/cors.php
+         
+           The path must match the endpoint:
+           'paths' =&gt; ['api/*', 'CAS/*', 'api/CAS/*'],  // must cover tokenRefresh
+         
+           2. CORS middleware must be first in Kernel.php
+         
+           protected $middleware = [
+               \Illuminate\Http\Middleware\HandleCors::class,  // ΓåÉ must be FIRST
+               \App\Http\Middleware\TrustProxies::class,
+               // ... rest
+           ];
+         
+           3. Clear config cache after changes
+         
+           php artisan config:clear
+           php artisan cache:clear
+           php artisan route:clear
+         
+           4. Check if OPTIONS method is allowed on that route
+         
+           Route::options('api/CAS/tokenRefresh', fn() =&gt; response('', 200));
+           // OR use
+           Route::match(['options', 'post'], 'api/CAS/tokenRefresh', ...);
+         
+           ---
+[2026-02-25 09:37] U086A1MVBKL: Aadil did you sent withCredentials:true?
+[2026-02-25 18:07] U086A7MS6TU: Yes
+[2026-02-26 02:12] U086A1MVBKL: <https://old-mirrors-smoke.loca.lt/>
+[2026-02-26 03:35] U086A7MS6TU: 
+[2026-02-27 00:40] U086A1MVBKL: // Cookie-based refresh via CAS (refresh token is stored in HttpOnly cookie)
+         ```return this.performDirectTokenRefresh(refreshRequest);```
+[2026-02-27 00:41] U086A1MVBKL: *token.service.ts*
+    [2026-02-27 00:41] U086A1MVBKL: 
+    ---end thread---
+[2026-02-27 00:42] U086A1MVBKL: *crm_v2/src/environments/environment.local.ts*
+    [2026-02-27 00:42] U086A1MVBKL: import { environment as devEnvironment } from './environment.dev';
+             
+             // Local development environment.
+             // Uses same-origin `/api/...` so `ng serve` proxy can forward to local CAS.
+             export const environment = {
+               ...devEnvironment,
+               CAS_BASE_RUL: '/',
+             };
+    ---end thread---
+[2026-02-27 00:42] U086A1MVBKL: *crm_v2/src/app/core/services/auth-new.service.ts*
+    [2026-02-27 00:42] U086A1MVBKL: 
+    ---end thread---
+[2026-02-27 00:43] U086A1MVBKL: *crm_v2/src/app/core/services/api-client.service.ts*
+    [2026-02-27 00:43] U086A1MVBKL: 
+    ---end thread---
+[2026-02-27 00:43] U086A1MVBKL: *crm_v2/proxy.local.json*
+    [2026-02-27 00:43] U086A1MVBKL: {
+               "/api": {
+                 // "target": "<http://localhost:8084>",
+                 "target": "<https://identity-stg.aqsatel.com>",x
+                 "secure": false,
+                 "changeOrigin": true,
+                 "logLevel": "warn"
+               }
+             }
+    ---end thread---
+[2026-02-27 00:44] U086A1MVBKL: *crm_v2/package.json*
+    [2026-02-27 00:44] U086A1MVBKL: {
+               "name": "tibss-next",
+               "version": "1.0.0",
+               "description": "TIBSS Redesign - Modern Telecom Business Support System",
+               "scripts": {
+                 "ng": "ng",
+                 "start": "ng serve",
+                 "start:local": "ng serve --configuration local --port 4200",
+                 "build": " ng build",
+                 "build:prod": " ng build --configuration production",
+                 "build:dev": " ng build --configuration development",
+                 "watch": " ng build --watch --configuration development",
+                 "test": " ng test",
+                 "test:ci": " ng test --watch=false --browsers=ChromeHeadless --code-coverage",
+                 "e2e": " ng e2e",
+                 "lint": " ng lint",
+                 "lint:fix": " ng lint --fix",
+                 "prettier": " prettier --write \"src/**/*.{ts,html,scss,json}\"",
+                 "prettier:check": " prettier --check \"src/**/*.{ts,html,scss,json}\"",
+                 "analyze": " ng build --stats-json &amp;&amp; npx webpack-bundle-analyzer dist/tibss-next/stats.json",
+                 "prepare": " husky install"
+               },
+               "private": true,
+               "dependencies": {
+                 "@angular/animations": "^18.2.13",
+                 "@angular/cdk": "^18.2.14",
+                 "@angular/common": "^18.0.0",
+                 "@angular/compiler": "^18.0.0",
+                 "@angular/core": "^18.0.0",
+                 "@angular/forms": "^18.0.0",
+                 "@angular/material": "^18.2.14",
+                 "@angular/platform-browser": "^18.0.0",
+                 "@angular/platform-browser-dynamic": "^18.0.0",
+                 "@angular/router": "^18.0.0",
+                 "@angular/service-worker": "^18.0.0",
+                 "@fortawesome/fontawesome-free": "^7.0.0",
+                 "@kolkov/angular-editor": "^2.1.0",
+                 "@ng-bootstrap/ng-bootstrap": "^15.0.0",
+                 "@ng-select/ng-select": "^10.0.4",
+                 "@ngrx/component-store": "^18.0.0",
+                 "@ngrx/effects": "^18.0.0",
+                 "@ngrx/router-store": "^18.0.0",
+                 "@ngrx/store": "^18.0.0",
+                 "@ngrx/store-devtools": "^18.0.0",
+                 "@popperjs/core": "^2.11.8",
+                 "@stripe/stripe-js": "^8.6.0",
+                 "@tanstack/angular-table": "^8.21.3",
+                 "@tinymce/tinymce-angular": "^9.0.0",
+                 "apexcharts": "^3.50.0",
+                 "braintree-web": "^3.134.0",
+                 "braintree-web-drop-in": "^1.46.0",
+                 "chart.js": "^4.2.1",
+                 "crypto-js": "^4.2.0",
+                 "dayjs": "^1.11.10",
+                 "feather-icons": "^4.29.2",
+                 "gsap": "^3.13.0",
+                 "html2canvas": "^1.4.1",
+                 "jspdf": "^3.0.1",
+                 "laravel-echo": "^1.16.1",
+                 "lodash": "^4.17.21",
+                 "ng-apexcharts": "1.11.0",
+                 "ng2-charts": "^5.0.4",
+                 "ng2-flatpickr": "^9.0.0",
+                 "ngx-indexed-db": "^19.4.3",
+                 "ngx-webstorage": "^18.0.0",
+                 "primeicons": "^6.0.1",
+                 "primeng": "^16.9.1",
+                 "pusher-js": "^8.4.0-rc2",
+                 "rxjs": "~7.8.0",
+                 "sweetalert2": "^11.22.0",
+                 "tinymce": "^7.9.1",
+                 "tslib": "^2.3.0",
+                 "uuid": "^10.0.0",
+                 "zone.js": "~0.14.3"
+               },
+               "devDependencies": {
+                 "@angular-devkit/build-angular": "^18.0.0",
+                 "@angular-eslint/schematics": "^20.1.1",
+                 "@angular/cli": "^18.0.0",
+                 "@angular/compiler-cli": "^18.0.0",
+                 "@cypress/schematic": "^2.5.0",
+                 "@mertasan/tailwindcss-variables": "^2.7.0",
+                 "@tailwindcss/forms": "^0.5.10",
+                 "@tailwindcss/typography": "^0.5.10",
+                 "@testing-library/angular": "^16.0.0",
+                 "@types/jasmine": "~5.1.0",
+                 "@types/lodash": "^4.17.0",
+                 "@types/node": "^20.11.0",
+                 "@types/uuid": "^10.0.0",
+                 "@typescript-eslint/eslint-plugin": "^7.0.0",
+                 "@typescript-eslint/parser": "^7.0.0",
+                 "autoprefixer": "^10.4.17",
+                 "cypress": "^13.6.0",
+                 "eslint": "^8.56.0",
+                 "eslint-config-prettier": "^9.1.0",
+                 "eslint-plugin-prettier": "^5.1.0",
+                 "husky": "^9.0.0",
+                 "jasmine-core": "~5.1.0",
+                 "karma": "~6.4.0",
+                 "karma-chrome-launcher": "~3.2.0",
+                 "karma-coverage": "~2.2.0",
+                 "karma-jasmine": "~5.1.0",
+                 "karma-jasmine-html-reporter": "~2.1.0",
+                 "lint-staged": "^15.2.0",
+                 "patch-package": "^8.0.0",
+                 "postcss": "^8.4.33",
+                 "prettier": "^3.2.0",
+                 "tailwindcss": "^3.4.0",
+                 "typescript": "~5.4.0",
+                 "webpack-bundle-analyzer": "^4.10.0"
+               },
+               "lint-staged": {
+                 "src/**/*.{ts,html,scss,json}": [
+                   "prettier --write",
+                   "eslint --fix"
+                 ]
+               },
+               "engines": {
+                 "node": "&gt;=18.19.0",
+                 "npm": "&gt;=9.0.0"
+               }
+             }
+    ---end thread---
+[2026-02-27 00:44] U086A1MVBKL: *crm_v2/angular.json*
+    [2026-02-27 00:44] U086A1MVBKL: {
+               "$schema": "./node_modules/@angular/cli/lib/config/schema.json",
+               "version": 1,
+               "newProjectRoot": "projects",
+               "projects": {
+                 "tibss-next": {
+                   "projectType": "application",
+                   "schematics": {
+                     "@schematics/angular:component": {
+                       "style": "scss",
+                       "standalone": true,
+                       "skipTests": false
+                     },
+                     "@schematics/angular:directive": {
+                       "standalone": true,
+                       "skipTests": false
+                     },
+                     "@schematics/angular:pipe": {
+                       "standalone": true,
+                       "skipTests": false
+                     }
+                   },
+                   "root": "",
+                   "sourceRoot": "src",
+                   "prefix": "app",
+                   "architect": {
+                     "build": {
+                       "builder": "@angular-devkit/build-angular:browser",
+                       "options": {
+                         "outputPath": "dist/tibss-next",
+                         "index": "src/index.html",
+                         "main": "src/main.ts",
+                         "polyfills": [
+                           "zone.js"
+                         ],
+                         "tsConfig": "tsconfig.app.json",
+                         "inlineStyleLanguage": "scss",
+                         "assets": [
+                           "src/favicon.ico",
+                           "src/assets",
+                           "src/manifest.json"
+                         ],
+                         "styles": [
+                           "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+                           "node_modules/@angular/cdk/overlay-prebuilt.css",
+                           "primeng/resources/themes/lara-light-blue/theme.css",
+                           "primeng/resources/primeng.min.css",
+                           "primeicons/primeicons.css",
+                           "node_modules/@ng-select/ng-select/themes/default.theme.css",
+                           "src/styles.scss"
+                         ],
+                         "scripts": [
+                           "node_modules/feather-icons/dist/feather.min.js"
+                         ],
+                         "serviceWorker": true,
+                         "ngswConfigPath": "ngsw-config.json",
+                         "allowedCommonJsDependencies": [
+                           "canvg",
+                           "raf",
+                           "rgbcolor",
+                           "apexcharts",
+                           "sweetalert2",
+                           "pusher-js",
+                           "html2canvas",
+                           "crypto-js",
+                           "core-js/modules/es.array.index-of.js",
+                           "core-js/modules/es.array.iterator.js",
+                           "core-js/modules/es.array.reduce.js",
+                           "core-js/modules/es.array.reverse.js",
+                           "core-js/modules/es.promise.js",
+                           "core-js/modules/es.regexp.to-string.js",
+                           "core-js/modules/es.string.ends-with.js",
+                           "core-js/modules/es.string.includes.js",
+                           "core-js/modules/es.string.match.js",
+                           "core-js/modules/es.string.replace.js",
+                           "core-js/modules/es.string.split.js",
+                           "core-js/modules/es.string.starts-with.js",
+                           "core-js/modules/es.string.trim.js",
+                           "core-js/modules/web.dom-collections.iterator.js"
+                         ]
+                       },
+                       "configurations": {
+                         "production": {
+                           "budgets": [
+                             {
+                               "type": "initial",
+                               "maximumWarning": "2mb",
+                               "maximumError": "5mb"
+                             },
+                             {
+                               "type": "anyComponentStyle",
+                               "maximumWarning": "150kb",
+                               "maximumError": "300kb"
+                             }
+                           ],
+                           "fileReplacements": [
+                             {
+                               "replace": "src/environments/environment.ts",
+                               "with": "src/environments/environment.prod.ts"
+                             }
+                           ],
+                           "outputHashing": "all",
+                           "sourceMap": false,
+                           "optimization": true,
+                           "extractLicenses": true,
+                           "namedChunks": false
+                         },
+                         "development": {
+                           "buildOptimizer": false,
+                           "optimization": false,
+                           "vendorChunk": true,
+                           "extractLicenses": false,
+                           "sourceMap": true,
+                           "namedChunks": true,
+                           "fileReplacements": [
+                             {
+                               "replace": "src/environments/environment.ts",
+                               "with": "src/environments/environment.dev.ts"
+                             }
+                           ]
+                         },
+                         "local": {
+                           "buildOptimizer": false,
+                           "optimization": false,
+                           "vendorChunk": true,
+                           "extractLicenses": false,
+                           "sourceMap": true,
+                           "namedChunks": true,
+                           "fileReplacements": [
+                             {
+                               "replace": "src/environments/environment.ts",
+                               "with": "src/environments/environment.local.ts"
+                             }
+                           ]
+                         }
+                       },
+                       "defaultConfiguration": "production"
+                     },
+                     "serve": {
+                       "builder": "@angular-devkit/build-angular:dev-server",
+                       "configurations": {
+                         "production": {
+                           "buildTarget": "tibss-next:build:production"
+                         },
+                         "development": {
+                           "buildTarget": "tibss-next:build:development"
+                         },
+                         "local": {
+                           "buildTarget": "tibss-next:build:local",
+                           "proxyConfig": "proxy.local.json"
+                         }
+                       },
+                       "defaultConfiguration": "development"
+                     },
+                     "extract-i18n": {
+                       "builder": "@angular-devkit/build-angular:extract-i18n",
+                       "options": {
+                         "buildTarget": "tibss-next:build"
+                       }
+                     },
+                     "test": {
+                       "builder": "@angular-devkit/build-angular:karma",
+                       "options": {
+                         "polyfills": [
+                           "zone.js",
+                           "zone.js/testing"
+                         ],
+                         "tsConfig": "tsconfig.spec.json",
+                         "inlineStyleLanguage": "scss",
+                         "assets": [
+                           "src/favicon.ico",
+                           "src/assets"
+                         ],
+                         "styles": [
+                           "node_modules/@fortawesome/fontawesome-free/css/all.min.css",
+                           "node_modules/@ng-select/ng-select/themes/default.theme.css",
+                           "src/styles.scss"
+                         ],
+                         "scripts": [
+                           "node_modules/feather-icons/dist/feather.min.js"
+                         ]
+                       }
+                     },
+                     "lint": {
+                       "builder": "@angular-eslint/builder:lint",
+                       "options": {
+                         "lintFilePatterns": [
+                           "src/**/*.ts",
+                           "src/**/*.html"
+                         ]
+                       }
+                     }
+                   }
+                 }
+               },
+               "cli": {
+                 "analytics": false,
+                 "schematicCollections": [
+                   "@angular-eslint/schematics"
+                 ]
+               },
+               "schematics": {
+                 "@angular-eslint/schematics:application": {
+                   "setParserOptionsProject": true
+                 },
+                 "@angular-eslint/schematics:library": {
+                   "setParserOptionsProject": true
+                 }
+               }
+             }
+    ---end thread---
+[2026-02-27 06:08] U086A1MVBKL: 
+[2026-02-27 07:37] U086A7MS6TU: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL0NBUy9sb2dpbiIsImlhdCI6MTc3MjE1Nzk5NCwiZXhwIjoxNzcyMjQ0Mzk0LCJuYmYiOjE3NzIxNTc5OTQsImp0aSI6Im9Rd0tNNnZObGlpREJkdUQiLCJzdWIiOiIxNzYiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3IiwiYXVkIjoiaHR0cHM6Ly9tYW5hZ2UtYXBpLmFxc2F0ZWwuY29tIn0.W_r_LxPXZr9_rfHMPq1Oc8IrFXtmlZd_oxnfaAJox9Q
+[2026-02-27 08:05] U086A7MS6TU: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL0NBUy9sb2dpbiIsImlhdCI6MTc3MjE1OTY3NiwiZXhwIjoxNzcyMjQ2MDc2LCJuYmYiOjE3NzIxNTk2NzYsImp0aSI6IkNRUVA0QWFTNHptNWpDTFkiLCJzdWIiOiIxNzYiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3IiwiY2xpZW50X2lkIjoxLCJjbGllbnRfY29kZSI6IkNSTSIsInJvbGVfaWQiOjIsImF1ZCI6IkNSTSIsImdyb3VwX2lkcyI6WzRdLCJ1c2VyX3R5cGUiOjEsImNvbXBhbnlfaWQiOjEsInR0bF9taW51dGVzIjo1MCwicmVmcmVzaF90dGxfaG91cnMiOjcyMH0.PNRaZCJkdBlPX28jo9hiyNtbonigCYO4CX2D_Gt6lTk
+[2026-02-27 08:13] U086A1MVBKL: Token refresh is calling multiple time by login success!
+[2026-03-10 01:32] U086A1MVBKL: <https://app.asana.com/1/1208184324533131/project/1209257053021661/task/1213593082680692?focus=true>
+[2026-03-11 02:21] U086A7MS6TU: 1. companyId
+         2. : 
+         3. "unity"
+         4. userID
+         5. : 
+         6. 176
+         7. userName
+         8. : 
+         9. "AadilKhan"
+         
+[2026-03-12 06:18] U086A1MVBKL: ```An error occurred during login.```
+[2026-03-12 22:17] U086A7MS6TU: Access Denied? Refresh token not found
+[2026-03-16 21:57] U086A7MS6TU: <https://app.asana.com/1/1208184324533131/project/1213563944116941/task/1213645830767689?focus=true>
+[2026-03-16 23:04] U086A1MVBKL: Trip Mann (2011999)
+         
+         ```I see this customer today called to do topup, shows in the notes the payment failed however it seems like payment was success and customer was topped up 10Gb for $20.
+         
+         Can you have Owesh elaborate to better understand what happened?```
+         When Owesh attempted to take the payment, it initially showed as payment declined. After refreshing the CRM, it appeared as successful, but the data was not added. Upon refreshing the CRM again, the status showed payment declined.
+         Due to this, Owesh noted the payment as failed and informed the customer accordingly. However, it later appears that the payment has been processed successfully. Owesh has been advised to call the customer back and inform them that the payment has been processed successfully.
+[2026-03-17 06:05] U086A7MS6TU: <https://docs.google.com/document/d/1rew-5XOt73jNofkgOoQURTxjU8BhAY0TL34iL48zl_8/edit?usp=sharing>
+[2026-03-27 03:45] U086A1MVBKL: Hi aadil,
+[2026-03-27 03:47] U086A1MVBKL: please have a look!
+         <https://app.asana.com/1/1208184324533131/project/1209257053021661/task/1213824652396727?focus=true>
+[2026-04-06 21:08] U086A7MS6TU: <https://app.asana.com/1/1208184324533131/project/1210522062956444/task/1213947467214349>
+[2026-04-08 05:34] U086A1MVBKL: Hi aadil
+[2026-04-08 05:35] U086A1MVBKL: need to merge the latest production changes(including security) to the branch as follows
+    [2026-04-08 05:36] U086A1MVBKL: TIBSS-OSS-SPA
+             ```main-qa```
+    [2026-04-09 03:50] U086A1MVBKL: <https://github.com/outworktechinc/TE-NG-CRM.git>
+             ```main-qa```
+             the security related code should be in this repo, Please confirm once done!
+    [2026-04-09 22:24] U086A1MVBKL: this one?
+    [2026-04-09 22:56] U086A1MVBKL: IDENTITY HOST: <https://identity-qa.aqsatel.com>
+    ---end thread---
+[2026-04-09 03:50] U086A1MVBKL: <https://github.com/outworktechinc/TE-NG-CRM.git>
+         ```main-qa```
+         the security related code should be in this repo, Please confirm once done!
+[2026-04-09 22:24] U086A1MVBKL: this one?
+[2026-04-09 22:56] U086A1MVBKL: IDENTITY HOST: <https://identity-qa.aqsatel.com>

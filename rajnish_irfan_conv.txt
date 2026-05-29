@@ -1,0 +1,1784 @@
+﻿[2024-12-23 22:59] U086NTVN7K3: rajnish outworktech joined Slack ΓÇö take a second to say hello.
+[2024-12-27 20:28] U086A1MVBKL: <https://meet.google.com/kdr-ivnt-xgi>
+[2024-12-30 17:55] U086A1MVBKL: $rules =  [
+                             'companyId' =&gt; 'required',
+                             'userID' =&gt; 'required|integer',
+                             'enrollmentId' =&gt; 'nullable|string',
+                             'CustomerId' =&gt; 'nullable|integer',
+                             'nladSubscriberId' =&gt; 'nullable|string',
+                             'nvApplicationId' =&gt; 'nullable|string',
+                             'firstName' =&gt; 'nullable|string',
+                             'lastName' =&gt; 'nullable|string',
+                             'states' =&gt; 'nullable|array',
+                             'zipCode' =&gt; 'nullable|string',
+                             'status' =&gt; 'nullable|array',
+                         ];
+         
+         perPage
+[2024-12-30 17:55] U086A1MVBKL: alternateContactNumber
+[2024-12-30 20:30] U086NTVN7K3: 
+[2025-01-06 11:25] U086NTVN7K3: Hello Irfan , From Today i am available , we can connect or communicate anytime by any means....
+[2025-01-06 19:57] U086A1MVBKL: alright..:+1:
+[2025-01-06 20:00] U086A1MVBKL: as we discussed for renewalReport, only the action row should be refresh!
+         is it done?
+[2025-01-06 20:01] U086NTVN7K3: No it's not yet
+[2025-01-06 20:01] U086A1MVBKL: and also we have an option to call another action while an existing action api is in process...!
+[2025-01-06 20:02] U086NTVN7K3: In case of moving from refresh to another action, because only in this case , this scenario happens , I think?
+[2025-01-06 20:04] U086A1MVBKL: yes..!
+[2025-01-06 20:04] U086NTVN7K3: Ok, any thing remaining here
+[2025-01-06 20:27] U086NTVN7K3: meeting hai abhi?
+[2025-01-06 20:27] U086A1MVBKL: yes in a moment...!
+[2025-01-06 20:30] U086A1MVBKL: <https://meet.google.com/vkw-ovsj-hfn>
+[2025-01-07 06:06] U086A1MVBKL: Are you there?
+[2025-01-07 06:07] U086A1MVBKL: will you check notification code is in which branch?
+         or it is already on demo.aqsatel
+[2025-01-07 06:08] U086A1MVBKL: actually not showing on demo.aqsatel or icon missing...!
+[2025-01-08 04:20] U086A1MVBKL: Adhoc endpoints structure is created...
+         <https://app.asana.com/0/1206926559301928/1207238986612974/f>
+         
+         still im working on backend, you can have a look to integrate with request and response..!
+[2025-01-08 04:20] U086A1MVBKL: any query we can connect...!
+[2025-01-08 06:27] U086A1MVBKL: User: ALIALIALI
+         pass: Kjss@8108
+[2025-01-08 21:15] U086A1MVBKL: im in...!
+[2025-01-09 19:44] U086NTVN7K3: Irfan. Staging pr customer ID 62 ....need add multiple available plans , currently only one plan that is current ...I need to test apis like post apis in ad-hoc invoices , and if possible
+[2025-01-09 20:31] U086A1MVBKL: give me a moment, let me back to you!
+[2025-01-09 20:31] U086NTVN7K3: Ok
+[2025-01-09 20:58] U086NTVN7K3: irfan time lagega... mera kaam ruka h iske wajan se, production pr check nhi kar sakta post request hGet Invoices
+         GET: {{host}}/Customer/adhoc/invoices/
+         
+         Pay By Card
+         POST: {{host}}/Customer/adhoc/invoices/payNow
+         
+         Create Invoice
+         POST: {{host}}/Customer/adhoc/invoices
+[2025-01-09 20:59] U086A1MVBKL: mingle pe check karo...! just give me a moment im sharing some data to adil.
+[2025-01-09 20:59] U086NTVN7K3: ok
+[2025-01-09 20:59] U086A1MVBKL: until you can integrate it..!
+[2025-01-09 21:01] U086NTVN7K3: no worries , take your time
+[2025-01-09 21:01] U086NTVN7K3: i found a alternate way
+[2025-01-09 21:17] U086NTVN7K3: in unity
+[2025-01-09 21:17] U086A1MVBKL: check on mingle
+[2025-01-09 21:18] U086NTVN7K3: plans nhi h mingle main , only current plan dikh rha h, jispe ye api call nhi hogi, ...........tell me a customer id , which can show multiple plans by calling getPrepaidplans
+[2025-01-09 21:35] USLACKBOT: 
+    [2025-01-09 21:39] U086A1MVBKL: can you join the call for a moment only?
+    ---end thread---
+[2025-01-09 21:51] USLACKBOT: 
+[2025-01-09 23:48] U086NTVN7K3: please add multiple plans in staging and resolve the above error, api not found in staging
+[2025-01-10 01:26] U086A1MVBKL: Rajnish if you stuck somewhere.. please don;t waste time on that. just work on the Renewal Report task i have given to you..!
+[2025-01-10 20:48] U086A1MVBKL: give me e moment let me back 2 you!
+[2025-01-16 02:39] U086A1MVBKL: You can check for that...!
+[2025-01-16 02:41] U086A1MVBKL: Dinner?
+[2025-01-16 18:56] U086NTVN7K3: is number attribute is invoice number? and if it is , what means for id?
+[2025-01-16 20:08] U086A1MVBKL: no you have to consider id as InvoiceId
+[2025-01-16 20:10] U086NTVN7K3: we have to display invoice number in template
+[2025-01-16 20:12] U086A1MVBKL: You can display invoiceNo and Id both...!
+[2025-01-16 20:13] U086NTVN7K3: Ok
+[2025-01-17 03:57] U086A1MVBKL: ```/api/Customer/AdvancePlan```
+         CustomerId
+[2025-01-17 21:29] U086NTVN7K3: in case of custom invoice what will be the payload of this:*POST:* {{host}}/Customer/adhoc/invoices/
+         `{`
+             `"companyId": "UNITYCRM0021",`
+             `"customerId": 7304,`
+             `"userId": 174,`
+             `"invoiceType": "renewal"`
+             `// "advancePlanId":` 
+         `}`
+[2025-01-17 21:35] U086NTVN7K3: and for eqipment also
+[2025-01-18 00:13] U086NTVN7K3: in case of plan change: if normal plan is there, i am passing planId, but response says , advanceplanid is required
+[2025-01-18 00:13] U086NTVN7K3: fix it . in morning , it will go to production
+[2025-01-18 00:15] U086A1MVBKL: the response will be the same as you getting by advancePlanId...! you can integrate accordingly!
+         
+         I have to work on some part for the PlanDowngrade and Upgrade case!
+[2025-01-18 00:16] U086NTVN7K3: ok , i integrated already , for normal plan , planId is passing and for advance plan , advanPlanId is passing
+[2025-01-18 00:17] U086A1MVBKL: That's good...!
+[2025-01-18 01:00] U086NTVN7K3: in case of cvv: card number not comes as whole number , so it showing , card nummber must be 16 didgit
+[2025-01-18 01:01] U086NTVN7K3: i am passing this card number:
+[2025-01-18 01:14] U086A1MVBKL: In that case you only need to pass chargeFrom: profile
+[2025-01-18 01:14] U086A1MVBKL: And dont pass the creditCard details in payload
+[2025-01-18 01:31] U086NTVN7K3: in case of plan change, advance plan ki adhoc banegi?
+[2025-01-20 14:15] U086NTVN7K3: 
+[2025-01-20 14:15] U086NTVN7K3: api/report/getPosReport
+[2025-01-23 23:29] U086NTVN7K3: 
+[2025-01-23 23:30] U086A1MVBKL: inspect network error please share screenshot
+[2025-01-23 23:33] U086NTVN7K3: on selecting , past date:
+[2025-01-23 23:34] U086NTVN7K3: on selectiong future date:
+[2025-01-25 00:55] U086NTVN7K3: irfan plan id or advance plan id wala issue h , plan change m, aur pay incoice ki api chaiye.... agar ye donoo ho jaye to adhoc-implementation complete ho jayga, in case of plan renewal and plan change
+[2025-01-25 00:56] U086A1MVBKL: pay invoice api already there you know!
+[2025-01-25 00:56] U086A1MVBKL: have a look at ticket for apis
+[2025-01-25 00:56] U086NTVN7K3: ok
+[2025-01-25 00:57] U086NTVN7K3: aur planid and advanceId
+[2025-01-25 00:59] U086NTVN7K3: nhi h, only get invoice , pay invoice and create invoice ki api h
+[2025-01-25 01:00] U086A1MVBKL: all payinvoice will use same endpoint using invoice id
+[2025-01-25 01:02] U086NTVN7K3: not getting ...  you are saying, i will use same end point for sending invoice , . can you give me payload and api for this
+[2025-01-25 01:03] U086A1MVBKL: and for plan change I already said that both response is same advance plan and plan change
+         you just have to pass planId instead of advancePlanId... If advancePlan integrated then just have to change payload advancePlanId as planId...!
+[2025-01-25 01:08] U086NTVN7K3: in case of plan change, i am passing planId and in advance plan i am sending advance plan id in both plan change and plan renewal, and if this is correct , when you will implement this , so that i can test thoroughly, i need to show when testing
+[2025-01-25 01:09] U086NTVN7K3: and also give me api and paylaod for pay invoice, because i think , we have to send pdf template to customer email , on sending email,
+[2025-01-25 01:10] U086A1MVBKL: To send email we need an endpoint to only send the invoice not payment
+[2025-01-25 01:11] U086A1MVBKL: to send email ask wajid sir for the endpoint to send email...!
+[2025-01-25 01:11] U086NTVN7K3: ok and for plan change, (planid and advanceplan id), when will you fix so that we can test that thoroughly.
+[2025-01-25 01:13] U086A1MVBKL: Plan change is conceptual under-dev...
+         Consider advancePlan flow to complete your integration...!
+[2025-01-25 01:14] U086NTVN7K3: ok then thanku so much for clarification
+[2025-01-28 19:34] U086NTVN7K3: Irfan sir, can you allow this on staging to tast something in iOS: <http://192.168.0.151:4200/#/auth/login> ,  because with localhost 4200 , i cant test on iOS
+[2025-01-28 19:38] U086A1MVBKL: Im coming...
+[2025-01-29 00:21] U086NTVN7K3: api/subscription/67180231/detail?companyId=UNITYCRM0021&amp;userID=195
+[2025-02-03 21:47] U086NTVN7K3: irfan, its a recall, we have a meeting of frontend and backend including nadeem sir, at 10 pm, kindly check your mail
+[2025-02-03 21:48] U086A1MVBKL: alright!
+[2025-02-03 22:03] U086NTVN7K3: irfan are u there in the meeting, kindly reply so that we can start metting
+[2025-02-03 22:28] U086NTVN7K3: hey, norjish sir is alos in meeting, give greeteings
+[2025-02-04 19:42] U086A1MVBKL: POST
+         {host}/api/getGlobalSearchLog
+         
+         Payload:
+[2025-02-04 19:42] U086A1MVBKL: 'userID' =&gt; 'required',
+         'companyId' =&gt; 'required|in:UNITYCRM0021',
+         'userId' =&gt; 'required'
+[2025-02-10 21:01] U086NTVN7K3: we have meeting at 9 pm , check your emai
+[2025-02-18 22:22] U086A1MVBKL: ```{
+             "companyId": "UNITYCRM0021",
+             "userID": 118,
+             "agentId": 118
+         }```
+[2025-02-18 22:51] U086NTVN7K3: modify date format and add perPage filter
+[2025-02-21 23:30] U086A1MVBKL: sandbox_jy8v23yk_n3xdkyd2dncqv4gr
+[2025-02-24 16:25] U086A1MVBKL: ```eyJ2ZXJzaW9uIjoyLCJhdXRob3JpemF0aW9uRmluZ2VycHJpbnQiOiJleUowZVhBaU9pSktWMVFpTENKaGJHY2lPaUpGVXpJMU5pSXNJbXRwWkNJNklqSXdNVGd3TkRJMk1UWXRjMkZ1WkdKdmVDSXNJbWx6Y3lJNkltaDBkSEJ6T2k4dllYQnBMbk5oYm1SaWIzZ3VZbkpoYVc1MGNtVmxaMkYwWlhkaGVTNWpiMjBpZlEuZXlKbGVIQWlPakUzTkRBME9EQTBNVGdzSW1wMGFTSTZJbUU0TWpBd1pXRmxMV1UwWkdVdE5EYzVNUzA1T0RrMkxXWmtOR0kwWkRJeU1qWXdOQ0lzSW5OMVlpSTZJbTR6ZUdScmVXUXlaRzVqY1hZMFozSWlMQ0pwYzNNaU9pSm9kSFJ3Y3pvdkwyRndhUzV6WVc1a1ltOTRMbUp5WVdsdWRISmxaV2RoZEdWM1lYa3VZMjl0SWl3aWJXVnlZMmhoYm5RaU9uc2ljSFZpYkdsalgybGtJam9pYmpONFpHdDVaREprYm1OeGRqUm5jaUlzSW5abGNtbG1lVjlqWVhKa1gySjVYMlJsWm1GMWJIUWlPblJ5ZFdWOUxDSnlhV2RvZEhNaU9sc2liV0Z1WVdkbFgzWmhkV3gwSWwwc0luTmpiM0JsSWpwYklrSnlZV2x1ZEhKbFpUcFdZWFZzZENKZExDSnZjSFJwYjI1eklqcDdmWDAuMjh1b3ZyV2FFbUNYQWN4NU1rYzlRUGNyOHh1Tk44Wm5zZldpbml2NmNpSVlSd2tvaUFULVBGRmN3OWVpVWVmZjItclZtNEd0U3JtRm0xMTdRMTJacHciLCJjb25maWdVcmwiOiJodHRwczovL2FwaS5zYW5kYm94LmJyYWludHJlZWdhdGV3YXkuY29tOjQ0My9tZXJjaGFudHMvbjN4ZGt5ZDJkbmNxdjRnci9jbGllbnRfYXBpL3YxL2NvbmZpZ3VyYXRpb24iLCJncmFwaFFMIjp7InVybCI6Imh0dHBzOi8vcGF5bWVudHMuc2FuZGJveC5icmFpbnRyZWUtYXBpLmNvbS9ncmFwaHFsIiwiZGF0ZSI6IjIwMTgtMDUtMDgiLCJmZWF0dXJlcyI6WyJ0b2tlbml6ZV9jcmVkaXRfY2FyZHMiXX0sImNsaWVudEFwaVVybCI6Imh0dHBzOi8vYXBpLnNhbmRib3guYnJhaW50cmVlZ2F0ZXdheS5jb206NDQzL21lcmNoYW50cy9uM3hka3lkMmRuY3F2NGdyL2NsaWVudF9hcGkiLCJlbnZpcm9ubWVudCI6InNhbmRib3giLCJtZXJjaGFudElkIjoibjN4ZGt5ZDJkbmNxdjRnciIsImFzc2V0c1VybCI6Imh0dHBzOi8vYXNzZXRzLmJyYWludHJlZWdhdGV3YXkuY29tIiwiYXV0aFVybCI6Imh0dHBzOi8vYXV0aC52ZW5tby5zYW5kYm94LmJyYWludHJlZWdhdGV3YXkuY29tIiwidmVubW8iOiJvZmYiLCJjaGFsbGVuZ2VzIjpbXSwidGhyZWVEU2VjdXJlRW5hYmxlZCI6dHJ1ZSwiYW5hbHl0aWNzIjp7InVybCI6Imh0dHBzOi8vb3JpZ2luLWFuYWx5dGljcy1zYW5kLnNhbmRib3guYnJhaW50cmVlLWFwaS5jb20vbjN4ZGt5ZDJkbmNxdjRnciJ9LCJwYXlwYWxFbmFibGVkIjp0cnVlLCJwYXlwYWwiOnsiYmlsbGluZ0FncmVlbWVudHNFbmFibGVkIjp0cnVlLCJlbnZpcm9ubWVudE5vTmV0d29yayI6dHJ1ZSwidW52ZXR0ZWRNZXJjaGFudCI6ZmFsc2UsImFsbG93SHR0cCI6dHJ1ZSwiZGlzcGxheU5hbWUiOiJPdXR3b3JrdGVjaCBJbmMiLCJjbGllbnRJZCI6bnVsbCwiYmFzZVVybCI6Imh0dHBzOi8vYXNzZXRzLmJyYWludHJlZWdhdGV3YXkuY29tIiwiYXNzZXRzVXJsIjoiaHR0cHM6Ly9jaGVja291dC5wYXlwYWwuY29tIiwiZGlyZWN0QmFzZVVybCI6bnVsbCwiZW52aXJvbm1lbnQiOiJvZmZsaW5lIiwiYnJhaW50cmVlQ2xpZW50SWQiOiJtYXN0ZXJjbGllbnQzIiwibWVyY2hhbnRBY2NvdW50SWQiOiJvdXR3b3JrdGVjaGluYyIsImN1cnJlbmN5SXNvQ29kZSI6IlVTRCJ9fQ==```
+         
+[2025-02-28 02:24] U086A1MVBKL: pos_payments
+[2025-02-28 02:25] U086A1MVBKL: po can have multiple invoices and an invoice can have multiple payments..!
+[2025-03-18 00:04] U086NTVN7K3: Hi Irfan, can you check , on staging , login api is working or not , it says access denied: username: RajnishKumar , password: Raj@54321
+    [2025-03-18 23:08] U086A1MVBKL: It's working..!
+    ---end thread---
+[2025-03-24 18:24] U086NTVN7K3: on mingle , apis are ot working ,....production:
+[2025-03-25 02:34] U086A1MVBKL: wrong endpoint you entered!
+[2025-03-27 23:24] U086NTVN7K3: join the meething: <https://meet.google.com/yxd-mzyy-sna>
+[2025-04-03 20:52] U086A1MVBKL: 32469
+[2025-04-03 20:52] U086A1MVBKL: 32384
+[2025-04-09 21:30] U086NTVN7K3: <https://docs.google.com/spreadsheets/d/1vgehslOloMlIdNadp_Et5JSZoh0Knz3G6agp8IHHTPs/edit?usp=sharing>
+[2025-04-10 21:26] U086NTVN7K3: 
+[2025-04-22 01:55] U086A1MVBKL: {{host}}/companies/user/change/password
+         {
+             "company_group_id": 1, // Aqsatel
+             "user_name": "IrfanAK01",
+             "new_password": "1234567823"
+         }
+[2025-04-22 15:24] U086NTVN7K3: cors policy error
+[2025-04-23 00:47] U086NTVN7K3: Hello irfan , can you chek it on mingle-stg........or tell me whats the issue
+[2025-04-23 06:20] U086A1MVBKL: you are calling production URL!
+[2025-04-23 06:22] U086NTVN7K3: Ok
+[2025-04-24 06:02] U086A1MVBKL: You haven't changed your password in a long time. Please update it now to maintain the security of your account.
+[2025-04-24 06:02] U086A1MVBKL: For your accountΓÇÖs security, please update your passwordΓÇöit hasnΓÇÖt been changed in a while.
+[2025-04-26 03:48] U086A1MVBKL: Feel it..!
+[2025-04-28 22:46] U086NTVN7K3: api/transactions/viewInvoice
+[2025-05-04 23:27] U086NTVN7K3: Irfan can you see ....why this error come
+[2025-05-07 00:36] U086NTVN7K3: 
+[2025-05-07 00:37] U086NTVN7K3: irfan ek baar dekha , program spefic requirement ni aa rhi
+[2025-05-07 00:40] U086A1MVBKL: okay
+[2025-05-07 00:42] U086NTVN7K3: ok , update karna ho jaye to
+[2025-05-07 01:17] U086A1MVBKL: it is working!
+         check with both unity and mingle
+[2025-05-07 01:17] U086A1MVBKL: if still having issue then check if wajid sir available that can check immediate!
+[2025-05-07 01:17] U086A1MVBKL: let me back 2 you!
+[2025-05-07 23:00] U086A1MVBKL: 2009147
+[2025-05-09 23:45] U086A1MVBKL: <https://meet.google.com/uwj-pstp-gce>
+[2025-05-10 13:39] U086A1MVBKL: <https://meet.google.com/igm-pwva-oua>
+[2025-05-15 01:41] U086NTVN7K3: 
+[2025-05-15 20:29] U086A1MVBKL: {
+             "IsExternalEligibilityFound": "Program Document",
+             "IdDocumentRequired": "ID Document",
+             "IsBQP" : "Beneficiary Information",
+             "IEH Required": "Household Worksheet(IEH)",
+             "MedicalIdRequired": "MedicalID",
+             "IsIncome": "Income Details"
+         }
+[2025-05-15 21:13] U086NTVN7K3: {
+             "message": "Call to a member function validateChecklistByNationalDBRequirements() on null",
+             "exception": "Error",
+             "file": "/var/www/unity_wireless/public_html/TIBSS-OSS-API/src/app/Http/Controllers/CaliforniaLifeline/AdminController.php",
+             "line": 169,
+             "trace": [
+                 {
+                     "file": "/var/www/unity_wireless/public_html/TIBSS-OSS-API/src/vendor/laravel/framework/src/Illuminate/Routing/Controller.php",
+                     "line": 54,
+                     "function": "uploadDocument",
+                     "class": "App\\Http\\Controllers\\CaliforniaLifeline\\AdminController",
+                     "type": "-&gt;"
+                 },
+                 {
+[2025-05-15 21:33] U086NTVN7K3: <https://meet.google.com/ysx-dpht-tvt>
+[2025-05-15 22:36] U086NTVN7K3: <https://docs.google.com/document/d/1WxP1cFS-foCvcSnwJhZAZUtHQNGDWH5zJgY1x9Q_iYU/edit?usp=sharing>
+[2025-05-16 20:20] U086NTVN7K3: Hi irfan, what's the status of order-review......are u available?
+[2025-05-17 00:10] U086NTVN7K3: irfan can we cinnect
+[2025-05-17 00:11] U086NTVN7K3: <https://meet.google.com/qxx-mrik-ght>
+[2025-05-17 01:29] U086A1MVBKL: hi
+[2025-05-17 01:29] U086A1MVBKL: you can let me in or confirm with wajid sir!
+[2025-05-17 03:14] U086NTVN7K3: irfan, give permission to global seach for this username :- uroojqazi
+[2025-05-17 04:12] U086A1MVBKL: Will you please tell me which api is using to approve the entire order?
+[2025-05-17 04:12] U086A1MVBKL: and for reject?
+[2025-05-17 04:13] U086NTVN7K3: Ok 1 min...
+[2025-05-17 04:32] U086NTVN7K3: for approve and rejcet entire order:
+         const url = `api/orders/updateOrder/${orderId}`;
+         
+               const body: any = {
+                 "companyId": "UNITYCRM0021",
+                 "userID": this.http.getUser()?.userID,
+                 "orderStatusCode": orderStatusCode,
+                 "remarks": remarks || ""
+               };
+[2025-05-17 04:43] U086A1MVBKL: You can push your code without the meta data..!
+         im working on it almost done but *wajid sir will have to make some changes there..!*
+         
+         For reduce dependency you can bind from your side!
+[2025-05-17 04:44] U086A1MVBKL: <https://meet.google.com/iae-bthq-hsd>
+[2025-05-17 04:44] USLACKBOT: 
+[2025-05-17 04:45] U086NTVN7K3: connect in meeting
+[2025-05-17 04:56] U086A1MVBKL: {
+             "Status": *true*,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 *"updatedBy": {*
+                     *"name": "Rajnish",*
+                     *"id": 101,*
+                     *"userName": "RAJAbabu"*
+                 *},*
+                 *"createdBy": {*
+                     *"name": "Rajnish",*
+                     *"id": 101,*
+                     *"userName": "RAJAbabu"*
+                 *},*
+                 *"approvedBy": {*
+                     *"name": "Rajnish",*
+                     *"id": 101,*
+                     *"userName": "RAJAbabu"*
+                 *},*
+                 *"deniedBy": {*
+                     *"name": "Rajnish",*
+                     *"id": 101,*
+                     *"userName": "RAJAbabu"*
+                 *},*
+                 "serialNumber": 1754787,
+                 "orderTypeName": "UCL_SIM",
+                 "orderTypeCode": "UCL_SIM",
+                 "orderDate": "2025-05-16 19:10:59",
+                 "orderItems": "12521",
+                 "nvNladDate": *null*,
+                 "EnrollNumber": "UCL-1822313",
+                 "enrollId": 1822313,
+                 "subscriberId": *null*,
+                 "customerId": 2009600,
+                 "FirstName": "Bronson",
+                 "MiddleName": *null*,
+                 "LastName": "Ly",
+                 "FullName": "Bronson  Ly",
+                 "Email": "<mailto:bronsonly.ca@gmail.com|bronsonly.ca@gmail.com>",
+                 "CityName": "LOS ANGELES",
+                 "CityCode": "LOS",
+                 "PrimaryPhone": "2137941306",
+                 "SecondaryPhone": *null*,
+                 "DOB": "1958-10-10",
+                 "StateName": "California",
+                 "ZipCode": "90062",
+                 "agentId": 11138,
+                 "status": "Pending Approval",
+                 "OrderStatusCode": "RO_CARD_PENDING_REVIEW_ORDERS",
+                 "amountPaid": "0.00",
+                 "OrderRemarks": "UCL Order Initiated",
+                 "address": "4210 DALTON AVE ",
+                 "mailAddress": "4210 DALTON AVE ",
+                 "deviceInfo": "SIM . .",
+                 "Tribal": *null*,
+                 "carrier": "Plum",
+                 "applicationId": *null*,
+                 "EnrollmentType": *null*,
+                 "LastComment": *null*,
+                 "source": *null*,
+                 "OrderTags": "NA",
+                 "registration": {
+                     "id": 2500
+                 },
+                 "documents": [
+                     {
+                         "id": 640,
+                         "registration_id": 2500,
+                         "program_id": 20,
+                         "enrollment_id": 1822313,
+                         "checklist_id": *null*,
+                         "name": "1747436987_6827c5bb3f841.jpg",
+                         "type": "SupportingDoc",
+                         "file_type": "image\/jpeg",
+                         "size": "1.63 MB",
+                         "extension": "jpg",
+                         "is_verified": 0,
+                         "is_denied": *null*,
+                         "remarks": *null*,
+                         "url": "\/var\/www\/unity_wireless\/public_html\/TIBSS-OSS-API-FILES\/registration_documents\/1747436987_6827c5bb3f841.jpg",
+                         "external_url": *null*,
+                         "hash": *null*,
+                         "size_in_bytes": "1707720",
+                         "mime_type": *null*,
+                         "original_name": "1747436987_6827c5bb3f841.jpg",
+                         "created_at": "2025-05-16T23:09:47.000000Z",
+                         "updated_at": "2025-05-16T23:09:47.000000Z",
+                         "deleted_at": *null*,
+                         "checklist": *null*,
+                         *"verifiedBy": {*
+                             *"name": "Rajnish",*
+                             *"id": 101,*
+                             *"userName": "RAJAbabu"*
+                         *},*
+                         *"deniedBy": {*
+                             *"name": "Rajnish",*
+                             *"id": 101,*
+                             *"userName": "RAJAbabu"*
+                         *},*
+                         "program": {
+                             "id": 20,
+                             "ParentID": *null*,
+                             "Name": "Supplemental Security Income (SSI)",
+                             "ProgramCode": "E3",
+                             "ProgramAbbribation": "SSI",
+                             "ProgramType": "UCL",
+                             "Description": "XXXX",
+                             "ImagePath": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcQnIYL5T-qTx8ShMOf33WHp_i_Njd-a7tx8EHt8HA1gBeZxUdeN7WoK8cwfuq7A_dIRHf8&amp;usqp=CAU",
+                             "SortOrder": 3,
+                             "IsActive": "Y",
+                             "IsDeleted": "N",
+                             "IsFeatured": 0,
+                             "AdditionalProgram": *null*
+                         }
+                     }
+                 ],
+                 "IsBQP": *null*,
+                 "IEHRequired": {
+                     "id": 369,
+                     "registration_id": 2500,
+                     "Checked1": 1,
+                     "Checked2": 1,
+                     "Checked3": 1,
+                     "InitialsA": "Lived with roommates",
+                     "InitialsB": "I lived with my roommates",
+                     "SignedDate": "2025-05-16",
+                     "TypedSignature": "Bronsonly",
+                     "POA": 0,
+                     "ApplicantName": "Bronson ly",
+                     "created_at": "2025-05-16T23:07:20.000000Z",
+                     "updated_at": "2025-05-16T23:07:20.000000Z",
+                     "deleted_at": *null*
+                 },
+                 "requirement": {
+                     "id": 6445,
+                     "StatusCode": "OK",
+                     "TransactionTypeCode": "Transfer",
+                     "IsExternalEligibilityFound": 0,
+                     "IdDocumentRequired": 0,
+                     "IsBQP": 0,
+                     "AdditionalInfo": 0,
+                     "IEHRequired": 1,
+                     "RenewalCanRenewCustomer": 0,
+                     "RenewalIEHRequired": 1,
+                     "RenewalIsTribal": 0,
+                     "RenewalIsTTY": 0,
+                     "RenewalIDDocumentRequired": 0
+                 },
+                 "NationalDBSubmit": *null*,
+                 "required_documents": {
+                     "IEHRequired": {
+                         "id": 1,
+                         "status": "Completed"
+                     },
+                     "IsProgramDocRequired": {
+                         "id": 6,
+                         "status": "Completed"
+                     }
+                 },
+                 "missing_documents": [],
+                 "submitted_documents": [
+                     "IEHRequired",
+                     "IsProgramDocRequired",
+                     "Supplemental Security Income (SSI)"
+                 ],
+                 "selected_program": {
+                     "id": 2028597,
+                     "EnrollmentID": 1822313,
+                     "ProgramID": 20,
+                     "RequirementID": 4,
+                     "ParentID": *null*,
+                     "Name": *null*,
+                     "ProgramCode": "E3",
+                     "ProgramAbbribation": "SSI",
+                     "ProgramType": *null*,
+                     "Description": *null*,
+                     "Values": "{\"4\":{\"docInfo\":{\"documentType\":\"SupportingDoc\",\"documentUri\":null}}}",
+                     "SortOrder": *null*,
+                     "IsActive": "Y",
+                     "IsDeleted": "N",
+                     "program": {
+                         "id": 20,
+                         "ParentID": *null*,
+                         "Name": "Supplemental Security Income (SSI)",
+                         "ProgramCode": "E3",
+                         "ProgramAbbribation": "SSI",
+                         "ProgramType": "UCL",
+                         "Description": "XXXX",
+                         "ImagePath": "https:\/\/encrypted-tbn0.gstatic.com\/images?q=tbn:ANd9GcQnIYL5T-qTx8ShMOf33WHp_i_Njd-a7tx8EHt8HA1gBeZxUdeN7WoK8cwfuq7A_dIRHf8&amp;usqp=CAU",
+                         "SortOrder": 3,
+                         "IsActive": "Y",
+                         "IsDeleted": "N",
+                         "IsFeatured": 0,
+                         "AdditionalProgram": *null*
+                     },
+                     "requirement": {
+                         "id": 4,
+                         "ProgramId": 20,
+                         "Title": "Social Security Administration-issued notices",
+                         "RequirementTypes": "image",
+                         "RequirementDescription": *null*,
+                         "DocumentDescription": "Social Security Administration Benefit Verification Letters specifically identify the type of benefit received",
+                         "MustDisplay": "XXXX",
+                         "AcceptableVariations": *null*,
+                         "ImportantNotes": *null*,
+                         "ImagePaths": "path\/to\/image2.png",
+                         "ImageType": "png",
+                         "MaxImageSize": 1024,
+                         "IsMandatory": 0,
+                         "AdditionalProgram": "[{\"input_type\":\"file\",\"data_type\":\"file\",\"file_format\":\"gif,jpg,png,pdf\",\"file_size\":2048,\"label\":\"Documents\",\"key\":\"file\",\"validation\":\"file_or_base64:max:2048,mimes:jpg,png,pdf\",\"is_required\":true,\"placeholder\":\"Upload your documents\",\"sort_order\":1}]",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-09 19:40:26",
+                         "CreatedBy": 1,
+                         "UpdatedDate": *null*,
+                         "UpdatedBy": 1,
+                         "must_display": [
+                             "The applicant's name, or the name of applicant's benefit qualifying person (BQP)",
+                             "The phrase \"Supplemental Security Income (SSI)\"",
+                             "A date not more than three-hundred sixty-five (365) calendar days prior to the date the TPA receives the application and supporting documents",
+                             "A  monthly SSI monetary benefit greater than $0.00"
+                         ],
+                         "requirement_description": [],
+                         "document_description": [
+                             "Social Security Administration Benefit Verification Letters specifically identify the type of benefit received"
+                         ],
+                         "acceptable_variations": [],
+                         "important_notes": [],
+                         "payload": [
+                             {
+                                 "input_type": "file",
+                                 "data_type": "file",
+                                 "file_format": "gif,jpg,png,pdf",
+                                 "file_size": 2048,
+                                 "label": "Documents",
+                                 "key": "file",
+                                 "validation": "file_or_base64:max:2048,mimes:jpg,png,pdf",
+                                 "is_required": *true*,
+                                 "placeholder": "Upload your documents",
+                                 "sort_order": 1
+                             }
+                         ]
+                     }
+                 },
+                 "ApplicationStatus": *null*,
+                 "Checklist": [
+                     {
+                         "id": 1059,
+                         "checklist_id": 1,
+                         "registration_id": 2500,
+                         "enrollment_id": 1822313,
+                         "status": "Completed",
+                         "code": "IEHRequired",
+                         "remark": *null*,
+                         "created_at": "2025-05-16T23:04:15.000000Z",
+                         "updated_at": "2025-05-16T23:07:20.000000Z",
+                         "deleted_at": *null*
+                     },
+                     {
+                         "id": 1060,
+                         "checklist_id": 6,
+                         "registration_id": 2500,
+                         "enrollment_id": 1822313,
+                         "status": "Completed",
+                         "code": "IsProgramDocRequired",
+                         "remark": *null*,
+                         "created_at": "2025-05-16T23:10:59.000000Z",
+                         "updated_at": "2025-05-16T23:10:59.000000Z",
+                         "deleted_at": *null*
+                     }
+                 ]
+             },
+             "Token": "XXXX"
+         }
+[2025-05-17 04:57] U086A1MVBKL: *?? NA*
+[2025-05-20 02:04] U086NTVN7K3: backend:
+         ===========
+         1. Status Check  -&gt; ND requirement checklist re-open as pending status also make sure Pending Checklist email should be send
+         2. Pending Document Review(some of) -&gt; should be in Pending Document Upload
+         3. Failed Submission -&gt; Need to check verify and also should display error or validation message
+         4. #3434 -&gt; Verify why programDoc not required on first attempt means by program selection step
+         5. Should not reset -&gt; If CA is not submitted then only can reset otherwise not
+         6. Pending Approval -&gt; Verfiy why not submitted some if and also check old dates also not submitted
+         7. Enrollment Date(orderDate) showing of table list -&gt; should be show the application completion date
+         8. IEH Checklist Validation for Initials and Types Signature.
+[2025-05-20 04:29] U086NTVN7K3: 
+[2025-05-20 21:42] U086NTVN7K3: 
+[2025-05-22 23:13] U086NTVN7K3: ```Pending Document Review :
+         	a. orderStatus : RO_CARD_PENDING_DOCUMENT_REVIEW
+         	b. onlyPending : 1
+         	c. isPending: 2
+         
+         Pending Approval:
+         	a. orderStatus : RO_CARD_PENDING_REVIEW_ORDERS
+         	b. isPending : 0
+         
+         pending Document Upload :
+         	a. orderStatus : PENDING_DOCUMENT_UPLOAD
+         	b. isPending : 1```
+[2025-05-26 21:17] U086A1MVBKL: <https://meet.google.com/qon-hjvf-tix>
+[2025-05-26 21:34] U086A1MVBKL: 
+[2025-05-28 22:56] U086NTVN7K3: UCL-1826174
+    [2025-05-28 23:08] U086A1MVBKL: Now available *Order Review Tab*
+    [2025-05-28 23:19] U086A1MVBKL: Now good to go...!
+    ---end thread---
+[2025-05-29 20:20] U086NTVN7K3: 
+[2025-05-29 20:54] U086NTVN7K3: <https://mingle-stg-api.aqsatel.com/TIBSS-OSS-API-FILES/inventory_images/6837295074e08.jpeg>
+[2025-06-02 17:47] U086NTVN7K3: Irfan , are u available.....staging ki api nhi chal rhi...both unity and mingle
+[2025-06-03 22:09] U086A1MVBKL: *"DmdCheck"* likely refers to a *Demand Check* process. This process is used to verify an applicant's eligibility by cross-referencing their information with various databases or systems to ensure compliance with program requirements.
+         
+         *In SImple word*
+         DMD Check, ensures that applicants meet the necessary criteria and helps prevent fraud or duplicate enrollments.
+[2025-06-03 22:19] U086NTVN7K3: 
+[2025-06-03 22:21] U086NTVN7K3: endpoint:<https://manage-api.aqsatel.com/NationalDB/DmdCheck>
+         payload:{
+             "CustomerId": 3534407,
+             "triggerPoint": "review",
+             "subscriber": {
+                 "firstName": "IRFAN ALI",
+                 "lastName": "KHAN",
+                 "last4ssn": "XXXX",
+                 "dob": "XX-XX-XXXX",
+                 "address1": "35 Downing Street",
+                 "address2": "Sunt molestiae aut libero mag",
+                 "city": "NEW YORK",
+                 "state": "NY",
+                 "zipCode": "10014"
+             },
+             "companyId": "UNITYCRM0021",
+             "userID": 179
+         }
+[2025-06-03 22:23] U086A1MVBKL: ```{
+             "triggerPoint": "review",
+             "subscriber": {
+                 "firstName": "IRFAN ALI",
+                 "lastName": "KHAN",
+                 "last4ssn": "1234",
+                 "dob": "1992-08-16",
+                 "address1": "35 Downing Street",
+                 "address2": "Sunt molestiae aut libero mag",
+                 "city": "NEW YORK",
+                 "state": "NY",
+                 "zipCode": "10014"
+             },
+             "companyId": "UNITYCRM0021",
+             "registrationId": 1222
+         }```
+    [2025-06-03 22:24] U086A1MVBKL: *Response*
+             
+             ```{
+                 "Status": true,
+                 "msgCode": "API000",
+                 "message": "Success",
+                 "data": {
+                     "transactionId": "8c44ec2e-9b40-f011-a2da-7c1e521562ed",
+                     "subscriberCheckResult": true,
+                     "lexId": "0",
+                     "status": "Success"
+                 },
+                 "Token": null
+             }```
+    ---end thread---
+[2025-06-04 02:27] U086NTVN7K3: 
+[2025-06-04 22:35] U086A1MVBKL: *Endpoint:* /api/orders/getSendlanePostscript
+         *Payload:* 
+         ```{
+            isFailed: 1 // Optional | To get Failed items | default 0
+            isCompleted: 1 // optional | To get Completed Items | default 0
+            fromDate: YYYY-MM-DD // Optional
+            toDate: YYYY-MM-DD // Optional
+            per_page: 123 // Optional | default 50
+         }```
+    [2025-06-05 20:45] U086A1MVBKL: this one
+    ---end thread---
+[2025-06-04 22:40] U086NTVN7K3: 
+[2025-06-04 22:40] U086NTVN7K3: Irfan ek baar check karna isko..
+[2025-06-05 01:02] U086NTVN7K3: Irfan , explain the reason why these issue occur in order review to Nadeem sir, he is asking and I told for this, you would be the best choice with clarity
+[2025-06-05 20:45] U086A1MVBKL: this one
+[2025-06-05 20:51] U086NTVN7K3: api/orders/getSendlanePostscript
+[2025-06-05 21:00] U086A1MVBKL: ```orders/getReminderEmailLogs```
+         {
+              searchTerm: STRING // Optional
+              per_page: XX //Optional default 50
+         }
+    [2025-06-05 21:03] U086A1MVBKL: *searchTerms can be*
+             ΓÇó Email
+             ΓÇó Type
+             ΓÇó MessageId
+             ΓÇó Status
+             ΓÇó TemplateIdentifier
+             ΓÇó UserId
+             
+    [2025-06-05 21:05] U086A1MVBKL: *To get TemplateIdentifiers*
+             ```template/listTemplates/```
+    ---end thread---
+[2025-06-07 02:26] U086A1MVBKL: Hi rajnish
+[2025-06-07 02:26] U086NTVN7K3: Hello Irfan
+[2025-06-07 02:26] U086A1MVBKL: did you pushed CA Status on table?
+    [2025-06-07 02:27] U086A1MVBKL: ?
+    [2025-06-07 02:27] U086NTVN7K3: i did all , but i am going to push........
+    [2025-06-07 02:28] U086A1MVBKL: can you deploy it now?
+    [2025-06-07 02:28] U086A1MVBKL: i need to verify few records from there!
+    [2025-06-07 02:29] U086NTVN7K3: can we connect in here, because there is a lot of things i implemented ,  i need to verify and push...nadeem sir will deploy it
+    [2025-06-07 02:29] U086NTVN7K3: to verify, we can verify her
+    [2025-06-07 02:30] U086A1MVBKL: <https://meet.google.com/mri-pecp-ywg>
+    [2025-06-07 02:32] U086NTVN7K3: allow me to join
+    ---end thread---
+[2025-06-07 02:27] U086NTVN7K3: api/orders/getReminderEmailLogs is not working with searchTerm
+    [2025-06-07 02:27] U086A1MVBKL: forward wajid sir
+    [2025-06-07 02:27] U086NTVN7K3: ok
+    ---end thread---
+[2025-06-10 21:30] U086A1MVBKL: Need to show on frontEnd *RESET* flag on table items and details
+         if registration.*deleted_at* IS NOT NULL
+    [2025-06-13 23:52] U086A1MVBKL: Is it completed..?
+             need to push on production as review is conflicting...!
+    [2025-06-18 11:58] U086A1MVBKL: This one..!
+    ---end thread---
+[2025-06-10 21:30] U086NTVN7K3: sure
+[2025-06-11 15:22] U086NTVN7K3: Hi irfan, unity staging login api not working: <http://identity-stg.aqsatel.com/api/CAS/login|identity-stg.aqsatel.com/api/CAS/login>,
+         it tells access denied, can yu resolve this as soon as possible
+    [2025-06-11 20:56] U086A1MVBKL: Login working can confirm?
+    [2025-06-11 20:58] U086NTVN7K3: wow, magical irfan........great ...its working..:tada:
+    ---end thread---
+[2025-06-11 15:24] USLACKBOT: 
+[2025-06-11 15:26] U086NTVN7K3: <https://app.asana.com/1/1208184324533131/project/1209257053021661/task/1210506004713400?focus=true>
+[2025-06-11 20:58] U086NTVN7K3: wow, magical irfan........great ...its working..:tada:
+[2025-06-11 20:58] U086A1MVBKL: enjoy..!
+[2025-06-16 21:10] U086NTVN7K3: 
+[2025-06-16 21:11] U086NTVN7K3: irfan , can you help me what is this?
+[2025-06-18 11:58] U086A1MVBKL: This one..!
+[2025-06-23 15:13] U086NTVN7K3: username: WajidIrshad
+         password:Cash@1234
+[2025-06-23 15:25] U086A1MVBKL: having issue at server side..!
+         try after sometime...
+[2025-06-23 15:25] U086A1MVBKL: i have informed nadeem sir
+[2025-06-23 15:34] U086NTVN7K3: Ok
+[2025-06-23 21:15] U086A1MVBKL: Case: ProgramDoc checklist was pending but No Progdoc required by NationalDB requirement
+         <http://for.eg|for.eg>: 32296
+[2025-06-26 20:32] U086A1MVBKL: 2016828
+[2025-06-26 20:32] U086A1MVBKL: 2016827
+[2025-06-26 20:32] U086A1MVBKL: 2016826
+[2025-06-26 20:32] U086A1MVBKL: 2016824
+         2016823
+[2025-06-26 23:38] U086NTVN7K3: 
+[2025-06-27 21:11] U086A1MVBKL: <https://prepaid.minglemobile.com>
+         <https://prepaid.unitywireless.com>
+         
+         *Fully qualified link:* <https://prepaid.minglemobile.com/generate-link/23819>
+[2025-06-27 21:57] U086A1MVBKL: <https://unity-lifeline-buyflow-git-staging-pixelters-projects.vercel.app/pages/buyflow>
+[2025-06-27 23:49] U086NTVN7K3: "Invoice already paid! Please wait for while it may take few minutes to restore services"
+[2025-07-01 00:57] U086NTVN7K3: 
+    [2025-07-01 01:03] U086A1MVBKL: {
+                 "Status": *false*,
+                 "status": *false*,
+                 "data": {
+                     "validation_code": "INFORMATION_REQUIRED",
+                     "step": "service_availability",
+                     "message": "Validation errors! Information required",
+                     "errors": {
+                         "email": [
+                             "Please provide a valid email"
+                         ]
+                     }
+                 }
+             }
+    [2025-07-01 01:04] U086A1MVBKL: ```On status:false,
+             First check error object in data, if not found then check for message```
+    ---end thread---
+[2025-07-01 21:53] U086NTVN7K3: 
+[2025-07-01 22:07] U086A1MVBKL: 
+[2025-07-01 22:10] U086A1MVBKL: 
+[2025-07-01 22:11] U086A1MVBKL: File Case: base64:
+[2025-07-01 23:45] U086A1MVBKL: *Production test credentials*
+         irfanalikhan@ali.com
+         90210
+[2025-07-03 00:02] U086NTVN7K3: 
+[2025-07-03 01:54] U086A1MVBKL: ```{
+             "step": "eligibility_programs",
+             "programs": [
+                 {
+                     "id": "18",
+                     "requirements": [
+                         {
+                             "1": {
+                                 "file": "data:image/png;base64......",
+                                 "mediCalSubscriberId": "91292699C"
+                             }
+                         }
+                     ]
+                 }
+             ],
+             "companyId": "UNITYCRM0021"
+         }```
+[2025-07-03 03:52] U086NTVN7K3: 60ebde8d-c129-46f3-95d9-e95e2aec3ac7
+[2025-07-03 05:56] U086NTVN7K3: 2335 Orchard View Lane, Escondido CA 92027
+[2025-07-03 05:59] U086NTVN7K3: "registration_id": "60ebde8d-c129-46f3-95d9-e95e2aec3ac7",
+[2025-07-03 06:02] U086NTVN7K3: <https://manage-api.aqsatel.com/api/californiaLifeline/registration/60ebde8d-c129-46f3-95d9-e95e2aec3ac7/process?step=plan_selection>
+[2025-07-03 06:02] U086NTVN7K3: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL0NBUy9sb2dpbiIsImlhdCI6MTc1MTI5MzM5MiwiZXhwIjoxNzUxNTA5MzkyLCJuYmYiOjE3NTEyOTMzOTIsImp0aSI6ImhTempqakJ5OG1SY0Jyc3ciLCJzdWIiOiIxNzkiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.VFVZZd-oZWBgaok1aRGWcmys87WuhBiP7wTvtjLp90g
+[2025-07-03 06:05] U086A1MVBKL: ```{
+             "step": "terms_and_conditions",
+             "full_name": "Miguel Gomez", // 2025-05-08
+             "type": "TYPE_TERMS"
+         }```
+[2025-07-03 06:12] U086A1MVBKL: 
+[2025-07-03 06:41] U086A1MVBKL: registration_completion
+[2025-07-03 06:41] U086A1MVBKL: registration_status
+[2025-07-03 21:20] U086NTVN7K3: <https://manage-api.aqsatel.com/api/californiaLifeline/enrollment/status/60ebde8d-c129-46f3-95d9-e95e2aec3ac7>
+    [2025-07-03 21:22] U086A1MVBKL: ```{{host}}/californiaLifeline/registration/{{REGISTRATION_ID_CODE}}/status```
+    [2025-07-03 21:22] U086A1MVBKL: remember host includes */api*
+    ---end thread---
+[2025-07-03 21:25] U086NTVN7K3: ```in registration_completion_step when user clicks on 'check your Enrollment status'. then call this api 
+         '/californiaLifeline/enrollment/status/{registration_id}':
+         
+         Now, check the response according to priority:
+         
+         a. check is_Approved property 
+         	1. if is_Approved is true then:
+         		==&gt; then Display 'congratulation: Your Application is Approved , Your order is ready to shipped'
+         	2. if is_Approved is false then:
+         		a. check checklist array:
+         			1. if checklist array is non-empty:
+         				==&gt; call checklist dynamic form , 'eligibility-step frontend component', but in confirmation frontend_step itself to show the dynamic form ,
+         				==&gt; user fill the form and click continue call 'process api (POST)', with dynamic payload that we are prepared in eligibility-step component, 
+         				==&gt; we get the current step from the response , then we will redirect user to that current_step in ui : 
+         
+         			2. if checkilst array is empty:
+         				==&gt; see registration object in resposne :
+         					a. if status property inside registration object includes 'deniel' content like 'hard_deniel','soft_deniel', 'deniel'
+         						==&gt; then show the description varialble inside registration object in UI.
+         					b. if status property inside registration object does not includes 'deniel' text  like 'pending' or something else:
+         						==&gt; then show in ui:  Your application is waiting for review by our team```
+[2025-07-04 00:33] U086NTVN7K3: <http://192.168.0.151:4200>
+[2025-07-04 00:38] U086NTVN7K3: 2335 Orchard View Lane, Escondido CA 92027
+[2025-07-04 02:43] U086A1MVBKL: {
+             "checklists": [
+                 {
+                     "MedicalIdRequired": {
+                         "mediCalSubscriberId": "12345678A"
+                     }
+                 },
+                 {
+                     "SimSelection":{
+                         "simType": "UCL_ESIM"
+                     }
+                 }
+         
+                 // {
+                 //     "IsBQP": {
+                 //         "Suffix": "ALI",
+                 //         "FirstName": "ALI ALI",
+                 //         "MiddleName": "ALI ALI ALI",
+                 //         "LastName": "ALI ALI ALI ALI",
+                 //         "SSN": "5555",
+                 //         "DOB": "1992-08-16"
+                 //     }
+                 // }
+                 // {
+                 //     "IEHRequired": {
+                 //         "Checked1": "true",
+                 //         "Checked2": "true",
+                 //         "Checked3": "false",
+                 //         "InitialsA": "M.A",
+                 //         "InitialsB": "M.A",
+                 //         "TypedSignature": "MUHAMMAD IRFAN ALI KHAN",
+                 //         "POA": true,
+                 //         "ApplicantName": "IRFAN ALI KHAN"
+                 //     }
+                 // }
+                 // {
+                 //     "IdDocumentRequired": {
+                 //         "file": "data:image/jpeg;base64,......."
+                 //     }
+                 // }
+             ]
+         }
+[2025-07-04 02:43] U086A1MVBKL: {{host}}/californiaLifeline/registration/{{REGISTRATION_ID_CODE}}/checklist/1
+[2025-07-07 20:59] U086NTVN7K3: <https://meet.google.com/jyg-zywc-oxb>
+[2025-07-07 22:33] U086NTVN7K3: 3. POST /api/orders/manuallyValidateAddress
+         {
+             "addressId":1,
+         "registrationId":1,
+           "notes": "Confirmed using Google Maps",
+           "status": "approved",
+           "source": "manual",
+         "forcedUspsOverride":true,
+          "updatedAddress": {
+           "serviceAddress1": "1600 PENNSYLVANIA AVE NW",
+           "serviceAddress2": "APT 4",
+           "city": "WASHINGTON",
+           "state": "DC",
+           "zipCode": "20500"
+         }
+         }
+[2025-07-08 00:13] U086A1MVBKL: <https://meet.google.com/xqz-ubjp-ere>
+[2025-07-08 00:22] U086NTVN7K3: "<https://maps.googleapis.com/maps/api/js?key=AIzaSyAGLl6UD0SrHR0OJUfXO35LhjWjRnMnnm8&amp;libraries=places&amp;language=en-US>
+[2025-07-08 00:29] U086NTVN7K3: 
+[2025-07-08 00:30] U086A1MVBKL: R#53160
+         C#2021505
+[2025-07-08 00:30] U086A1MVBKL: E#1859532
+[2025-07-08 01:29] U086NTVN7K3: 
+[2025-07-08 02:57] U086NTVN7K3: <http://192.168.0.151:4200/#/auth/login>
+[2025-07-08 11:57] U086A1MVBKL: Address force verify.
+         
+         Payload are wrong.
+         
+         Correct payload is:
+         
+         <https://outworktech.slack.com/archives/D08U4T97P6G/p1751950451189439?thread_ts=1751927670.455109&amp;cid=D08U4T97P6G|https://outworktech.slack.com/archives/D08U4T97P6G/p1751950451189439?thread_ts=1751927670.455109&amp;cid=D08U4T97P6G>
+[2025-07-08 21:28] U086A1MVBKL: <http://192.168.0.151:4200>
+[2025-07-08 21:28] U086A1MVBKL: <https://meet.google.com/thd-xcem-net>
+[2025-07-08 21:30] U086NTVN7K3: <http://192.168.10.134:4200/#/auth/login>
+[2025-07-10 03:12] U086NTVN7K3: 192.168.10.247
+[2025-07-10 22:12] U086NTVN7K3: *John Crow (2020461 - Cx also reconnect the account; however, the services* are *not active.*
+    [2025-07-10 22:40] U086A1MVBKL: Reconnected...!
+    ---end thread---
+[2025-07-16 00:55] U086NTVN7K3: api/generate-token
+[2025-07-16 00:58] U086NTVN7K3: authKey: "ALwxenz+UjKdR6O2KkxsEVAGID6yxaQutTiI/NT8nOC8mdARSg69YXzTYPvcfy67"
+[2025-07-16 00:59] U086NTVN7K3: NEXT_PUBLIC_ENCRYPTION_KEY=QWxpY2VOb2RlU2VjcmV0S2V5VG9rZW5FbnhyeXB0ZWQyMzQ1Ng==
+[2025-07-16 01:00] U086NTVN7K3: AK_3f8bD9k72mT1xPvLqN5ZcJwRaHGoYQXe
+[2025-07-16 21:15] U086A1MVBKL: api/generate-encrypted-auth-key
+[2025-07-16 21:29] U086NTVN7K3: ```import CryptoJS from 'crypto-js';
+         import { environment } from '../environment';
+         
+         interface AuthKeyPayload {
+           client_id: string;
+           exp: number;
+           auth_key: string;
+         }
+         export class EncryptionService {
+           private static instance: EncryptionService;
+           private readonly encryptionKey: string;
+           private readonly rawAuthKey: string;
+           private readonly enabled: boolean;
+         
+           private constructor() {
+             this.encryptionKey = environment.encryption.key;
+             this.rawAuthKey = environment.authKey;
+             this.enabled = environment.encryption.enabled;
+             
+             console.group('≡ƒöº EncryptionService Initialization');
+             console.log('Encryption Enabled:', this.enabled);
+             console.log('Raw Auth Key:', this.rawAuthKey);
+             console.log('Encryption Key:', this.encryptionKey);
+             console.log('Encryption Key Length:', this.encryptionKey.length);
+             console.groupEnd();
+           }
+         
+           public static getInstance(): EncryptionService {
+             if (!EncryptionService.instance) {
+               EncryptionService.instance = new EncryptionService();
+             }
+             return EncryptionService.instance;
+           }
+         
+           public generateAuthKey(): string {
+             console.group('≡ƒöÉ Auth Key Generation Process');
+             console.log('Encryption Status:', this.enabled);
+             console.log('Raw Auth Key from Environment:', this.rawAuthKey);
+             
+             if (!this.enabled) {
+               console.log('Γ¥î Encryption disabled - returning raw auth key');
+               console.groupEnd();
+               return this.rawAuthKey;
+             }
+         
+             try {
+               console.log('Γ£à Encryption enabled - starting encryption process');
+                
+               const payload: AuthKeyPayload = {
+                 client_id: 'my-app',
+                 exp: Math.floor(Date.now() / 1000) + 60, // expires in 1 minute
+                 auth_key: this.rawAuthKey,
+               };
+               // Step 1: Use raw auth key as message
+               const message = JSON.stringify(payload);
+               console.log('Step 1 - Message to encrypt:', message);
+         
+               // Step 2: Generate random IV (16 bytes)
+               const iv = CryptoJS.lib.WordArray.random(16);
+               console.log('Step 2 - Generated IV (hex):', iv.toString());
+         
+               // Step 3: Parse encryption key (assuming it's a UTF-8 string, not base64)
+               const key = CryptoJS.enc.Utf8.parse(this.encryptionKey);
+               console.log('Step 3 - Parsed Key (base64):', CryptoJS.enc.Base64.stringify(key));
+         
+               // Step 4: Encrypt using AES-CBC
+               const encrypted = CryptoJS.AES.encrypt(message, key, {
+                 iv,
+                 mode: CryptoJS.mode.CBC,
+                 padding: CryptoJS.pad.Pkcs7,
+               });
+               console.log('Step 4 - Encrypted ciphertext:', encrypted.ciphertext.toString());
+         
+               // Step 5: Combine IV + Ciphertext
+               const combined = iv.clone().concat(encrypted.ciphertext);
+               console.log('Step 5 - Combined (IV + Ciphertext) length:', combined.sigBytes);
+         
+               // Step 6: Base64 encode the result
+               const result = CryptoJS.enc.Base64.stringify(combined);
+               console.log('Step 6 - Final Base64 Result:', result);
+               console.log('Final Result Length:', result.length);
+               
+               console.groupEnd();
+               return result;
+               
+             } catch (error) {
+               console.error('Γ¥î Auth key generation failed:', error);
+               console.groupEnd();
+               throw new Error('Failed to generate auth key');
+             }
+           }
+         
+           public isEnabled(): boolean {
+             return this.enabled;
+           }
+         }```
+[2025-07-16 21:48] U086A1MVBKL: ```import * as CryptoJS from 'crypto-js';
+         
+         function encryptString(plaintext: string, key: string): string {
+           const keyBytes = CryptoJS.enc.Utf8.parse(key); // must be 32-byte UTF-8 string
+           const iv = CryptoJS.lib.WordArray.random(16); // 16-byte IV
+         
+           const encrypted = CryptoJS.AES.encrypt(plaintext, keyBytes, {
+             iv,
+             mode: CryptoJS.mode.CBC,
+             padding: CryptoJS.pad.Pkcs7
+           });
+         
+           const combined = iv.concat(encrypted.ciphertext); // IV + ciphertext
+           const base64 = CryptoJS.enc.Base64.stringify(combined); // encode to send to backend
+         
+           return base64;
+         }
+         
+         // Usage
+         const key = '12345678901234567890123456789012';
+         const encryptedText = encryptString('my-secret-message', key);
+         // Send `encryptedText` to backend```
+[2025-07-16 21:58] U086NTVN7K3: Uv8lbn3Bvbuvvmjg9brIlbo7xRBcfYr+SgP51MoAQmPEG/Ha/5GwXfBtFmhH0iJN
+[2025-07-16 22:32] U086NTVN7K3: CBX4iOUODYOpNxaYWEQMC+U2aXnNuPvrQJKIUkwTKsEMwXU8hH+FJovNPV1SgKSHeyDEMlS6nIr/gX708AnAoA==
+[2025-07-16 22:42] U086NTVN7K3: axsdErtlhwm0umFeEjBV2gehs5LP/VnMLa8jr+mFzC3z3qihJwun1NYc2g7d2/FPI4dudHdboPF09cagW3MCwJxhYs2aeXm6/GXMadYi164bgtJ2FBDU7Jcg/bIcbOdi
+[2025-07-16 22:44] U086A1MVBKL: {
+             "client_id": "my-app",
+             "exp": 13243434,
+             "value": "my-secret-message"
+         }
+[2025-07-16 22:45] U086A1MVBKL: {
+             "decrypted": "{\"client_id\":\"my-app\",\"exp\":1752703902,\"value\":\"my-secret-message\"}"
+         }
+[2025-07-16 23:06] U086NTVN7K3: Psp4I2vlVwfLlewloRXmkpHvoUJK6ycqpY5byrDJgmyeNSgrg225RNERfggWueXa+sOofSQPTfmoDfWbvrcNNKn3kuvDjf14sm4aT7ALSReaoRuDY3FAVaTEeWfcLGz9cG/YuKuwnn2chb7rFVIWaw==
+[2025-07-16 23:08] U086A1MVBKL: 12345678901234567890123456789012
+[2025-07-16 23:09] U086NTVN7K3: ROO22eGsxXf2HnLb6ngtJpJKiwM5bStbfDZILzBSF6v2zInY/Jr6unfzekHXEj9UEJ4T/58+9TPlHaq8ztkU7loxKl4qa7bDgJvOAgeeq75qcXSg9YNJ9nuA5+Nza/XZftE7meteD9tudCrHU9p6Ww==
+[2025-07-16 23:11] U086A1MVBKL: QWxpY2VOb2RlU2VjcmV0S2V5VG9rZW5FbnhyeXB0ZWQyMzQ1Ng==
+[2025-07-16 23:13] U086A1MVBKL: AK_3f8bD9k72mT1xPvLqN5ZcJwRaHGoYQXe
+[2025-07-16 23:14] U086NTVN7K3: jiN/qiEr5LhzrQysYhKJZAKN/8jBKSgwtkt/d6o+UspcXGAtmOFjNPdLQBv1RTFwIQKm5C1lfzVYmbGpTCx5u7sLD1nflZ9XsbL9V3+b7FqhtbuyISHchwQM0vRYTtxocpGzhZl8LGuM1VrtQ9+lpw==
+[2025-07-16 23:15] U086A1MVBKL: 12345678901234567890123456789012
+[2025-07-16 23:15] U086A1MVBKL: my-secret-message
+[2025-07-16 23:16] U086NTVN7K3: ```/WXT9Ku19jpASKwfP9Ll/Jb7AngC3acovuy3/oHq2D5w0U6LKL1x84IwIsrpYFAXduZ2NhIeXvAJdG4fKoJIq5sH2QF5zhDDVOQRbG08QO+58jaZR0N1UGblWPdamnxL```
+[2025-07-17 00:05] U086NTVN7K3: 
+[2025-07-17 00:11] U086NTVN7K3: ```{
+             "email": "<mailto:cypher@gmail.com|cypher@gmail.com>",
+             "zip_code": "90210"
+         }```
+[2025-07-17 00:13] U086NTVN7K3: a02486fc-0684-4bb8-b1c5-72f9944526f4
+[2025-07-17 00:14] U086NTVN7K3: 
+[2025-07-17 00:24] U086A1MVBKL: *registration.status*
+         ΓÇó approved =&gt; Great news! Your application has been approved.
+         ΓÇó new =&gt; Your enrollment process has been started.
+         ΓÇó pending =&gt; Your application status is pending. Please review your application or check status.
+         ΓÇó hard_denied / denied / soft_denied =&gt; show *registration.description*
+         ΓÇó progress =&gt; Your application is in progress
+         ΓÇó completed =&gt; Your application is completed and reviewing by our team.
+[2025-07-23 03:51] U086NTVN7K3: irfan , push the changes for generate token api in production. buyflow application deployed on production but it fails
+[2025-07-23 04:06] U086A1MVBKL: Ask wajid sir he is in now
+[2025-07-23 04:06] U086A1MVBKL: If he is unable then i will look to it
+[2025-07-23 04:06] U086A1MVBKL: Or busy somewhere
+[2025-07-23 04:08] U086NTVN7K3: Aare aapne uss din Kiya Tha na....wo fir se time Lagayenge...
+         Kynki aapne fix kar diya h ..aur unko fix karna padega
+[2025-07-23 21:43] U086NTVN7K3: 
+[2025-07-23 21:45] U086A1MVBKL: 12345678901234567890123456789012
+[2025-07-23 21:45] U086A1MVBKL: my-secret-message
+[2025-07-23 22:21] U086NTVN7K3: oFPNDLITtGwk/f4YHuWjqHpYrR6bj6tmTNf5gvUNE4qDXWSG3IrgmHOMhmyX8D5SVstcGazi6eF91CFmNpwdEEX5BShfZFQcDMZ6pZ8fRjU=
+[2025-07-23 22:31] U086NTVN7K3: async generateToken(): Promise&lt;string&gt; {
+             try {
+               console.group('Token Generation Process');
+               console.log('Starting token generation...');
+               console.log('Current Environment Variables:', {
+                 NEXT_PUBLIC_ENCRYPTION_KEY: process.env.NEXT_PUBLIC_ENCRYPTION_KEY,
+                 NEXT_PUBLIC_ENABLE_ENCRYPTION: process.env.NEXT_PUBLIC_ENABLE_ENCRYPTION,
+                 API_URL: environment.apiUrl
+               });
+               const keys = {
+                 client_id: 'my-secret-message',
+                 exp: Math.floor(Date.now() / 1000) + (5 * 60 * 60), _// Add 5 hours_
+                 value: this.rawAuthKey
+               };
+               console.log('Keys:', keys);
+             _//   const keysArray = [keys.client_id, keys.exp, keys.value];_
+         
+               const authKey = this.encryptionService.encryptObject(keys, this.rawEncryptionKey);
+         
+         
+               _// Generate encrypted auth key_
+             _//   const authKey = this.encryptionService.encryptString('12345678901234567890123456789012', environment.encryption.key);_
+         
+               const requestPayload = {
+                 authKey,
+         
+               };
+         
+               console.log('Request Payload:', requestPayload);
+         
+               const response = await fetch(`${environment.apiUrl}/generate-token`, {
+                 method: 'POST',
+                 headers: {
+                   'Content-Type': 'application/json',
+                 },
+                 body: JSON.stringify(requestPayload),
+               });
+         
+               if (!response.ok) {
+                 const errorText = await response.text();
+                 console.error('API Error Response:', errorText);
+                 console.groupEnd();
+                 throw new Error(`Token generation failed: ${response.statusText}`);
+               }
+         
+               const data: TokenResponse = await response.json();
+         
+               if (!data.Status || !data.Token) {
+                 console.error('Invalid API Response:', data);
+                 console.groupEnd();
+                 throw new Error('Invalid token response');
+               }
+         
+               console.log('Token generation successful:', {
+                 status: data.Status,
+                 msgCode: data.msgCode,
+                 message: data.message
+               });
+               console.groupEnd();
+         
+               this.updateToken(data.Token);
+               return data.Token;
+             } catch (error) {
+               console.error('Error generating token:', error);
+               console.groupEnd();
+               throw error;
+             }
+           }
+[2025-07-23 23:32] U086A1MVBKL: 84917230561793825106482937512345
+[2025-07-23 23:42] U086NTVN7K3: CFs/52cRZWbdZQ8KQbS1n1jcEF5/BR+m4cTIZDjIrZiiRCoqavov/4vWhF8kpvVW
+         
+         <https://api-go-volt.aqsatel.com/api/generate-token>
+[2025-07-24 23:57] U086NTVN7K3: Aa jao janab...
+[2025-07-25 19:04] U086A1MVBKL: c#33352
+         c#33293
+[2025-07-25 20:11] U086A1MVBKL: <https://0f7c10b40023.ngrok-free.app>
+[2025-07-25 20:34] U086NTVN7K3: <https://ucl-go-volt.aqsatel.com/>
+[2025-07-26 00:37] U086NTVN7K3: It should be come from backend
+[2025-07-28 20:40] U086NTVN7K3: <http://192.168.0.151:3000>
+[2025-07-28 20:59] U086A1MVBKL: *next_step: "registration_status"*
+         
+         1. data
+         2. : 
+         3. {checklists: [], caCheck: {status: null,ΓÇª}, is_active: 1, is_completed: false,ΓÇª}
+         4. IsApproved
+         5. : 
+             a. false
+         6. caCheck
+         7. : 
+             a. {status: null,ΓÇª}
+         8. checklists
+         9. : 
+             a. []
+         10. current_step
+         11. : 
+             a. "registration_completion"
+         12. is_active
+         13. : 
+             a. 1
+         14. is_completed
+         15. : 
+             a. false
+         16. next_step
+         17. : 
+             a. "registration_status"
+         18. previous_step
+         19. : 
+             a. "terms_and_conditions"
+         20. registration
+         21. : 
+             a. {id: "d5dae5d6-6af2-4d21-9552-5bac4b4d5f59", number: 64093, user_id: 23, enrollment_id: 1867230,ΓÇª}
+         22. steps
+         23. : 
+             a. {,ΓÇª}
+         24. status
+         25. : 
+         26. true
+         
+[2025-07-28 23:27] U086NTVN7K3: <mailto:raj@gmail.com|raj@gmail.com>, 90210
+    [2025-07-28 23:28] U086A1MVBKL: Incomplete app
+    ---end thread---
+[2025-07-28 23:28] U086A1MVBKL: <mailto:fefsdfsdf@gmail.com|fefsdfsdf@gmail.com>
+         93665
+    [2025-07-28 23:28] U086A1MVBKL: Use this for Registration pending as status
+    ---end thread---
+[2025-07-29 18:49] U086A1MVBKL: <mailto:anything1@gmail.com|anything1@gmail.com>
+         90060
+[2025-07-29 18:51] U086A1MVBKL: ΓÇó SSN should be numeric 4 digit
+[2025-07-29 19:14] U086A1MVBKL: <https://cc2f23099a44.ngrok-free.app>
+[2025-07-29 19:21] U086A1MVBKL: MDN Mingle Production:
+         7866794457
+         9876543219
+[2025-07-29 19:22] U086A1MVBKL: ΓÇó MDN: 8128011223 
+         ΓÇó ICCID: 8901240357172812807
+[2025-07-29 20:24] U086NTVN7K3: 
+[2025-07-30 19:07] U086A1MVBKL: what error?
+[2025-07-30 19:08] U086NTVN7K3: 
+[2025-07-30 22:10] U086A1MVBKL: ΓÇó 3591 John Peter Lee Avenue
+[2025-08-01 18:07] U086NTVN7K3: <http://192.168.0.151:3000>
+[2025-08-05 20:36] U086NTVN7K3: ```NEXT_PUBLIC_API_URL=<https://api-go-volt.aqsatel.com/api>
+         NEXT_PUBLIC_ENCRYPTION_KEY=84917230561793825106482937512345
+         NEXT_PUBLIC_ENABLE_ENCRYPTION=true
+         NEXT_PUBLIC_CLIENT_ID=my-app
+         NEXT_PUBLIC_SECRET_MESSAGE=my-secret-message```
+[2025-08-05 22:34] U086NTVN7K3: 
+[2025-08-07 21:33] U086A1MVBKL: *Fixed*
+[2025-08-07 21:34] U086NTVN7K3: Ok thanks
+[2025-08-08 23:35] U086A1MVBKL: ```{
+             "status": true,
+             "registration_id": "ffac7976-15bc-46cd-88b1-a4969c017be7",
+             "message": "Existing enrollment found",
+             "zip_code": "90210",
+             "email": "<mailto:irfan8108@gmail.com|irfan8108@gmail.com>",
+             "enrollment": {
+                 "id": 1892918,
+                 "number": "UCL-1892918",
+                 "step": "eligibility_programs",
+                 "initial_enrollment_id": 1944853,
+                 "registration_number": 100536
+             },
+             "data": {
+                 "registration_id": "ffac7976-15bc-46cd-88b1-a4969c017be7",
+                 "message": "Existing enrollment found",
+                 "zip_code": "90210",
+                 "email": "<mailto:irfan8108@gmail.com|irfan8108@gmail.com>",
+                 "enrollment": {
+                     "id": 1892918,
+                     "number": "UCL-1892918",
+                     "step": "eligibility_programs",
+                     "initial_enrollment_id": 1944853,
+                     "registration_number": 100536
+                 }
+             }
+         }```
+[2025-08-09 01:23] U086A1MVBKL: *"address1": "1261 San Angelo Drive",*
+         "city": "Salinas",
+         "state": "CA",
+         "zipCode": "93901"
+         
+         *"address1": "San Angelo Drive",*
+         "city": "Huntington Beach",
+         "state": "CA",
+         "zipCode": "92647"
+         
+         *"address1": "22220 S VERMONT AVE",*
+         "city": "TORRANCE",
+         "state": "CA",
+         "zipCode": "90502"
+         
+         *"address1": "1435 West 27th Street",*
+         "city": "Los Angeles",
+         "state": "CA",
+         "zipCode": "90007"
+         
+         *"address1": "1615 West Merced Avenue",*
+         "city": "West Covina",
+         "state": "CA",
+         "zipCode": "91790"
+[2025-08-09 01:28] U086A1MVBKL: 90210
+[2025-08-11 22:04] U086NTVN7K3: 
+[2025-08-11 22:07] U086NTVN7K3: 
+[2025-08-11 22:46] U086A1MVBKL: ```<https://96e185e7eaa9.ngrok-free.app>```
+[2025-08-12 00:23] U086NTVN7K3: <http://192.168.0.151:3000>
+[2025-08-12 01:28] U086A1MVBKL: <https://9e31e634ba7b.ngrok-free.app>
+[2025-08-12 01:43] U086NTVN7K3: 
+[2025-08-12 02:46] U086A1MVBKL: <https://3a64997ce9c9.ngrok-free.app>
+[2025-08-12 03:10] U086NTVN7K3: <http://192.168.0.151:4205/#/auth/login|http://192.168.0.151:4205/#/auth/login>
+[2025-08-12 04:27] U086A1MVBKL: <https://cec696565fa7.ngrok-free.app/>
+[2025-08-12 05:22] U086NTVN7K3: Irfan Jane se pahle Agar ho Jaye to update kr dena aur agar na hua to bhi.......m aaunga to dusra kaam karunga.....
+[2025-08-12 20:56] U086A1MVBKL: <https://27a2e931ea97.ngrok-free.app>
+[2025-08-12 21:01] U086NTVN7K3: <http://192.168.0.151:4205/#/auth/login>
+[2025-08-12 21:25] U086NTVN7K3: buyflow: <http://192.168.0.151:3000>
+[2025-08-12 21:39] U086A1MVBKL: Change Login                    <https://f6ff4d541e42.ngrok-free.app>
+[2025-08-12 21:44] U086A1MVBKL: <https://98a577a276ef.ngrok-free.app>
+[2025-08-12 21:44] U086NTVN7K3: 2min aa rha hun
+[2025-08-12 22:04] U086A1MVBKL: ngrok-skip-browser-warning
+    [2025-08-12 23:59] U086A1MVBKL: this one
+    ---end thread---
+[2025-08-12 22:08] U086A1MVBKL: <https://04adbdacfbb0.ngrok-free.app>
+[2025-08-12 22:16] U086A1MVBKL: <https://e8b6523b0944.ngrok-free.app>
+[2025-08-12 22:22] U086A1MVBKL: <https://a23fa337f48a.ngrok-free.app>
+[2025-08-12 23:59] U086A1MVBKL: this one
+[2025-08-13 00:13] U086A1MVBKL: will you please pass the water bottle?
+[2025-08-13 00:38] U086A1MVBKL: ?
+[2025-08-13 01:10] U086A1MVBKL: <http://192.168.0.151:3000/pages/buyflow/resume?id=5bfda6c9-6637-4658-a8d4-034c8dee1e6c>
+[2025-08-13 20:15] U086A1MVBKL: aa jao sir..!
+[2025-08-13 20:42] U086A1MVBKL: LOgin: <https://e8b6523b0944.ngrok-free.app>
+[2025-08-13 20:55] U086A1MVBKL: ngrok-skip-browser-warning
+[2025-08-14 22:09] U086NTVN7K3: 
+    [2025-08-14 22:16] U086A1MVBKL: some of Document Required validation and some other validation occurred..
+             
+             Let me confirm is all good..!
+    [2025-08-15 00:33] U086A1MVBKL: fixed
+    [2025-08-15 00:39] U086A1MVBKL: *Document was required,*
+             Validation prevented submission.
+             
+             *Cause:* Conflict with the SAN and RID
+             *Status: Fixed*
+    ---end thread---
+[2025-08-14 23:40] U086A1MVBKL: <http://192.168.0.151:3000>
+[2025-08-14 23:40] U086A1MVBKL: service_availability
+[2025-08-14 23:41] U086A1MVBKL: <https://a23fa337f48a.ngrok-free.app>
+[2025-08-14 23:41] U086A1MVBKL: ngrok-skip-browser-warning
+[2025-08-15 01:21] U086NTVN7K3: 
+[2025-08-15 04:32] U086A1MVBKL: 
+[2025-08-15 04:49] U086NTVN7K3: ucl-15116
+[2025-08-18 21:30] U086A1MVBKL: Login: <https://b6b6042b6c6a.ngrok-free.app>
+[2025-08-18 21:35] U086NTVN7K3: 192.168.0.151
+[2025-08-19 01:35] U086A1MVBKL: <https://3dd0c0093292.ngrok-free.app>
+[2025-08-19 01:35] U086A1MVBKL: buyflow
+[2025-08-19 03:31] U086A1MVBKL: <mailto:irfan@gmail.com|irfan@gmail.com>
+         90210
+[2025-08-19 19:47] U086NTVN7K3: unity:
+[2025-08-19 19:47] U086NTVN7K3: volt:
+[2025-08-19 20:30] U086NTVN7K3: <https://b6b6042b6c6a.ngrok-free.app>
+[2025-08-20 05:19] U086A1MVBKL: *checklist, Medical ID Number issue*
+    [2025-08-20 05:21] U086A1MVBKL: ΓÇó resume link not working as expected
+             ΓÇó and also previous step to program selection issue
+    [2025-08-20 05:24] U086NTVN7K3: yes route syncing is in progress, and can you give the email and zipcode of this user to verify
+    ---end thread---
+[2025-08-20 06:17] U086A1MVBKL: <mailto:corric8988@gmail.com|corric8988@gmail.com>
+         94565
+    [2025-08-20 06:18] U086A1MVBKL: Don't reset just Continue...!
+    ---end thread---
+[2025-08-20 21:12] U086A1MVBKL: Login( (CRM): <https://446ca1ae6980.ngrok-free.app>
+         Buyflow: <https://18ba8dd3cadc.ngrok-free.app>
+    [2025-08-21 23:03] U086A1MVBKL: this one
+    ---end thread---
+[2025-08-22 05:04] U086NTVN7K3: c15d7102-24df-4e62-ae2c-50e8a5abd2b5
+[2025-08-22 05:35] U086A1MVBKL: *Eligibility Program*
+         ΓÇó 5bfda6c9-6637-4658-a8d4-034c8dee1e6c
+         ΓÇó 9ff4726d-f1ea-4381-907f-26d458f0643a
+         ΓÇó b2e92847-935b-4fde-a00d-ca13bc3fe680
+         *Terms &amp; Condition*
+         ΓÇó f2248f47-1a19-42a1-8b2a-fa298a493177
+         ΓÇó 235404aa-7f9c-4762-a85e-27945076e95d
+         *Personal Info*
+         ΓÇó a491c328-8e2f-4b97-880c-b28b0ef0a392
+         ΓÇó e060c355-ad21-45f8-b23f-14d184e654d5
+         ΓÇó 1e92e5c2-f782-468f-9d88-34de7826ca15
+         *Plan Selection*
+         ΓÇó 957944f7-67ea-416b-a1e9-91f445f38c0d
+         ΓÇó 7b7c7d62-c98e-4d80-8f26-f6ed780ff44e
+         *Registration Completion*
+         ΓÇó c15d7102-24df-4e62-ae2c-50e8a5abd2b5
+         
+[2025-08-25 22:00] U086NTVN7K3: <http://localhost:3000/resume?id=82013cc1-628f-48f2-8b12-b8077c99bec4>
+[2025-08-25 22:05] U086A1MVBKL: base64
+[2025-08-25 23:29] U086A1MVBKL: data:image/jpeg;base64,/9j/4AAQSkZJRgABAQAAAQABAAD/4gHYSUNDX1BST0ZJTEUAAQEAAAHIAA............
+[2025-08-25 23:51] U086A1MVBKL: *Base64 Data URL*
+[2025-08-26 00:42] U086NTVN7K3: ```registration.status
+         
+         approved =&gt; Great news! Your application has been approved.
+         new =&gt; Your enrollment process has been started.
+         pending =&gt; Your application status is pending. Please review your application or check status.
+         hard_denied / denied / soft_denied =&gt; show registration.description
+         progress =&gt; Your application is in progress
+         completed =&gt; Your application is completed and reviewing by our team.```
+[2025-08-26 03:39] U086A1MVBKL: *Submitted:* cf811af7-f920-4923-a334-880585b0d863
+         *Eligibility:* 9dba9fcd-df96-47e8-9315-3e933a55558d
+         *Plan:* ee970ba9-1e22-4f8b-a9ae-0814c5ad3752
+         *PersonalInfo*: 4c2f99ce-9d79-4ba3-bcfa-25eaf47eaee6
+         *Completed:* d65bdd7a-22bd-49f8-a9cc-119c466a8edf
+[2025-08-26 06:44] U086A1MVBKL: I think Logo image not showing..!
+[2025-08-26 23:56] U086NTVN7K3: 2335 Orchard View Lane
+         BEVERLY HILLS, CA 90210
+[2025-08-29 22:12] U086A1MVBKL: e0877be4-3d83-4a2e-b7f0-b8a2cb75d66d
+[2025-08-29 22:58] U086A1MVBKL: 43ced8c1-ee2b-4fff-badf-fbc14ba83b74
+    [2025-08-29 22:58] U086A1MVBKL: Eligibility
+    ---end thread---
+[2025-08-29 22:58] U086A1MVBKL: Personal: 344d4c95-cacc-4c4d-8f7b-3c40c16f5ba4
+[2025-08-29 22:59] U086A1MVBKL: Plan: 262b8a52-89bc-4426-90fe-f5c264c79514
+[2025-09-02 20:04] U086A1MVBKL: Buyflow: <https://d040e7212174.ngrok-free.app>
+[2025-09-02 20:10] U086NTVN7K3: <http://192.168.0.151:3000>
+[2025-09-02 20:19] U086A1MVBKL: are you there?
+[2025-09-02 22:27] U086A1MVBKL: ```const DEVICE_OWN = "own";
+             const DEVICE_FREE = "free";
+             const DEVICE_PREMIUM = "premium";```
+[2025-09-02 22:29] U086A1MVBKL: 
+[2025-09-03 03:59] U086A1MVBKL: <https://17a1c8b6b1d9.ngrok-free.app>
+[2025-09-03 05:37] U086A1MVBKL: only selected requirement object should be pass...!
+[2025-09-03 05:43] U086A1MVBKL: ΓÇó When the document is not required with the Program Requirement then empty requirement should be sent as payload
+    [2025-09-03 05:44] U086A1MVBKL: 
+    ---end thread---
+[2025-09-03 07:00] U086NTVN7K3: 5bf491ad-ced3-4006-930b-467300d858d0
+[2025-09-03 07:20] U086NTVN7K3: 4bd8b8e1-6ed5-418a-ab8b-9795dd66d35b
+[2025-09-09 06:57] U086NTVN7K3: 19192.168.0.151:3002
+[2025-09-09 06:57] U086NTVN7K3: 192.168.0.151:3002
+[2025-09-09 06:57] U086A1MVBKL: <https://6aea778191be.ngrok-free.app>
+[2025-09-09 21:07] U086NTVN7K3: <mailto:mihir_raj@gmail.com|mihir_raj@gmail.com>
+[2025-09-09 21:29] U086A1MVBKL: <http://192.168.0.151:3002/resume?id=6b121282-cb6f-4fce-90c1-4835051a2729>
+[2025-09-09 21:30] U086A1MVBKL: <mailto:mihir_raj@gmail.com|mihir_raj@gmail.com>
+[2025-09-09 21:30] U086A1MVBKL: 90210
+[2025-09-10 22:38] U086A1MVBKL: ```1: Get First 9 chars -&gt; Check if all digits except last(9th char should be alpha)
+          - If yes -&gt; Get only first 9 chars exclude others if any and pass to payload
+          - If no -&gt; Check first 10 chars, If all 10 chars are digits then get first 10 chars and pass it to payload
+         
+         * Other cases except above one should consider not valid and should not proceed, Show alert please enter a valid Medical SubscriberId   ```
+[2025-09-10 22:55] U086NTVN7K3: look this , this is from owesh :
+         Please revoke this account UCL-1927848. As I need to reject this document.
+[2025-09-11 04:46] U086NTVN7K3: irfan  office m ho?
+[2025-09-11 04:47] U086A1MVBKL: yes
+[2025-09-11 04:48] U086NTVN7K3: <http://192.168.60.111:3002> , iss ip ko access de sakte ho , mobile m testing karni h... office wala ip dusra tha: 192.168.0.151:3002 , iis wajah se monile m access tha
+[2025-09-11 04:48] U086A1MVBKL: buyflow?
+[2025-09-11 04:48] U086NTVN7K3: haan volt buyflow
+[2025-09-11 04:50] U086A1MVBKL: try now
+[2025-09-11 04:50] U086NTVN7K3: ho gya thanku............
+[2025-09-11 04:51] U086A1MVBKL: :smoking:
+[2025-09-19 18:55] U086A1MVBKL: Volt: <https://6bd5d58b9c72.ngrok-free.app>
+[2025-09-19 18:56] U086A1MVBKL: feature/nlad
+[2025-09-19 19:17] U086A1MVBKL: ```{
+             "Status": false,
+             "status": false,
+             "data": {
+                 "completed_steps": [
+                     "service_availability",
+                     "personal_information",
+                     "eligibility_programs",
+                     "plan_selection",
+                     "terms_and_conditions"
+                 ],
+                 "registration": {
+                     "id": "2e27ea2e-d49e-427a-bfd3-c8158aca6fe3",
+                     "status": "PENDING_CERT",
+                     "enrollment_id": 24,
+                     "enrollment_number": "NLAD-24"
+                 },
+                 "status_code": "PENDING_CERT",
+                 "message": "Pending to complete all required certifications in the National Verifier via the URL provided in "links."",
+                 "current_step": "plan_selection",
+                 "link": "<https://6bd5d58b9c72.ngrok-free.app/ucl/nlad/37>",
+                 "additional_message": "Please complete the required action using the provided link.",
+                 "previous_step": "eligibility_programs",
+                 "next_step": "terms_and_conditions"
+             }
+         }```
+[2025-09-19 19:28] U086A1MVBKL: ```"stubs": "C"```
+[2025-09-19 19:44] U086A1MVBKL: ```"zip_code": "31001"```
+[2025-09-19 20:01] U086A1MVBKL: <http://192.168.0.151:3002/resume?id=2e27ea2e-d49e-427a-bfd3-c8158aca6fe3>
+[2025-09-19 22:00] U086NTVN7K3: 
+[2025-09-19 23:34] U086A1MVBKL: repo and branch name can you share?
+[2025-09-19 23:35] U086NTVN7K3: Aa ke karta hun
+[2025-09-19 23:35] U086A1MVBKL: okay
+[2025-09-20 00:06] U086NTVN7K3: <https://github.com/outworktechinc/TE-UCL-ENROLMENT>
+         
+         Branch :feature-NLAD-buyflow
+    [2025-09-20 04:03] U086A1MVBKL: <https://enroll-volt.edgebss.com/>
+             
+             <https://api-go-volt-stage.edgebss.com>
+    ---end thread---
+[2025-09-20 21:45] U086A1MVBKL: any update sir?
+[2025-09-20 21:55] U086NTVN7K3: Yaar aaj m room pr hi nhi hun....late night aaunga room pr ..m kar ke update karta hun.....m message kar dunga....approx 3 baje tak
+[2025-09-20 22:05] U086A1MVBKL: Okay
+[2025-09-21 22:51] U086NTVN7K3: irfan ye errro dekhna
+[2025-09-21 23:00] U086NTVN7K3: irfan stubs wala h gya h .... push kar dun ya rukun
+[2025-09-21 23:00] U086A1MVBKL: Push it..
+[2025-09-21 23:00] U086NTVN7K3: ok
+[2025-09-21 23:01] U086A1MVBKL: And did you checked current step wala
+[2025-09-21 23:01] U086NTVN7K3: wahi dekh rha hun, ek do id do na staging pr check karne ke liye
+[2025-09-21 23:02] U086A1MVBKL: You can create account..
+         Let me also check
+[2025-09-21 23:02] U086NTVN7K3: error aa rha h, maine screen shot send kiya h
+[2025-09-21 23:03] U086A1MVBKL: Chek karta hun
+[2025-09-21 23:08] U086NTVN7K3: stubs wala push kar diya hun...
+[2025-09-21 23:16] U086NTVN7K3: bhai kuch id to bhejo , check karna h current step , abhi address wale step pr error aa rha h,, aage hi bhad paa rha hun
+[2025-09-21 23:17] U086A1MVBKL: mai ek baar check karta hun..!
+[2025-09-21 23:17] U086NTVN7K3: ok
+[2025-09-21 23:30] U086A1MVBKL: Error resolved
+[2025-09-21 23:30] U086NTVN7K3: ok
+[2025-09-21 23:39] U086A1MVBKL: Rajnish you can have look into it. i have added 1 or two feedback yesterday already!
+         Once all done let me ping that i can test..!
+         Okay?
+[2025-09-21 23:42] U086NTVN7K3: i am doing so....
+[2025-09-21 23:43] U086A1MVBKL: Thanks!
+[2025-09-22 04:31] U086NTVN7K3: Irfan are u available
+[2025-09-22 05:15] U086NTVN7K3: Irfan, on the site, production env file is running , thats why we did not see the changes , i informed already saadique sir to fix this , but for your side CORS error comes in api , see that also , open website and see the issue of CORS ERROR
+[2025-09-22 06:23] U086A1MVBKL: okay
+[2025-09-22 20:16] U086A1MVBKL: ```<https://6bd5d58b9c72.ngrok-free.app>```
+[2025-09-22 20:22] U086A1MVBKL: ```<https://api-go-volt-stage.edgebss.com>```
+[2025-09-22 20:35] U086A1MVBKL: ```"email": "<mailto:irfan81088108@gmail.com|irfan81088108@gmail.com>",
+         "zip_code": "31001", // NLAD```
+    [2025-09-22 20:35] U086A1MVBKL: *Resume Link*
+             ```<http://192.168.0.151:3000/resume?id=9c43b31d-4bfc-408d-9c13-1a3b5e8bd315>```
+    ---end thread---
+[2025-09-23 01:27] U086A1MVBKL: <http://192.168.0.151:3002/resume?id=9c43b31d-4bfc-408d-9c13-1a3b5e8bd315>
+[2025-09-23 20:09] U086A1MVBKL: <https://api-go-volt-stage.edgebss.com/api/californiaLifeline/registration/9c43b31d-4bfc-408d-9c13-1a3b5e8bd315/process>
+[2025-09-23 21:44] U086A1MVBKL: ```<https://manage-api.aqsatel.com/>```
+[2025-09-24 06:34] U086A1MVBKL: *Status*
+         ```{{host}}/californiaLifeline/registration/{{REGISTRATION_ID_CODE}}/status```
+         {
+             "stubs": "B"
+         }
+         
+         *Eligibility Programs*
+         ```{{host}}/californiaLifeline/registration/{{REGISTRATION_ID_CODE}}/process```
+         
+[2025-09-24 06:34] U086A1MVBKL: *Status*
+         ```{{host}}/californiaLifeline/registration/{{REGISTRATION_ID_CODE}}/status```
+         {
+             "stubs": "B"
+         }
+         
+         *Eligibility Programs*
+         ```{{host}}/californiaLifeline/registration/{{REGISTRATION_ID_CODE}}/process```
+         
+[2025-09-24 21:57] U086A1MVBKL: 'key' =&gt; 'eligibilityProgramCode',
+                         'label' =&gt; 'Eligibility Program',
+                         'placeholder' =&gt; 'Select Eligibility Program',
+                         'help_text' =&gt; 'Select the program under which the consumer is eligible.',
+                         'input_type' =&gt; 'radio',
+                         'data_type' =&gt; 'string',
+                         'validation' =&gt; 'required|string|max:50',
+                         'options' =&gt; [
+                             'E1' =&gt; 'Medicaid',
+                             'E2' =&gt; 'SNAP',
+                             'E3' =&gt; 'SSI',
+                             'E4' =&gt; 'FPHA',
+                             'E8' =&gt; 'BIA General Assistance',
+                             'E9' =&gt; 'Tribal TANF',
+                             'E10' =&gt; 'FDPIR',
+                             'E11' =&gt; 'Head Start',
+                             'E13' =&gt; 'Income Based',
+                             'E15' =&gt; 'Veterans Pension',
+                             'E55' =&gt; 'FEMA IHP',
+                         ]
+[2025-09-24 21:57] U086A1MVBKL: 'key' =&gt; 'bqpSsn4',
+                         'label' =&gt; 'BQP SSN (Last 4 Digits)',
+                         'placeholder' =&gt; 'XXXX',
+                         'help_text' =&gt; 'Benefit Qualifying Person last 4 digits of SSN.',
+                         'input_type' =&gt; 'text',
+                         'data_type' =&gt; 'numeric',
+                         'validation' =&gt; 'nullable|digits:4|required_without:bqpTribalId',
+[2025-09-24 21:58] U086A1MVBKL: 'key' =&gt; 'bqpFirstName',
+                         'label' =&gt; 'BQP First Name',
+                         'placeholder' =&gt; 'Enter BQP First Name',
+                         'help_text' =&gt; 'Benefit Qualifying Person first name.',
+                         'input_type' =&gt; 'text',
+                         'data_type' =&gt; 'string',
+                         'validation' =&gt; 'nullable|string|max:50|required_with:bqpLastName,bqpDob',
+                         'min_length' =&gt; 1,
+                         'max_length' =&gt; 50,
+[2025-09-24 21:58] U086A1MVBKL: 'key' =&gt; 'dob',
+                         'label' =&gt; 'Date of Birth',
+                         'placeholder' =&gt; 'YYYY-MM-DD',
+                         'help_text' =&gt; 'Enter date of birth in format YYYY-MM-DD.',
+                         'input_type' =&gt; 'date',
+                         'data_type' =&gt; 'date',
+                         'validation' =&gt; 'required|date_format:Y-m-d|before:today',
+[2025-09-24 21:58] U086A1MVBKL: 'key' =&gt; 'eligibilityProgramCode',
+                         'label' =&gt; 'Eligibility Program',
+                         'placeholder' =&gt; 'Select Eligibility Program',
+                         'help_text' =&gt; 'Select the program under which the consumer is eligible.',
+                         'input_type' =&gt; 'radio',
+                         'data_type' =&gt; 'string',
+                         'validation' =&gt; 'required|string|max:50',
+                         'options' =&gt; [
+                             'E1' =&gt; 'Medicaid',
+                             'E2' =&gt; 'SNAP',
+                             'E3' =&gt; 'SSI',
+                             'E4' =&gt; 'FPHA',
+                             'E8' =&gt; 'BIA General Assistance',
+                             'E9' =&gt; 'Tribal TANF',
+                             'E10' =&gt; 'FDPIR',
+                             'E11' =&gt; 'Head Start',
+                             'E13' =&gt; 'Income Based',
+                             'E15' =&gt; 'Veterans Pension',
+                             'E55' =&gt; 'FEMA IHP',
+                         ]
+[2025-09-25 02:26] U086NTVN7K3: make sure key should always be unique of each payload
+[2025-09-30 02:41] U086NTVN7K3: Hi Irfan , can you send me these for mingle :
+         NEXT_PUBLIC_ENCRYPTION_KEY=84917230561793825106482937512345
+         NEXT_PUBLIC_CLIENT_ID=my-app
+         NEXT_PUBLIC_SECRET_MESSAGE=my-secret-message
+    [2025-09-30 02:43] U086A1MVBKL: staging?
+    [2025-09-30 02:44] U086NTVN7K3: haan:  <https://mingle-stg-api.aqsatel.com/api/generate-token>
+    [2025-09-30 02:54] U086A1MVBKL: credentials are you can use:
+             ```ENCRYPTION_SECRET=12345678901234567890123456789012
+             ENCRYPTION_SECRET_KEY=84917230561793825106482937512345
+             ENCRYPTION_SECRET_VALUE="my-secret-message"```
+    [2025-09-30 02:57] U086NTVN7K3: internal server error aa rha, are wajid sir available nhi h abhi
+    [2025-09-30 03:00] U086NTVN7K3: i am passing these value from frontend:NEXT_PUBLIC_ENCRYPTION_KEY=84917230561793825106482937512345
+             NEXT_PUBLIC_CLIENT_ID=my-app
+             NEXT_PUBLIC_SECRET_MESSAGE=my-secret-message
+    [2025-09-30 03:23] U086A1MVBKL: please share me the value of
+             *authKey*
+             
+             *and also tell me how you can create this value?*
+    [2025-09-30 03:38] U086NTVN7K3: Irfan 10 min...m office se nikal gaya hun...room pr pahunchakr send karta hun
+    [2025-09-30 03:55] U086NTVN7K3: dbjl5zfqKH1PEsDZQGnCZVAxTPfKasRAF57+GQf0ulXgFYGWnO2ZpLYpeGqrokBFSwm4T2a51ucXDuFyFWfLx5Z/faCR+/VH0FDY9f7bZk62R8I1ae7UBwXIyIW43rI5
+    ---end thread---
+[2025-10-08 05:08] U086A1MVBKL: ```{"userName":"RajnishKumar","password":"Kjss@8108","companyId":"UNITYCRM0021"}```
+[2025-10-08 22:15] U086A1MVBKL: ```<https://api-prepaid-omb.edgebss.com>```
+[2025-10-08 22:55] U086NTVN7K3: <https://api-prepaid-omb.edgebss.com/api/generate-token>
+         
+         oDIsJuN8EihzzT271oz6HWGYYEPVZqZWWdUkZEImlTc1eY92ZTDlrh1i6zoxAqMo6+gREVz2mew0H0KWFq7PUlKjy/dlQlHEzhyZuY7+0vIx6Y4C+ykVRHhqbmdf38CU
+[2025-10-22 22:57] U086A1MVBKL: Hi rajnish
+    [2025-10-22 22:59] U086A1MVBKL: On checklist you will receive a payload when key will be *signatureImage* then you the user will have to show the *Signature* option like *scrabble!*
+    [2025-10-22 23:00] U086A1MVBKL: also make sure *input_type: select* also available to render by checklist!
+    [2025-10-22 23:28] U086NTVN7K3: I am not available today...
+    ---end thread---
+[2025-10-22 22:58] U086A1MVBKL: we have to add *scrabble* option on Volt BuyFlow
+[2025-10-23 03:08] U086NTVN7K3: Meeting link bhejna
+[2025-10-23 03:09] U086A1MVBKL: <https://meet.google.com/ihq-ybor-xha>
+[2025-10-23 03:21] U086NTVN7K3: Irfan customer mail and zip code bhej dena ....for both cases 
+         1. For signature 
+         2. For select
+         And uska response structure bhi bhej dena ....like key , input_type
+    [2025-10-23 04:47] U086A1MVBKL: For Testing you can use *Unity Staging (*<https://manage-api.aqsatel.com/api>*)*
+             *Email:* <mailto:irfanalikhan@ali.com|irfanalikhan@ali.com>
+             *Zip*: 90210
+             *RCode*: c9fd0f59-55a2-4857-aac6-907e39f2643a
+             
+             *Note:* _You can use to render the Controls_, *but don;t submit* because i may not available when you working to re-open again. Then you have to wait for me!
+             _So use to render only for now! Submission remain work as usual!_
+    [2025-10-23 05:09] U086A1MVBKL: *Important Note: _First deploy Select_* input type, _*then start working on scrabble*_
+    [2025-10-23 05:12] U086NTVN7K3: Ok i first deploy select .....then scrabble .....
+    [2025-10-23 05:14] U086NTVN7K3: Or scrabble ka response structure
+    [2025-10-23 05:17] U086A1MVBKL: ```"payload": [
+                                 {
+                                     "id": 76,
+                                     "input_type": "text",
+                                     "data_type": "string",
+                                     "key": "applicantName",
+                                     "label": "Applicant Name",
+                                     "is_required": 0,
+                                     "placeholder": "Enter Applicant's Full Name",
+                                     "validation": "regex:/^[A-Za-z\\s'-]+$/|min:2|max:100",
+                                     "description": null,
+                                     "options": [],
+                                     "additional_info": [],
+                                     "default": null,
+                                     "file_format": null,
+                                     "file_size": null
+                                 },
+                                 {
+                                     "id": 77,
+                                     "input_type": "text",
+                                     "data_type": "string",
+                                     "key": "contactPhoneNumber",
+                                     "label": "Contact Phone Number",
+                                     "is_required": 1,
+                                     "placeholder": "Enter Contact Phone Number",
+                                     "validation": "required|numeric|digits:10",
+                                     "description": null,
+                                     "options": [],
+                                     "additional_info": [],
+                                     "default": null,
+                                     "file_format": null,
+                                     "file_size": null
+                                 },
+                                 {
+                                     "id": 78,
+                                     "input_type": "select",
+                                     "data_type": "string",
+                                     "key": "currentProvider",
+                                     "label": "Select Current Provider",
+                                     "is_required": 1,
+                                     "placeholder": null,
+                                     "validation": "required|string",
+                                     "description": null,
+                                     "options": {
+                                         "SR1-003G": "Red Pocket",
+                                         "SR2-012J": "Infiniti"
+                                     },
+                                     "additional_info": [],
+                                     "default": "",
+                                     "file_format": null,
+                                     "file_size": null
+                                 },
+                                 {
+                                     "id": 79,
+                                     "input_type": "file",
+                                     "data_type": "signatureFile",
+                                     "key": "file",
+                                     "label": "Signature Image",
+                                     "is_required": 1,
+                                     "placeholder": "Upload your Signature",
+                                     "validation": null,
+                                     "description": null,
+                                     "options": [],
+                                     "additional_info": [],
+                                     "default": null,
+                                     "file_format": "jpg,jpeg,png,pdf",
+                                     "file_size": 2048
+                                 }
+                             ]```
+    [2025-10-23 05:18] U086A1MVBKL: *scrabble ke case me* 
+             "data_type": "*signatureFile*",
+    [2025-10-23 05:19] U086NTVN7K3: Thik h...iska  bhi registration ID same hi Hai na...staging pr
+    [2025-10-23 05:20] U086A1MVBKL: only 1 id i have shared above!
+    [2025-10-23 05:38] U086A1MVBKL: Ref: <https://www.awesomescreenshot.com/video/45568424?key=91b4bbf37e862c73d65a5999d19d204e>
+    ---end thread---
+[2025-10-23 05:09] U086A1MVBKL: *Important Note: _First deploy Select_* input type, _*then start working on scrabble*_
+[2025-10-23 13:13] U086NTVN7K3: Available ho to batana
+[2025-10-23 14:44] U086A1MVBKL: You can push
+[2025-10-23 14:45] U086NTVN7K3: But attribute name , SingnatiteFile is required error come , in all cases only we are sending file in the payload
+[2025-10-23 14:46] U086A1MVBKL: Did u check latest
+[2025-10-23 14:47] U086NTVN7K3: Ok let's me check once, i am testing on manage-api.aqsatel.con
+[2025-10-23 14:57] U086NTVN7K3: yes, its done
+[2025-11-17 22:48] U086NTVN7K3: paas m nhi h..
+[2025-11-17 22:48] U086A1MVBKL: :arrows_counterclockwise:
+[2025-11-19 02:41] U086A1MVBKL: Sir Please let me confirm or nadeem sir to merge that on production?
+[2025-11-19 02:41] U086NTVN7K3: kr rha hun
+    [2025-11-19 02:41] U086A1MVBKL: Alright then!
+    ---end thread---
+[2025-11-19 03:28] U086NTVN7K3: sir ko inform kar diya h
+[2025-11-19 03:28] U086A1MVBKL: Thanks
+[2025-11-20 01:14] U086NTVN7K3: api/Authorization/check-turnstile-enabled
+[2025-11-27 00:39] U086NTVN7K3: abhi dekha
+    [2025-11-27 00:39] U086A1MVBKL: Haan bhai, bade log...
+    ---end thread---
+[2025-11-27 23:33] U086A1MVBKL: 
+[2025-11-27 23:33] U086A1MVBKL: 
+[2025-11-27 23:33] U086A1MVBKL: 
+[2025-11-28 02:11] U086A1MVBKL: Done
+[2025-11-28 02:11] U086NTVN7K3: Irfan , we need to show dropdown to select plans , can i use GetPrepaidPlans api , to get all plans
+[2025-11-28 02:12] U086A1MVBKL: For now you can use it..!
+[2025-11-28 02:13] U086NTVN7K3: ```payload kya pass karun:
+          planType: Prepaid
+         stateAbbr: IL```
+    [2025-11-28 02:14] U086A1MVBKL: correct
+    [2025-11-28 02:42] U086NTVN7K3: irfan stateAbbr CA hoga YA IL
+    [2025-11-28 02:43] U086A1MVBKL: Actually it should be based on the Customer's State!
+    [2025-11-28 02:43] U086A1MVBKL: you can refer as using in other places to display plans! for NOW!
+    [2025-11-28 02:47] U086NTVN7K3: in current crm , which is on production there it is 'CA', but in V2, adil work on it , and he passes IL.... i think we have to fetch customer Billing Address first to get the state Abbr and then pass the staeAbbr in the payload .... and during 'Add schedule', we dont need to pass stateAbbr to get alll plans ............am i right?
+    [2025-11-28 02:49] U086NTVN7K3: or i need to contact pravendra sir
+    [2025-11-28 02:51] U086A1MVBKL: for new customer it will also required as per their state!
+    [2025-11-28 02:51] U086A1MVBKL: yes you should pass the StateAbbr from customer!
+    [2025-11-28 02:52] U086A1MVBKL: can you please share the endpoint?
+    [2025-11-28 02:54] U086NTVN7K3: api/Customer/GetPrePaidPlans,
+             ```the requirement is to show available plans as dropdown to select in ui for plan change , in both customer specific and for Add new Schedule , as we disussed in office in renewal report```
+    [2025-11-28 02:56] U086NTVN7K3: i am thinking, based on customerId, i will first fetch billing address from getMinimalProfile  api, then based on its state , we should pass stateAbbr in GetPrepaidPlans to get available plans for that customer based on state
+    [2025-11-28 03:03] U086A1MVBKL: Right you have get the ServiceAddres then pass the State Code!
+    [2025-11-28 03:04] U086NTVN7K3: mailing address come in getMinimalProfileData api , not service address
+    [2025-11-28 03:05] U086A1MVBKL: on you can use for now!
+    [2025-11-28 03:05] U086NTVN7K3: ok
+    [2025-11-28 03:40] U086NTVN7K3: irfan is it possible , the planId returns from  'api/Customer/AdvancePlan' is not available in the plans returned from 'GetPrepaidplans' ,  hetre is a mismatch, planId not available in the available plans for customer StateAbbr
+    [2025-11-28 03:42] U086A1MVBKL: If not available then we can't show or assign that plan!
+    ---end thread---
+[2025-11-28 02:18] U086NTVN7K3: ok
+[2025-11-28 03:44] USLACKBOT: 
+[2025-12-03 19:41] U086A1MVBKL: My.ofcintpass$7576$
+[2025-12-16 00:57] U086NTVN7K3: <https://www.figma.com/proto/WJrRmQWpDrWKHrG8wTRZik/Telco-Edge?node-id=9916-49590&amp;t=l3pADBhnYVqcPdLv-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=1%3A36|https://www.figma.com/proto/WJrRmQWpDrWKHrG8wTRZik/Telco-Edge?node-id=9916-49590&amp;t=[ΓÇª]qcPdLv-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=1%3A36>
+[2025-12-16 00:57] U086A1MVBKL: <https://app.asana.com/1/1208184324533131/project/1211010296418504/task/1212465533215549?focus=true>
+[2025-12-16 01:02] U086NTVN7K3: irfan , Norjish sir ne jo suggestion di thi , seperate database for executive dashboard . for reduce the response time of apis , wo ek baar discuss kar lena wajid sir, aur nadeem sir se
+    [2025-12-16 01:20] U086A1MVBKL: can you please mention it on that ticket and ping to nadeem sir?
+    [2025-12-16 01:36] U086NTVN7K3: Kya likhna h wahi samjah m nhi aa rha
+    ---end thread---
+[2025-12-17 01:30] U086A1MVBKL: Hi rajnish
+[2025-12-17 01:30] U086A1MVBKL: can you please join for a moment?
+         <https://meet.google.com/igm-pwva-oua>
+[2026-01-02 01:01] U086NTVN7K3: Irfan , can you please check one more time why Wajid sir changes not reflecting in staging. i told wajid sir and he says you are reviewing the issue :
+         `API: api/dashboard/executiveDashboard` 
+    [2026-01-02 01:02] U086A1MVBKL: yes he is looking to it!
+    [2026-01-02 01:02] U086NTVN7K3: ok
+    ---end thread---
+[2026-01-08 22:01] U086NTVN7K3: <https://app.asana.com/1/1208184324533131/project/1210522062956444/task/1212623152630335?focus=true>
+[2026-01-09 22:39] U086A1MVBKL: *Best practice (most commonly used):*
+         ΓÇó *Invoice Date*
+         ΓÇó *Due Date*
+         ΓÇó *Payment Date* _(only shown if paid)_
+[2026-01-12 23:57] U086NTVN7K3: new_release_v3.5
+[2026-01-14 02:48] U086A1MVBKL: To Send Invoice On Demand!
+         ```POST /api/Customer/adhoc/invoices/create-payment-link
+         {
+             "companyId": "UNITYCRM0021",
+             "invoiceId":1 
+         }```
+[2026-01-14 08:25] U086A1MVBKL: <https://app.asana.com/1/1208184324533131/project/1209219048644094/task/1212781536546792?focus=true>
+[2026-01-15 09:41] U086A1MVBKL: Please update that adhoc invoice and share the Pr to nadeem sir
+[2026-01-15 20:48] U086NTVN7K3: ```/api/Pre-paid/ValidateCode```
+[2026-01-21 00:58] U086NTVN7K3: <https://docs.google.com/document/d/1c-H_COGsMXJWrPJpBE0x0Oyja_Yp0wS4sRGTkF2jdfI/edit?usp=sharing>
+[2026-01-21 00:59] U086NTVN7K3: vv    : <https://docs.google.com/document/d/1c-H_COGsMXJWrPJpBE0x0Oyja_Yp0wS4sRGTkF2jdfI/edit?usp=sharing>
+[2026-01-24 01:28] U086A1MVBKL: *Activation Flow*
+    [2026-01-24 01:28] U086A1MVBKL: 
+    [2026-01-24 01:28] U086A1MVBKL: 
+    [2026-01-24 01:30] U086A1MVBKL: 
+    [2026-01-24 01:33] U086A1MVBKL: 
+    [2026-01-24 01:36] U086A1MVBKL: After QR Screen/Flow
+    ---end thread---
+[2026-01-29 23:26] U086NTVN7K3: ```CIPHER=aes-128-cbc
+         ENCRYPTION_KEY=pravnes4e0e0wr9t```
+         <https://api-prepaid-omb.edgebss.com>
+[2026-01-29 23:51] U086A1MVBKL: *Option 1 (Simple &amp; Clear)*
+         &gt; _To verify your card, your bank may temporarily charge a small amount. DonΓÇÖt worryΓÇöthis amount will be automatically refunded._
+         *Option 2 (Reassuring Tone)*
+         &gt; _For card validation, your bank may apply a small temporary charge. This amount will be auto-refunded shortly._
+         *Option 3 (Very Short / UI-friendly)*
+         &gt; _A small temporary charge may be made to verify your card and will be automatically refunded._
+         *Option 4 (Slightly More Polite)*
+         &gt; _Your bank may place a small temporary charge to validate your card. The charged amount will be automatically refunded._
+         
+[2026-02-02 21:56] U086NTVN7K3: <https://app.asana.com/1/1208184324533131/project/1209240698625785/task/1212781536546792?focus=true>
+[2026-02-09 21:47] U086A1MVBKL: <https://meet.google.com/evb-dbms-jym>
+[2026-02-10 21:07] U086NTVN7K3: <https://meet.google.com/xqz-ubjp-ere>
+[2026-02-24 02:54] U086A1MVBKL: Can you please check verify and updates with the values you are using and storing on env file and local storage?
+[2026-02-25 05:19] U086A1MVBKL: <https://app.asana.com/1/1208184324533131/project/1209219048644094/task/1213284536758385?focus=true>
+[2026-02-25 15:59] U086NTVN7K3: Hii Irfan, Need to connect when you are available to discuss on this ticket : "<https://app.asana.com/1/1208184324533131/task/1213284536758383?focus=true>"
+    [2026-02-25 16:19] U086A1MVBKL: Okay
+    [2026-02-25 16:20] U086NTVN7K3: office kab aa rhe ho
+    [2026-02-25 16:21] U086A1MVBKL: Office hi hun
+    [2026-02-25 16:22] U086NTVN7K3: <https://meet.google.com/wqf-fsbh-bky>
+    ---end thread---
+[2026-02-25 19:00] U086NTVN7K3: see irfan ye backend se hi problem h :
+    [2026-02-26 21:10] U086NTVN7K3: irfan update me once fixed , because due to it , i wouldnot  test these apis : api/integration/frontend?key=CREDENTIAL_KEY
+    [2026-02-26 21:17] U086A1MVBKL: On it..
+    [2026-02-26 21:17] U086NTVN7K3: ok , Thanks
+    [2026-02-27 06:57] U086A1MVBKL: it was both side fix!
+             now working
+    ---end thread---
+[2026-03-13 02:56] U086A1MVBKL: ```"userName": "IrfanAK01",
+         "password": "Kjss@8108"```
+[2026-03-24 18:49] U086NTVN7K3: Are you coming today?
+    [2026-03-24 19:51] U086A1MVBKL: yes im in offcie
+    [2026-03-24 19:58] U086NTVN7K3: Ok
+    ---end thread---
+[2026-03-24 22:41] U086A1MVBKL: 1. companyId
+         2. : 
+         3. "UNITYCRM0021"
+         4. password
+         5. : 
+         6. "Kjss@8108"
+         userName
+         :
+         1. "IrfanAK01"
+         

@@ -1,0 +1,1790 @@
+[2025-01-02 22:30] U0875NHT5FW: Robin joined Slack ΓÇö take a second to say hello.
+[2025-01-06 11:26] U086NTVN7K3: Hello Robin , From Today i am available as work from home for two week  , we can connect or communicate anytime by any means....
+[2025-01-06 19:46] U0875NHT5FW: Sure no issue
+[2025-02-13 23:50] U0875NHT5FW: <https://docs.google.com/document/d/1FMOILPSdQjOpsvq5zS0ePwr02Ooz1rCFsz_x9c2Npds/edit?tab=t.0>
+[2025-02-21 20:40] U0875NHT5FW: <https://developer.paypal.com/braintree/docs/guides/3d-secure/applying-3ds-to-transactions-and-verifications/ruby#using-3d-secure-upgraded-single-use-token|https://developer.paypal.com/braintree/docs/guides/3d-secure/applying-3ds-to-transactions-and-verifications/ruby#using-3d-secure-[ΓÇª]single-use-token>
+[2025-02-21 22:05] U0875NHT5FW: BRAINTREE_ENV=sandbox
+         BRAINTREE_MERCHANT_ID=n3xdkyd2dncqv4gr
+         BRAINTREE_PUBLIC_KEY=k9d4nb339nn5hkg2
+         BRAINTREE_PRIVATE_KEY=2b2eff5c5228622a510a54660f692d2d
+[2025-04-05 03:56] U0875NHT5FW: Hy rajnish
+         Fridge mein main Chaach rakhi h 
+         Aap pee loo .... 
+[2025-04-05 04:10] U086NTVN7K3: M room pr aa gaya
+[2025-04-07 23:37] U0875NHT5FW: 
+[2025-04-09 21:30] U086NTVN7K3: <https://docs.google.com/spreadsheets/d/1vgehslOloMlIdNadp_Et5JSZoh0Knz3G6agp8IHHTPs/edit?usp=sharing>
+[2025-04-10 21:24] U086NTVN7K3: 
+[2025-04-14 02:37] U0875NHT5FW: Hy Rajnish
+         Sorry since i was not able to connect earlier for the inventory issue ...!
+         Working with this gateway issue right now once completed will assure the inventory changes are made
+         Thank You
+[2025-04-14 02:38] U086NTVN7K3: Ok, no worries,  let me know , when you up with inventory..
+[2025-04-14 02:40] U0875NHT5FW: Sure
+[2025-04-16 02:02] U0875NHT5FW: public function validateProfileDetails($customerId){
+                 if (!$this-&gt;selectedGateway) {
+                     $this-&gt;loadDefaultGateway();
+                 }
+         
+                 // Get the current gateway ID
+                 if(isset($customerId) &amp;&amp; !empty($customerId)){
+                     $customerGateway = CustomerGateway::where('CustomerId', $customerId)
+                     -&gt;where("GatewayId", $this-&gt;gatewayId)
+                     -&gt;first();
+                     if($customerGateway){
+                         $profileId = $customerGateway-&gt;ProfileId;
+                         $paymentProfileId = $customerGateway-&gt;PaymentProfileId;
+                     }
+                     else{
+                         $resp  = $this-&gt;selectedGateway-&gt;setProfileAndPaymentDetails($customerId);
+                         $profileId = $resp['ProfileId'];
+                         $paymentProfileId = $resp['PaymentProfileId'];
+                     }
+                 }
+         
+                 return $this-&gt;selectedGateway-&gt;validateCustomerPaymentProfile(
+                     $profileId,
+                     $paymentProfileId,
+                     $cardCode,
+         
+                 );
+             }
+[2025-04-23 02:12] U086NTVN7K3: Hello robin, Nadeem sir , documentation kar rehe hain,,, app tab tak mingle-stg....dummy datas insert kar lo....or update me if you done..
+[2025-04-23 02:21] U0875NHT5FW: Sure will do and update
+[2025-04-23 02:29] U0875NHT5FW: Can you please suggest for which db or endpoint i need to insert data for...!
+[2025-04-23 02:47] U086NTVN7K3: Can you check from your because I don't have idea of dB.....I mean to say....we have atleast synch number of data ...through which we can verify the functionality........for each api should give some real time dummy data.........take help from irfan . He can suggest you better
+[2025-04-23 07:08] U0875NHT5FW: Hy rajnish added some dummy data for the ease ... do access if any issue please ping!!
+[2025-04-23 07:09] U086NTVN7K3: Sure
+[2025-04-23 07:09] U086NTVN7K3: Sre u still in office
+[2025-04-23 07:09] U086NTVN7K3: ?
+[2025-04-26 06:29] U086NTVN7K3: task link:- <https://app.asana.com/1/1208184324533131/project/1209117806111213/task/1210086900575320?focus=true>
+[2025-04-26 06:30] U0875NHT5FW: Hy rajnish as discussed i mentioned earlier that the response for salesreport and getoutbound would be same...!
+[2025-04-26 06:35] U086NTVN7K3: No it should not....as per the discussion with Nadeem sir.....we need the sales report of inventory......in the particular date range .......it should not equal to get Outbound......in the sales Report....we need the sales data of the inventory date wise........ ...  I think you should create this api.......to give financial status of the inventory...... think of it, how can you implement it....
+[2025-04-26 06:35] U0875NHT5FW: Please connect for a huddle 
+[2025-04-26 06:36] USLACKBOT: 
+[2025-04-28 12:54] U086NTVN7K3: need payload , of addItem api , in case of eSim and sim ,
+[2025-04-28 17:17] U086NTVN7K3: 
+[2025-04-28 17:33] U086NTVN7K3: add data in error Log  api :
+[2025-04-28 20:42] U0875NHT5FW: 
+[2025-04-29 01:03] U086NTVN7K3: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczovL21pbmdsZS1zdGctYXBpLmFxc2F0ZWwuY29tL2FwaS9DQVMvbG9naW4iLCJpYXQiOjE3NDU4NjQwNjgsImV4cCI6MTc0NTg5NDA2OCwibmJmIjoxNzQ1ODY0MDY4LCJqdGkiOiJtd2xJamlrcjRaOGdiZFlWIiwic3ViIjoiMTQ3IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.ne96lZNdxxd62GG2YYiQy2k1AgZq_cHwDBDte_pFuoF_6ly05OVwFouuMo-ydT51fMrAyA_ANi84-vyqNqFGYMZSqpznY5QwDr5KXgvxhuQM79Fzg1Um0T4z3QX6tkH0y0HLkXHxLivIdKAHAj152Ei08Dm6EYk3RAmtpofd0lGhw3WhqtTQWM0-7qeZc592SjapIJ0mBM8r3a0ok04-WKQAmTm5JcoGVGxfHgj6iGVcw_ZCQL870e2B0utb4NTDnq0znBtvSzzwXc7270qpw_OD8b155lVS5MI-1fdfiTQf47EwZW4epi1yzrUkZ1wCYx8G8Dg6OxxOhYYFglCwJYesa4P-kKsgHQtrNY2E1SRmDpyAViWpNC5usyznlBN9oiI3FIVZ2KW6z6pWhGzDATPJKha4dg6cXQCyeVOEp9lV3y9nGkMaSfJALBlDJ2qI17zUsg2PlejhBF453IgdNw5EkMtLv6YwYm06sE0o2sNc2puGCZq5jGjTEjwyoj3nIIGmkuuJncu6RLWNZbwAdIC5tHhDT66BcI4GjbP44VvhBPUMmtuktXnBzdRDqirNlFnsIFUEaLZEhvso-Wom_ZQ6Tk_TztV7rjpmBZOFEzSDF3KJw3H__ZKNHUHHJKVLUwp-bHWREhV5SdftUiY2_njqtgkwlrTKE63kfue9lyY
+[2025-04-29 01:13] U0875NHT5FW: Updated Endpoints-&gt;
+         addItem
+         updateStock
+         salesreport
+         
+         
+         New Endpoint-&gt;
+         updateBenchmarkSetting
+         getInBound
+[2025-04-29 01:14] U0875NHT5FW: addItem-&gt;appareaname
+         updateStock-&gt;incomingstock
+         salesReport-&gt;inbound/outbound with total amount
+[2025-04-29 02:15] U0875NHT5FW: These are the sample csv one for bulk inventory upload and other one for bulk bundle upload
+[2025-04-29 02:16] U0875NHT5FW: Also the code has been merged .. please check if any issue ..
+[2025-04-29 02:19] U086NTVN7K3: Sure. THANKS
+[2025-04-29 16:59] U086NTVN7K3: error in update bench mark setting:
+[2025-04-29 17:27] U086NTVN7K3: add data in getInventoryAlertBenchmarks
+[2025-04-29 20:02] U086NTVN7K3: add pagination , adn at last show total calculation of inbound , irrespective of date range:
+[2025-04-29 20:29] U086NTVN7K3: 
+[2025-04-29 20:41] U086NTVN7K3: for server side pagination reference: api/transactions/list and payload :
+         `*companyId:* UNITYCRM0021`
+         `*userID:* 195`
+         `*per_page:* 50`
+         `*page:* 2`
+[2025-04-29 20:44] U086NTVN7K3: getInventoryAlertBenchmarks
+[2025-04-29 20:53] U086NTVN7K3: 'Unity_Tibss_MM.benchmark_settings
+[2025-04-30 00:38] U0875NHT5FW: new endpoint-&gt;
+         inventory/updateAlertBenchmarkStatus
+[2025-04-30 05:18] U0875NHT5FW: Updated endpoint -&gt; getAlertBenchmark
+[2025-04-30 05:19] U086NTVN7K3: Ok
+[2025-05-01 05:16] U086NTVN7K3: filter is not correctly implemented, passing status New , but in response returning solved also
+[2025-05-01 05:24] U0875NHT5FW: S is capital for Status..
+[2025-05-01 05:36] U086NTVN7K3: Ok
+[2025-05-01 09:21] U086NTVN7K3: add , product name, product sku and type like device :
+[2025-05-01 09:22] U0875NHT5FW: Ok
+[2025-05-01 09:22] U086NTVN7K3: wow, still available , good
+[2025-05-02 19:48] U086NTVN7K3: <http://192.168.10.134:4201>
+[2025-05-09 19:20] U0875NHT5FW: Modified Endpoints
+         inventory/getinventorytypes   =>  inventory/getInventoryTypes  (for naming conventions)
+         inventory/addItem => now we can add image(s) also with the new item
+         Pagination Added to all GET Endpoints
+         inventory/distributeAvailability => now we can move stock from one appliactionarea to other
+         Bulk Upload -> websocket implementation for each record
+[2025-05-19 20:46] U086NTVN7K3: "file_put_contents(C:\\xampp\\htdocs\\aqsatel\\mingle\\api\\TIBSS-OSS-PREPAID\\src\\storage\\app\\public\\inventory_images\\682b4a6ecc450.jpeg): Failed to open stream: Permission denied",
+[2025-05-21 02:45] U086NTVN7K3: 
+[2025-05-22 03:48] U0875NHT5FW: ```
+         public function sentryWebhook(Request $request)
+             {
+                 $data = $request-&gt;json()-&gt;all();
+                 \Log::info('sentry payload', $data);
+                 $title = $data['event']['title'] ?? 'New Sentry Issue';
+                 $description = $data['event']['message'] ?? 'No description provided';
+                 $issue_url = $data['event']['url'] ?? '';
+                 $level = $data['event']['level'] ?? 'info';
+                 $tagsArray = $data['event']['tags'] ?? [];
+         
+                 // Convert tags array to a readable format
+                 $tagsFormatted = "";
+                 foreach ($tagsArray as $tag) {
+                     if (is_array($tag) &amp;&amp; count($tag) === 2) {
+                         $tagsFormatted .= "{$tag[0]}: {$tag[1]}\n";
+                     }
+                 }
+         
+                 // Format task description
+                 $taskNotes = "Level: $level\n\nDescription: $description\n\nIssue Link: $issue_url\n\nTags:\n$tagsFormatted";
+         
+         
+                 $data = [
+                     'data' =&gt; [
+                         'name' =&gt;  $title,
+                         'workspace' =&gt; env('ASANA_WORKSPACE_ID'),
+                         'projects' =&gt; [env('ASANA_PROJECT_ID')], // Associate task with the project
+                         'notes' =&gt; $taskNotes,
+                         'assignee' =&gt; env('ASANA_DEFAULT_ASSIGNEE')
+                     ]
+                 ];
+                 $url = '<https://app.asana.com/api/1.0/tasks>';
+                 $asanaToken = $this-&gt;getAsanaAccessToken();
+                 // Send request to Asana API
+                 // $response = Http::withToken(env('ASANA_ACCESS_TOKEN'))-&gt;post('<https://app.asana.com/api/1.0/tasks>',
+                 // $data);
+                 try {
+                     // Send POST request to Asana API
+                     $response = Http::withHeaders([
+                         'Authorization' =&gt; 'Bearer ' . $asanaToken,
+                         'Content-Type' =&gt; 'application/json',
+                     ])-&gt;post($url, $data);
+         
+                     // Check for success
+                     if ($response-&gt;successful()) {
+                         $task = $response-&gt;json()['data'];
+                         return response()-&gt;json($task);
+                     } else {
+                         return response()-&gt;json(['error' =&gt; $response-&gt;body()], $response-&gt;status());
+                     }
+                 } catch (\Exception $e) {
+                     return response()-&gt;json(['error' =&gt; $e-&gt;getMessage()], 500);
+                 }
+                 return response()-&gt;json(['status' =&gt; 'success', 'asana_response' =&gt; $response-&gt;json()]);
+             }```
+[2025-05-22 03:50] U0875NHT5FW: Modified Endpoints
+         /getinventorytypes  => inventory/getInventoryTypes (for naming conventions)
+         /addItem => now we can add image(s) also with the new item
+         Pagination Added to all GET Endpoints
+         /distributeAvailability => now we can move stock from one appliactionarea to other
+         Bulk Upload -> websocket implementation for each record
+         /stgBulkUploadStatusCount -> New Endpoint to get uploaded csv data success and failed records
+         /getInBoundStatusCounts -> New Endpoint to show graph data records for inbound
+         /getOutBoundStatusCounts -> New Endpoint to show graph data records for outbound
+         /deletebenchmark -> delete benchmark setting
+         /updateOrderStatusOutBound -> passed orderitmeid in array
+         /distributeavaialability -> removed fixed stock feature ...
+         /updatestock -> now need imei(s) for inventory type id 1 while updating /adding stock
+[2025-05-27 04:40] U086NTVN7K3: Robin  download sample Wali api , and bulk upload Wali api and payload to do
+[2025-05-27 05:08] U0875NHT5FW: Having some issue with that will deliver tommorrow
+[2025-05-27 09:41] U086NTVN7K3: look , these so many files and  i changed  and 6 hour wasted, to counter the little  changes from backend, because its the learning phase that's why i am sharing this to you for reference, always remember , "once the API (your work) is integrated in frontend , you are allowed to only update variables (identifiers names and its values) or add new objects or data type , don't overall change the structure". if Nadeem sir know these things , he will get much angry.....so its my humble request to keep these things in mind always in your life as a backend developer everywhere not just here.
+    [2025-05-27 20:36] U0875NHT5FW: Thank you rajnish for understanding ... to be honest didnt had any intentions to change the data structure but after adding the pagination structure it did changed the flow ..
+    ---end thread---
+[2025-05-28 01:48] U086NTVN7K3: 
+[2025-05-29 01:50] U0875NHT5FW: new endpoint /getDevicedetails -&gt;  to get the imei details
+[2025-05-29 12:20] U086NTVN7K3: image is not accessable in frontend
+[2025-05-29 20:20] U086NTVN7K3: 
+[2025-05-29 20:42] U086NTVN7K3: SKU: SAM-3D4-HYUTE
+[2025-05-29 22:25] U086NTVN7K3: Robin chai pioge......rakhi h
+[2025-05-29 22:55] U0875NHT5FW: *ΓÇ£Total Product In InventoryΓÇ¥ :* Shows the Total Count of I*nventory inside* inventory table  endpoint-> /getInventoryItems
+         *ΓÇ£Total Quantity On Hand ΓÇ£ :* Shows the Total Count of *Inventory Items*(like IMEI).
+         *ΓÇ£Total Product To Be ReceivedΓÇ¥ :* Shows the total count of Inbound items with with the status *Expected* . Means products yet to be received.  endpoint-> /getInBound with Status="New"
+         *ΓÇ£Total Be PackedΓÇ¥ :*  Shows the total count of placed order inside the Inventory Outbound with status *Placed .* Means the order that have been placed but not yet completed. endpoint-> /getOutBound with Status="Placed"
+[2025-05-29 23:06] U0875NHT5FW: endpoint
+         /getDeviceDetails -> now application area name is also available
+         /updateOrderStatusInBound -> New Endpoint to update the status for inbound data.
+[2025-06-02 22:08] U086NTVN7K3: 
+[2025-06-03 05:33] U0875NHT5FW: \/getHighestSoldInventory -> to show top 5 highest selling items
+         \/getHighestReceivedInventory -> to show top 5 highest incoming items
+         \/getStock -> Search Parameter added to search through Product Name as well as Sku
+         \/getInventoryItems ->  added summary array at the end for total price, total stocks and all also shows count of distributed stocks to different application areas with each count for device,sim and esim
+         \/getInBound -> added summary of the inbound data
+         \/getOutBound -> added summary of the outbound data
+[2025-06-05 01:18] U0875NHT5FW: \/getInBoundStatusCounts -&gt; now records available in form of weekly/monthly/yearly
+         \/getOutBoundStatusCounts -&gt; now records available in form of weekly/monthly/yearly
+[2025-06-05 03:43] U0875NHT5FW: For /additem
+         For sim and esim
+         Replace Sku to Iccid inside the additem form
+[2025-06-05 03:51] U0875NHT5FW: *ALWAYS REFER TO DOCUMENT*
+         \/api/inventory/bulkRecords/summary-by-status -> to get stg_inventory records with status 0 meaning pending to process
+         \/api/inventory/failed-records/download -> download the csv for the failed records(status= 0)
+         \/api/inventory/failed-records/retry -> retry previously failed records with correction required
+         \/stgBulkUploadStatusCount -> count for success and failed records while bulk uploading
+         \/updateInventoryPrimaryImage -> now we can set a primary image from existing ones
+         \/getInventoryBenchmarkReport-> used for get the inventory records based on their benchmark settings
+         \/addItem-> now we can add multiple iccid(array) for inventory type id 2 and 3
+         \/updateStock-> now we can add incoming stock for an existing InventoryType 2 and 3 means we can update stock for Sim and Esim also
+         \/getDeviceDetails-> slight change only the data type of IMEI and IMEI2 search is string(if currently being used)
+         \/getSimDetails-> shows the iccid of the Sim/ ESim type Inventory
+[2025-06-05 17:37] U0875NHT5FW: Rajnish please close the asana ticket after implementing the apis or do i need to close it?
+[2025-06-05 20:08] U0875NHT5FW: For CSV templates now we dont need to define the columns as null which we do not want to insert
+         Only define the headers inside the CSV which are required to be inserted in the records
+    [2025-06-05 20:08] U086NTVN7K3: noted:+1:
+    ---end thread---
+[2025-06-10 20:24] U0875NHT5FW: Hy Rajnish
+         Have updated many endpoints .... do let me know if you need any help when switching to inventory!
+    [2025-06-10 20:25] U086NTVN7K3: Sure
+    ---end thread---
+[2025-06-24 22:45] U086NTVN7K3: api/Customer/changeCustomerInfo
+[2025-07-11 00:53] U086NTVN7K3: api/orders/getViewers
+[2025-07-11 00:54] U086NTVN7K3: 757168
+[2025-07-17 00:18] U0875NHT5FW: <https://docs.google.com/document/d/1BX2hxaUDYnzmY1B65gw156xAuG6eKl9IbQsfUXDR6nA/edit?tab=t.0>
+         Resource Access
+[2025-09-15 23:14] U0875NHT5FW: ```$validator = Validator::make($request-&gt;all(), [
+                             'firstName' =&gt; 'required|regex:/^[a-zA-Z\'\`\-\s]+$/|Min:2|max:30',
+                             'middleName' =&gt; 'regex:/^[a-zA-Z\'\`\-\s]+$/|max:10|nullable',
+                             'lastName' =&gt; 'required|regex:/^[a-zA-Z\'\`\-\s]+$/|Max:30',
+                             'suffix' =&gt; 'regex:/^[a-zA-Z\.]+$/|Max:5|nullable',
+                             'email' =&gt; 'required|email',
+                             'dob' =&gt; 'nullable|date_format:Y-m-d|after:' . Carbon::now()-&gt;subYears(100)-&gt;format('Y-m-d') . '|before:' . Carbon::now()-&gt;subYears(18)-&gt;format('Y-m-d') . '',
+                             'service.address1' =&gt; 'required',
+                             'service.address2' =&gt; 'nullable',
+                             'service.zipCode' =&gt; 'required|exists:tbl_zip_codes,ZipCode',
+                             'service.city' =&gt; 'required',
+                             'service.state' =&gt; 'required',
+                             'mailing.address1' =&gt; 'required',
+                             'mailing.address2' =&gt; 'nullable',
+                             'mailing.zipCode' =&gt; 'required|exists:tbl_zip_codes,ZipCode',
+                             'mailing.city' =&gt; 'required',
+                             'mailing.state' =&gt; 'required',
+                             'planId' =&gt; 'required|exists:tbl_plans,id',
+                             'usps' =&gt; 'required|boolean',
+                             'orderType' =&gt; 'required|in:physical,PHYSICAL,ESIM,esim',
+                             'source' =&gt; 'required|string|Max:50',
+                             'paidAmount' =&gt; 'required',
+                             'billingPeriod' =&gt; 'required|Min:1',
+                             'shopifyCustomerId' =&gt; 'required|Min:1',
+                             'enrollmentId' =&gt; 'required|unique:tbl_customers,TaxPayerCode',
+                             'orderTag.*.tagName' =&gt; 'nullable|exists:tbl_tags,Name',
+                             'device' =&gt; 'nullable|boolean',
+                             'combos' =&gt; 'required_if:device,true|array|Min:1',
+                             'combos.*.comboId' =&gt; 'required_if:device,true|numeric|exists:tbl_product_combos,id',
+                             'combos.*.products.*.productId' =&gt; 'required_if:device,true|exists:tbl_product_combo_items,id',
+                             'combos.*.discountId' =&gt; 'exists:tbl_promo_codes,id',
+                             'scheduler.planId' =&gt; 'nullable|exists:tbl_plans,id',
+                             'scheduler.trialOccurences' =&gt; 'nullable|required_with:scheduler.planId|integer|Min:0',
+                             'scheduler.billingPeriod' =&gt; 'nullable|required_with:scheduler.planId|integer|Min:7',
+                             'scheduler.trialAmount' =&gt; 'nullable|required_with:scheduler.planId|numeric|Min:0.01',
+                             'scheduler.isLockable' =&gt; 'nullable|boolean',
+                             'service.longitude' =&gt; 'nullable|string|Max:50',
+                             'service.latitude' =&gt; 'nullable|string|Max:50',
+         
+                             // 'schedular.transactionId' =&gt; 'required_if:schedular.paymentMode,P|string',
+                         ]);```
+[2025-09-15 23:30] U0875NHT5FW: <https://docs.stripe.com/testing>
+         Test Card
+[2025-09-16 02:41] U086NTVN7K3: Robin enrollment Id , kahan se laun:
+    [2025-09-16 03:30] U0875NHT5FW: Have asked wajid sir about this .... waiting for his reply
+    ---end thread---
+[2025-09-16 21:06] U086NTVN7K3: office aa rahe ho
+[2025-09-16 21:06] U086NTVN7K3: ?
+[2025-09-16 21:06] U0875NHT5FW: Aaj wfh pe hu
+[2025-09-16 21:23] U086NTVN7K3: connect <https://meet.google.com/rmz-iygt-hah>
+[2025-09-16 21:25] U086NTVN7K3: aawaj aa rhi h
+[2025-09-16 21:26] U0875NHT5FW: yes but my mic is not switching on
+[2025-09-16 21:26] U086NTVN7K3: thik h , screen dekho , m text kar rha hun
+[2025-09-16 21:26] U0875NHT5FW: awaaz aa rhi
+[2025-09-16 21:26] U086NTVN7K3: nhi
+[2025-09-16 21:28] U0875NHT5FW: ek minute do
+[2025-09-16 21:28] U086NTVN7K3: ok
+[2025-09-16 21:33] U0875NHT5FW: paymnt method token bhejna idhar
+[2025-09-16 21:34] U086NTVN7K3: pi_3S81JjH34Ge12byF0AyTRgim
+[2025-09-16 21:49] U0875NHT5FW: *paymentMethodId*
+[2025-09-16 21:53] U086NTVN7K3: join
+[2025-09-16 21:53] U0875NHT5FW: <https://meet.google.com/gjx-uepo-bjt>
+[2025-09-16 21:54] U0875NHT5FW: please join this one
+[2025-09-16 22:20] U0875NHT5FW: join krna
+[2025-09-17 03:12] U086NTVN7K3: Robin api update ho gya?
+[2025-09-17 03:13] U0875NHT5FW: merge issues aa rhe
+[2025-09-17 03:13] U0875NHT5FW: main aapko response payload bhejdeta hu with api
+[2025-09-17 03:14] U086NTVN7K3: Ok, but update jarur karna check karna hoga , mingle staging pr
+[2025-09-17 03:14] U0875NHT5FW: sure
+[2025-09-17 03:15] U0875NHT5FW: {{host}}/integration/getDeafultSubscriptionType
+         
+         
+         {
+             "Status": *true*,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": "Braitree",
+             "Token": *null*
+         }
+[2025-09-17 03:16] U086NTVN7K3: Yes Kaun sa api hai...active gateway check karne ka?
+[2025-09-17 03:16] U0875NHT5FW: yes
+[2025-09-17 03:17] U086NTVN7K3: Thik h , ek kaam Karo,  integrate ho Jaye to batana m kal start karunga...nhi to time waste hoga aaj. Aaj  kar dena deploy please....
+[2025-09-17 03:17] U086NTVN7K3: Merge resolve kar ke
+[2025-09-17 03:17] U0875NHT5FW: ok
+[2025-09-17 17:47] U086NTVN7K3: robin production pr code chala gaya?
+[2025-09-17 20:40] U0875NHT5FW: active gateway endpoint ready
+         /integration/getDeafultSubscriptionType
+[2025-09-17 23:34] U086NTVN7K3: ```/integration/getDeafultSubscriptionType: iske aage api/ hai ya without api/  ?```
+[2025-09-18 01:45] U0875NHT5FW: have pushed for mergign
+[2025-09-18 01:45] U0875NHT5FW: {
+             "Status": *true*,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 "gatewayName": "Braintree",
+                 "paymentThrough": "Edge Checkout",
+                 "redirectUrl": {
+                     "isAvailable": *false*
+                 }
+             },
+             "Token": *null*
+         }
+         
+         api/integration/getDeafultSubscriptionType
+[2025-09-18 01:45] U086NTVN7K3: *O*k thanks
+[2025-09-18 02:12] U086NTVN7K3: the api response is not as expected
+[2025-09-18 02:13] U0875NHT5FW: Not yet merged
+[2025-09-18 02:13] U086NTVN7K3: ok , inform me when merged
+[2025-09-18 02:13] U0875NHT5FW: Sure
+[2025-09-18 02:30] U0875NHT5FW: Done
+[2025-09-18 03:09] U086NTVN7K3: check karna , response aa rha h , no resposne:
+         <https://mingle-stg-api.aqsatel.com/api/integration/getDeafultSubscriptionType>
+[2025-09-18 03:10] U086NTVN7K3: now this come:{"Status":true,"msgCode":"API000","message":"Success","Token":null}
+[2025-09-18 03:11] U0875NHT5FW: check krna
+[2025-09-18 03:12] U086NTVN7K3: now, the response coming right, i dont know why, earlier not came
+[2025-09-18 19:55] U0875NHT5FW: <https://meet.google.com/oxq-cppw-xbi>
+[2025-09-18 23:58] U0875NHT5FW: pk_test_51S0SwSEKPZUH5YOWMfxfZZMdlTAfGNxLkvqBV0O0EYV7nlwATwX9ZwhYKhDQwpSIzQ0kKIJKARRCQo2ShBMMNw6g00BPgkgDUP
+[2025-09-19 00:01] U0875NHT5FW: pk_test_51RvmeBB4asEjYMKXiWMSMNBB3X09XqHy8r7johur55RFuqhSTo9DRcfXdkCNSlcqM6g5X7AszGYgavt9FX7OWDIn00XWC8y74U
+[2025-09-19 00:02] U0875NHT5FW: [REDACTED]
+[2025-09-19 00:08] U0875NHT5FW: ```Got it ≡ƒæì thanks for clarifying your plan.
+         
+         Right now, your flow is:
+         
+         Checkout Session ΓåÆ User pays.
+         
+         After payment succeeds ΓåÆ You want to:
+         
+         Charge done Γ£à
+         
+         Create customer Γ£à
+         
+         Attach the same payment method Γ¥î (failing with "may not be used again").
+         
+         Why Stripe blocks this
+         
+         The error is expected because one-time Checkout payment methods cannot always be reused unless you explicitly tell Stripe during session creation to save the payment method for future use.
+         
+         Stripe docs:
+         
+         "If you want to reuse a card from a Checkout Session, you must set setup_future_usage to off_session or on_session. Otherwise, the PaymentMethod may not be reused or attached."
+         
+         Γ£à Correct Fix for Your Use Case
+         
+         You want: charge first, then reuse payment method for future charges or subscriptions.
+         To do this, you must change how you create the Checkout Session:
+         
+         $session = $this-&gt;connection-&gt;checkout-&gt;sessions-&gt;create([
+             'payment_method_types' =&gt; ['card'],
+             'line_items' =&gt; [[
+                 'price_data' =&gt; [
+                     'currency' =&gt; 'usd',
+                     'product_data' =&gt; ['name' =&gt; 'Guest Payment'],
+                     'unit_amount' =&gt; $amount * 100,
+                 ],
+                 'quantity' =&gt; 1,
+             ]],
+             'mode' =&gt; 'payment',
+             'customer_creation' =&gt; 'always', // &lt;--- force Stripe to create a customer
+             'payment_intent_data' =&gt; [
+                 'setup_future_usage' =&gt; 'off_session', // &lt;--- makes PM reusable
+             ],
+             'success_url' =&gt; $successUrl . '?session_id={CHECKOUT_SESSION_ID}',
+             'cancel_url'  =&gt; $cancelUrl,
+         ]);
+         
+         What happens now
+         
+         Checkout charges the user immediately.
+         
+         Stripe creates a Customer automatically.
+         
+         The payment_method is saved to that customer.
+         
+         On your backend you can just fetch:
+         
+         $session = $this-&gt;connection-&gt;checkout-&gt;sessions-&gt;retrieve($sessionId, [
+             'expand' =&gt; ['payment_intent', 'customer'],
+         ]);
+         
+         $paymentIntent  = $session-&gt;payment_intent;
+         $paymentMethodId = $paymentIntent-&gt;payment_method;
+         $stripeCustomerId = $session-&gt;customer; // &lt;-- Already attached
+         
+         
+         No need to manually attach() anymore ≡ƒÜÇ.
+         
+         So your updated flow should be:
+         
+         Frontend ΓåÆ call backend /create-checkout-session.
+         
+         Backend ΓåÆ create Checkout Session with
+         
+         customer_creation = 'always'
+         
+         payment_intent_data.setup_future_usage = 'off_session'
+         
+         User pays ΓåÆ Stripe creates Customer + attaches PM.
+         
+         Frontend redirect ΓåÆ get session_id ΓåÆ send to backend.
+         
+         Backend ΓåÆ retrieve session ΓåÆ get customer + payment_method.
+         
+         Save them in your CustomerGateway.
+         
+         For future charges ΓåÆ just use:
+         
+         $this-&gt;connection-&gt;paymentIntents-&gt;create([
+             'amount' =&gt; $amount * 100,
+             'currency' =&gt; 'usd',
+             'customer' =&gt; $stripeCustomerId,
+             'payment_method' =&gt; $paymentMethodId,
+             'off_session' =&gt; true,
+             'confirm' =&gt; true,
+         ]);
+         
+         
+         ≡ƒæë Do you want me to rewrite your createCustomerFromGuest so it doesn't try to re-attach, and instead just relies on the session's customer + payment method? That would make it safe and clean.```
+[2025-09-19 00:16] U0875NHT5FW: $session = $this-&gt;connection-&gt;checkout-&gt;sessions-&gt;create([ 'payment_method_types' =&gt; ['card'], 'line_items' =&gt; [[ 'price_data' =&gt; [ 'currency' =&gt; 'usd', 'product_data' =&gt; ['name' =&gt; 'Guest Payment'], 'unit_amount' =&gt; $amount * 100, ], 'quantity' =&gt; 1, ]], 'mode' =&gt; 'payment', 'customer_creation' =&gt; 'always', // &lt;--- force Stripe to create a customer 'payment_intent_data' =&gt; [ 'setup_future_usage' =&gt; 'off_session', // &lt;--- makes PM reusable ], 'success_url' =&gt; $successUrl . '?session_id={CHECKOUT_SESSION_ID}', 'cancel_url' =&gt; $cancelUrl, ]);
+[2025-09-19 01:03] U0875NHT5FW: stripe/createCheckoutSession
+[2025-09-19 01:04] U0875NHT5FW: amount
+[2025-09-19 01:07] U0875NHT5FW: {
+             "id": "cs_test_a11txNl6ERaqVGaLhcDjLw1LlqTTzGgR9ZuYuJCYyLeXNH4M45NzV4gVr7",
+             "url": "<https://checkout.stripe.com/c/pay/cs_test_a11txNl6ERaqVGaLhcDjLw1LlqTTzGgR9ZuYuJCYyLeXNH4M45NzV4gVr7#fidkdWxOYHwnPyd1blpxYHZxWjA0V3NoYEdHMWR2QG9cSE5dbFJIVkhLR0c2XTU8XXRNfD13Mm9qbXB3MDBXQ3B0bVZRajxBV2ZjXWFuRktWaWZ0SDNiMF0yRHZ%2FQlxiZHNxPENdMkpSQUxrNTVdUkY9fDIxUCcpJ2N3amhWYHdzYHcnP3F3cGApJ2dkZm5id2pwa2FGamlqdyc%2FJyZjY2NjY2MnKSdpZHxqcHFRfHVgJz8ndmxrYmlgWmxxYGgnKSdga2RnaWBVaWRmYG1qaWFgd3YnP3F3cGB4JSUl>"
+         }
+[2025-09-20 01:08] U086NTVN7K3: <http://localhost:4200/plans/payment>
+[2025-09-20 01:14] U0875NHT5FW: <http://localhost/success?session_id=cs_test_a1rbXO8mNcUR6uhB7SPMbyztttlAneFAbIi4Oh8HWywgvDtSEyp4H8hK2B>
+[2025-09-20 01:14] U0875NHT5FW: <http://127.0.0.1:8002/api>
+[2025-09-20 01:14] U0875NHT5FW: {
+             "id": "cs_test_a1rbXO8mNcUR6uhB7SPMbyztttlAneFAbIi4Oh8HWywgvDtSEyp4H8hK2B",
+             "url": "<https://checkout.stripe.com/c/pay/cs_test_a1rbXO8mNcUR6uhB7SPMbyztttlAneFAbIi4Oh8HWywgvDtSEyp4H8hK2B#fidkdWxOYHwnPyd1blpxYHZxWjA0V3NoYEdHMWR2QG9cSE5dbFJIVkhLR0c2XTU8XXRNfD13Mm9qbXB3MDBXQ3B0bVZRajxBV2ZjXWFuRktWaWZ0SDNiMF0yRHZ%2FQlxiZHNxPENdMkpSQUxrNTVdUkY9fDIxUCcpJ2N3amhWYHdzYHcnP3F3cGApJ2dkZm5id2pwa2FGamlqdyc%2FJyZjY2NjY2MnKSdpZHxqcHFRfHVgJz8ndmxrYmlgWmxxYGgnKSdga2RnaWBVaWRmYG1qaWFgd3YnP3F3cGB4JSUl>"
+         }
+[2025-09-20 01:17] U0875NHT5FW: {
+             "id": "cs_test_a19b45Xc9yK1cMAM91eZSgpkUSkTZSmZhrSZCPtwvG2kDBfmkZggI6vbJW",
+             "url": "<https://checkout.stripe.com/c/pay/cs_test_a19b45Xc9yK1cMAM91eZSgpkUSkTZSmZhrSZCPtwvG2kDBfmkZggI6vbJW#fidkdWxOYHwnPyd1blpxYHZxWjA0V3NoYEdHMWR2QG9cSE5dbFJIVkhLR0c2XTU8XXRNfD13Mm9qbXB3MDBXQ3B0bVZRajxBV2ZjXWFuRktWaWZ0SDNiMF0yRHZ%2FQlxiZHNxPENdMkpSQUxrNTVdUkY9fDIxUCcpJ2N3amhWYHdzYHcnP3F3cGApJ2dkZm5id2pwa2FGamlqdyc%2FJyZjY2NjY2MnKSdpZHxqcHFRfHVgJz8ndmxrYmlgWmxxYGgnKSdga2RnaWBVaWRmYG1qaWFgd3YnP3F3cGB4JSUl>"
+         }
+[2025-09-20 01:20] U0875NHT5FW: public function createCheckoutSession(Request $request)
+             {
+                 $amount = $request-&gt;get('amount'); // default to $20 if not provided
+                 //$redirect = $request-&gt;get('redirect');
+                 $session = $this-&gt;stripe_gateway-&gt;checkout-&gt;sessions-&gt;create([
+                     'payment_method_types' =&gt; ['card'],
+                     'line_items' =&gt; [[
+                         'price_data' =&gt; [
+                             'currency' =&gt; 'usd',
+                             'product_data' =&gt; ['name' =&gt; 'Guest Payment'],
+                             'unit_amount' =&gt; $amount * 100,
+                         ],
+                         'quantity' =&gt; 1,
+                     ]],
+                     'mode' =&gt; 'payment',
+                     'customer_creation' =&gt; 'always', // &lt;--- force Stripe to create a customer
+                     'payment_intent_data' =&gt; [
+                         'setup_future_usage' =&gt; 'off_session', // &lt;--- makes PM reusable
+                     ],
+                     'success_url' =&gt; url("/success?session_id={CHECKOUT_SESSION_ID}"),
+                     'cancel_url' =&gt; url('/cancel'),
+                 ]);
+         
+                 return response()-&gt;json([
+                     'id' =&gt; $session-&gt;id,  // &lt;-- this is the "test session id"
+                     'url' =&gt; $session-&gt;url, // send this to frontend for redirect
+                 ]);
+             }
+[2025-09-20 01:34] U0875NHT5FW: <https://checkout.stripe.com/c/pay/cs_test_a1nQmjFDaGfWRrbmpXqJT5ioOhCAIiabmtXv1ZbC9G6xadjo1KR4lKRV8T#fidkdWxOYHwnPyd1blpxYHZxWjA0V3NoYEdHMWR2QG9cSE5dbFJIVkhLR0c2XTU8XXRNfD13Mm9qbXB3MDBXQ3B0bVZRajxBV2ZjXWFuRktWaWZ0SDNiMF0yRHZ%2FQlxiZHNxPENdMkpSQUxrNTVdUkY9fDIxUCcpJ2N3amhWYHdzYHcnP3F3cGApJ2dkZm5id2pwa2FGamlqdyc%2FJyZjY2NjY2MnKSdpZHxqcHFRfHVgJz8ndmxrYmlgWmxxYGgnKSdga2RnaWBVaWRmYG1qaWFgd3YnP3F3cGB4JSUl|https://checkout.stripe.com/c/pay/cs_test_a1nQmjFDaGfWRrbmpXqJT5ioOhCAIiabmtXv1ZbC9G6xadjo1KR4lKRV8T#fidkdWxOYHwnPyd1blpxYH[ΓÇª]1qaWFgd3YnP3F3cGB4JSUl>
+[2025-09-22 18:03] U086NTVN7K3: api always says with any email:, Customer is already wit us
+[2025-09-22 22:14] U0875NHT5FW: <https://meet.google.com/ovg-ovtq-fqx>
+[2025-09-23 00:46] U086NTVN7K3: ```{
+             "firstName": "raj",
+             "lastName": "kumar",
+             "alternateContactNo": "9162180348",
+             "CustomerId": 0,
+             "source": "shopify order",
+             "planId": 6622,
+             "planName": "Unlimited Plan",
+             "intervalLength": 30,
+             "autoRenew": true,
+             "companyId": "UNITYCRM0021",
+             "taxAmount": 0,
+             "trailAmount": 0,
+             "trial_occurrences": 1,
+             "taxIncluded": 1,
+             "usps": false,
+             "paidAmount": 420,
+             "createTransactionRequest": {
+                 "refId": 675118,
+                 "transactionRequest": {
+                     "amount": "420.00",
+                     "planAmount": 420,
+                     "quantity": 1,
+                     "payment": {
+                         "creditCard": {
+                             "cardNumber": "4111111111111111",
+                             "expirationDate": "2025-12",
+                             "cardCode": "123",
+                             "cardHolderFName": "raj",
+                             "cardHolderLName": "kumar",
+                             "nameOnCard": "raj kumar",
+                             "cardZipCode": "14410",
+                             "cardBillingAddress": "111, Bravery hill, Adams Basin, NY, USA",
+                             "cardState": "NY",
+                             "cardCity": "Adams Basin"
+                         }
+                     }
+                 }
+             },
+             "billingAddress": {
+                 "address1": "111, Bravery hill",
+                 "address2": null,
+                 "cardZipCode": "14410",
+                 "zipCode": 14410,
+                 "city": "Adams Basin",
+                 "state": "NY"
+             },
+             "service": {
+                 "city": "Adams Basin",
+                 "state": "NY",
+                 "usps": false,
+                 "enrollmentId": "005004000",
+                 "address1": "111, Bravery hill",
+                 "address2": null,
+                 "zipCode": "14410"
+             },
+             "mailing": {
+                 "city": "Adams Basin",
+                 "state": "NY",
+                 "usps": false,
+                 "enrollmentId": "005004000",
+                 "address1": "111, Bravery hill",
+                 "address2": null,
+                 "zipCode": "14410"
+             },
+             "schedular": {
+                 "planId": ""
+             },
+             "device": true,
+             "combos": [
+                 {
+                     "comboId": "2",
+                     "products": [
+                         {
+                             "productId": 1
+                         }
+                     ]
+                 }
+             ],
+             "email": "<mailto:raj12345678900000000@gmail.com|raj12345678900000000@gmail.com>",
+             "contactNo": "9162180348",
+             "billingPeriod": 30,
+             "shopifyCustomerId": 9295146,
+             "enrollmentId": 340008,
+             "orderType": "esim",
+             "userID": 1,
+             "CompID": 1,
+             "paymentMethodId": "cs_test_a14wgauSiviNrcPcK6aeWfl8H2tkTcUkypH0N2nHShN2byFSvQhSNqmhpW"
+         }```
+[2025-09-25 00:40] U086NTVN7K3: access-control-allow-credentials
+         true
+         
+         access-control-allow-headers
+         Content-Type, X-Auth-Token, Authorization, Origin, client, secret, key
+         
+         access-control-allow-methods
+         GET, POST, PUT, DELETE, OPTIONS
+         
+         access-control-allow-origin
+         <http://localhost:4200>
+         
+         access-control-expose-headers
+         *
+         
+         cache-control
+         no-cache, private
+         
+         connection
+         Keep-Alive
+         
+         content-type
+         application/json
+         
+         date
+         Wed, 24 Sep 2025 18:19:25 GMT
+         
+         keep-alive
+         timeout=5, max=98
+         
+         server
+         Apache/2.4.52 (Ubuntu)
+         
+         transfer-encoding
+         chunked
+         
+         vary
+         Authorization,Origin
+         
+         x-ratelimit-limit
+         60
+         
+         x-ratelimit-remaining
+         59
+[2025-09-25 00:42] U086NTVN7K3: connection
+         Keep-Alive
+         
+         content-encoding
+         gzip
+         
+         content-type
+         text/html; charset=UTF-8
+         
+         date
+         Wed, 24 Sep 2025 19:11:43 GMT
+         
+         keep-alive
+         timeout=5, max=100
+         
+         server
+         Apache/2.4.52 (Ubuntu)
+         
+         transfer-encoding
+         chunked
+         
+         vary
+         Authorization,Accept-Encoding
+[2025-09-25 00:42] U086NTVN7K3: ymfony
+         \
+         Component
+         \
+         HttpKernel
+         \
+         Exception
+         \
+         MethodNotAllowedHttpException
+         PHP 8.2.27
+         
+         10.48.29
+         The GET method is not supported for route api/Customer/CreatePrepaidCustomer. Supported methods: POST.
+[2025-09-25 00:44] U086NTVN7K3: access-control-allow-credentials
+         true
+         
+         access-control-allow-headers
+         Content-Type, X-Auth-Token, Authorization, Origin, client, secret, key
+         
+         access-control-allow-methods
+         GET, POST, PUT, DELETE, OPTIONS
+         
+         access-control-allow-origin
+         <http://localhost:4200>
+         
+         access-control-expose-headers
+         *
+         
+         cache-control
+         no-cache, private
+         
+         connection
+         Keep-Alive
+         
+         content-type
+         application/json
+         
+         date
+         Wed, 24 Sep 2025 19:13:43 GMT
+         
+         keep-alive
+         timeout=5, max=100
+         
+         server
+         Apache/2.4.52 (Ubuntu)
+         
+         transfer-encoding
+         chunked
+         
+         vary
+         Authorization,Origin
+         
+         x-ratelimit-limit
+         60
+         
+         x-ratelimit-remaining
+         59
+[2025-09-25 00:44] U086NTVN7K3: {
+             "Status": false,
+             "msgCode": "API005",
+             "message": "Customer Found active on given email.",
+             "error": "Customer is already with us.",
+             "Token": null
+         }
+[2025-09-25 03:50] U086NTVN7K3: requrst header:
+         ```POST /api/Customer/CreatePrepaidCustomer HTTP/1.1
+         Accept: application/json
+         Accept-Encoding: gzip, deflate, br, zstd
+         Accept-Language: en-US,en;q=0.9
+         Authorization: Bearer eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczovL21pbmdsZS1zdGctYXBpLmFxc2F0ZWwuY29tL2FwaS9DQVMvbG9naW4iLCJpYXQiOjE3NTg3NTIyMDQsImV4cCI6MTc1ODc4MjIwNCwibmJmIjoxNzU4NzUyMjA0LCJqdGkiOiJ1RmlRaDFhckRwdGhZb241Iiwic3ViIjoiMTQ3IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.CODm4gbU-ZZ-6PAaAKyuP9ZMUnDy_OxfVyzX4gzbKimX_c7__Y78bfbFgmMPJ4Dl6fGxZq48u95TMId1NHHOpzkv3iCBRuie1a3CRhFEsCqWDn7kc_h7T3iXXYFxCU01wP1qomWOjUUJY_RvBqH7PzP39QdSRSj5wUq94e-czZW6o5MjBqmj2fJqrPoYGLs0yDunMtkUCZbQAiANk9q_msCRld4EFpi27py7zGDeWg9C5JZQjwsTAikTs1Y0sIJOR440y3jZX4jiU0Vf_vSzmGV-tv6QwlMxviQ3rOrr76Hs46ZU12JV3dQbvECDXSNk48AifFQO4gM7OGPnwdquG1kbrOofN53yXHoT5J5qmgTgjPSCmcH0sU9GuLYLSYfJ_spJpwm1jj7EbdBpqzKxwcLB64DDgcplNjIuekMQirsQ3OFVoPGOL8Nw83yfr8oW-4q0-rJ-5Ztke8kqaAv7-zLA5-GiUss0qD-xgI6qUqHudlIOj8GgMQCDcBUCOA-_963MsqPtfq6IoL1SKAFemdQD2RZlg3bZICjjDtnZxG5zyuOzz2NSNCmM23nyVMqGeJ_UEu6flk0LJYHMF_c2kfCounZkuIePlPY8FSveI32ly_C9JV1oxUpgUAaSpU2vgCS5ik6mDmme08dJHxQDglxNu4ungROPnzkZq3MlY9I
+         Cache-Control: no-cache
+         Connection: keep-alive
+         Content-Length: 1540
+         Content-Type: application/json
+         Host: <http://mingle-stg-api.aqsatel.com|mingle-stg-api.aqsatel.com>
+         Origin: <http://localhost:4200>
+         Pragma: no-cache
+         Referer: <http://localhost:4200/>
+         Sec-Fetch-Dest: empty
+         Sec-Fetch-Mode: cors
+         Sec-Fetch-Site: cross-site
+         User-Agent: Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/140.0.0.0 Safari/537.36
+         X-Requested-With: XMLHttpRequest
+         sec-ch-ua: "Chromium";v="140", "Not=A?Brand";v="24", "Google Chrome";v="140"
+         sec-ch-ua-mobile: ?0```
+[2025-09-25 03:50] U086NTVN7K3: response header:
+         ```HTTP/1.1 200 OK
+         Date: Wed, 24 Sep 2025 22:18:07 GMT
+         Server: Apache/2.4.52 (Ubuntu)
+         Vary: Authorization,Accept-Encoding
+         Content-Encoding: gzip
+         Keep-Alive: timeout=5, max=100
+         Connection: Keep-Alive
+         Transfer-Encoding: chunked
+         Content-Type: text/html; charset=UTF-8```
+[2025-09-25 03:51] U086NTVN7K3: expected response header:
+         ```HTTP/1.1 200 OK
+         Date: Wed, 24 Sep 2025 22:18:07 GMT
+         Server: Apache/2.4.52 (Ubuntu)
+         Vary: Authorization,Origin
+         Cache-Control: no-cache, private
+         Access-Control-Allow-Origin: <http://localhost:4200>
+         X-RateLimit-Limit: 60
+         X-RateLimit-Remaining: 59
+         Access-Control-Allow-Credentials: true
+         Access-Control-Expose-Headers: *
+         Keep-Alive: timeout=5, max=100
+         Connection: Keep-Alive
+         Transfer-Encoding: chunked
+         Content-Type: application/json```
+[2025-09-30 00:17] U086NTVN7K3: <https://enroll-volt.edgebss.com/>
+         
+         <https://api-go-volt-stage.edgebss.com>
+[2025-09-30 02:34] U086NTVN7K3: NEXT_PUBLIC_ENCRYPTION_KEY=84917230561793825106482937512345
+         NEXT_PUBLIC_CLIENT_ID=my-app
+         NEXT_PUBLIC_SECRET_MESSAGE=my-secret-message
+[2025-10-03 19:27] U086NTVN7K3: 
+[2025-10-04 06:15] U0875NHT5FW: You there?
+[2025-10-06 22:34] U0875NHT5FW: <https://meet.google.com/maz-cwqp-nzr>
+[2025-10-07 01:01] U0875NHT5FW: ```/stripe/createCustomerSession```
+         Payload -&gt; 'origin'
+         Info -&gt; Just to update the user's card details
+         
+         
+         ```/stripe/createCheckoutSession```
+         Payload -&gt; 'amount'
+                            'origin'
+         Info -&gt; To charge the customer
+[2025-10-07 08:37] U086NTVN7K3: Yrr Robin , i said to send ,1. API , 2. payload and 3. response structure : means the whole json objects , so that i understand which attributes i need to bind
+[2025-10-07 12:44] U0875NHT5FW: For response it'll be the sessionid that we receive...
+[2025-10-07 19:15] U0875NHT5FW: 
+[2025-10-07 19:16] U0875NHT5FW: please test now
+[2025-10-07 20:51] U086NTVN7K3: office aa rahe ho
+[2025-10-07 21:20] U0875NHT5FW: Any doubts?
+[2025-10-07 22:15] U086NTVN7K3: 
+[2025-10-08 00:36] U086NTVN7K3: 
+[2025-10-08 00:44] U086NTVN7K3: ```{
+             "CustomerId": "62",
+             "companyId": "UNITYCRM0021",
+             "userID": "71",
+             "topUpID": "4",
+             "zipCode": "12953",
+             "chargeCreditCard": "Y",
+             "taxAmount": 0,
+             "taxIncluded": true,
+             "address": {
+                 "address1": "35 Duane Street",
+                 "address2": "APT 2",
+                 "state": "NY",
+                 "city": "MALONE",
+                 "zip": "12953"
+             },
+             "createTransactionRequest": {
+                 "refId": "123456",
+                 "transactionRequest": {
+                     "amount": 10,
+                     "quantity": 1,
+                     "payment": {
+                         "creditCard": {
+                             "cardNumber": "4242424242424242",
+                             "expirationDate": "2025-12",
+                             "cardCode": "123",
+                             "nameOnCard": "Rajnish Kumar"
+                         }
+                     }
+                 }
+             }
+         }```
+[2025-10-08 01:59] U086NTVN7K3: 
+[2025-10-08 02:06] U0875NHT5FW: *endpoint* -> api/braintree/token
+         *request payload ->* {
+             "companyId": "UNITYCRM0021"
+             ,"firstName" : "robin",
+             "lastName" :"bhatt",
+              "email" : "<mailto:harrypotter@gmail.com|harrypotter@gmail.com>"
+         }
+         for client generate token
+[2025-10-08 04:35] U086NTVN7K3: Not found
+[2025-10-08 04:36] U0875NHT5FW: Method change krna
+[2025-10-08 04:37] U086NTVN7K3: ok ok , my mistake sorry
+[2025-10-08 04:37] U0875NHT5FW: Dont be
+[2025-10-08 04:38] U086NTVN7K3: ho gya
+[2025-10-08 22:07] U0875NHT5FW: \/saveDeviceCombos
+         please test issue fixed
+[2025-10-08 22:09] U0875NHT5FW: please add this on the payload for stripe and braintree
+         'paymentMethodToken'
+[2025-10-09 00:06] U086NTVN7K3: ```<https://mingle-stg-api.aqsatel.com/api/Customer/AddCustomerTopUp>
+         
+         {
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": {
+                 "billingAddress.address1": [
+                     "The billing address.address1 field is required."
+                 ],
+                 "billingAddress.zipCode": [
+                     "The billing address.zip code field is required."
+                 ],
+                 "paymentMethodToken": [
+                     "The payment method token field is required."
+                 ]
+             },
+             "Token": null
+         }```
+[2025-10-09 21:15] U086NTVN7K3: ```InvalidArgumentException: Integration [stripe] not found for [subscription] in version [v1] in file /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/app/Services/Integration/Core/IntegrationResolver.php on line 17
+         
+         #0 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/app/Services/Integration/Core/IntegrationFactory.php(14): App\Services\Integration\Core\IntegrationResolver::resolve()
+         #1 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/app/Http/Controllers/StripeController.php(24): App\Services\Integration\Core\IntegrationFactory::make()
+         #2 [internal function]: App\Http\Controllers\StripeController-&gt;__construct()
+         #3 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Container/Container.php(952): ReflectionClass-&gt;newInstanceArgs()
+         #4 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Container/Container.php(795): Illuminate\Container\Container-&gt;build()
+         #5 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(986): Illuminate\Container\Container-&gt;resolve()
+         #6 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Container/Container.php(731): Illuminate\Foundation\Application-&gt;resolve()
+         #7 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Foundation/Application.php(971): Illuminate\Container\Container-&gt;make()
+         #8 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Routing/Route.php(278): Illuminate\Foundation\Application-&gt;make()
+         #9 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Routing/Route.php(1104): Illuminate\Routing\Route-&gt;getController()
+         #10 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Routing/Route.php(1035): Illuminate\Routing\Route-&gt;controllerMiddleware()
+         #11 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Routing/Router.php(818): Illuminate\Routing\Route-&gt;gatherMiddleware()
+         #12 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Routing/Router.php(800): Illuminate\Routing\Router-&gt;gatherRouteMiddleware()
+         #13 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Routing/Router.php(784): Illuminate\Routing\Router-&gt;runRouteWithinStack()
+         #14 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Routing/Router.php(748): Illuminate\Routing\Router-&gt;runRoute()
+         #15 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Routing/Router.php(737): Illuminate\Routing\Router-&gt;dispatchToRoute()
+         #16 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Foundation/Http/Kernel.php(200): Illuminate\Routing\Router-&gt;dispatch()
+         #17 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(144): Illuminate\Foundation\Http\Kernel-&gt;Illuminate\Foundation\Http\{closure}()
+         #18 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/sentry/sentry-laravel/src/Sentry/Laravel/Http/FlushEventsMiddleware.php(13): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}()
+         #19 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(183): Sentry\Laravel\Http\FlushEventsMiddleware-&gt;handle()
+         #20 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/sentry/sentry-laravel/src/Sentry/Laravel/Http/SetRequestIpMiddleware.php(45): Illuminate\Pipeline\Pipeline-&gt;Illuminate\Pipeline\{closure}()
+         #21 /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Pipeline/Pipeline.php(183): Sentry\Laravel\Http\SetRequestIpMiddleware-&gt;handle()```
+[2025-10-09 21:16] U086NTVN7K3: <https://prepaid-omb.edgebss.com/>
+[2025-10-10 21:49] U086NTVN7K3: {
+             "Status": true,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 "CustomerId": 2,
+                 "userName": "raj10121046",
+                 "accountPassword": "TIBSS00113243GOVOLT",
+                 "activationCode": 374088
+             },
+             "Token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS1wcmVwYWlkLW9tYi5lZGdlYnNzLmNvbS9hcGkvZ2VuZXJhdGUtdG9rZW4iLCJpYXQiOjE3NjAxMTI2NDMsImV4cCI6MTc2MDIwMjY0MywibmJmIjoxNzYwMTEyNjQzLCJqdGkiOiJxY0hlRXlKbHR0MmsxUnN2Iiwic3ViIjoiMiIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.lXCNHEl8B6PkDRvksABN9IBWOrGuI3vCROWhLG3HI5o"
+         }
+[2025-10-10 22:14] U086NTVN7K3: api/Customer/getCustomerOtherInfo
+[2025-10-16 19:41] U0875NHT5FW: <https://meet.google.com/qid-fmbx-yup>
+[2025-10-16 21:51] U086NTVN7K3: here i Am passing amount 0, in payload of createCheckoutSession api, but no card details option showing in stipe checkout page on redirect url coming from api
+[2025-10-16 22:02] U086NTVN7K3: only email is sowing
+[2025-10-16 22:07] U0875NHT5FW: <https://meet.google.com/qid-fmbx-yup>
+[2025-10-16 22:18] U0875NHT5FW: \/stripe/createCustomerSession
+         
+         origin
+[2025-10-17 02:32] U0875NHT5FW: you there?
+[2025-10-17 03:41] U0875NHT5FW: Wherever we are charging instantly for an existing customer we use /createCheckoutSession where amount is passed
+         Now there is a slight change for the payload
+         *'customerId'* -&gt; integer
+         pass this extra payload for an existing customer if we are charging instantly
+         Thanks!
+[2025-10-17 21:00] U0875NHT5FW: <https://meet.google.com/zus-sydi-oyj?authuser=0&amp;hl=en_GB>
+[2025-10-17 21:00] U0875NHT5FW: please join
+[2025-10-17 22:07] U086NTVN7K3: M 5 min m aa rha
+[2025-10-17 22:12] U0875NHT5FW: okok
+[2025-10-17 22:23] U0875NHT5FW: createCustomerSession
+[2025-10-17 22:28] U0875NHT5FW: customerId
+[2025-10-17 23:52] U086NTVN7K3: check my account website , i updated the code
+[2025-10-18 01:09] U0875NHT5FW: Thanks Rajnish for doing this in such a short time
+         Just an update after successfull payment it not  redirecting to any success page
+[2025-10-23 06:47] U0875NHT5FW: Here how are fetching the value for shopifyCustomerId and passing it to the request payload?
+[2025-10-23 06:48] U086NTVN7K3: shpifyCustomerid is static now
+[2025-10-23 06:48] U0875NHT5FW: ok
+[2025-10-23 06:51] U0875NHT5FW: we'll have to change the "source" as OMBEE_BUYFLOW
+[2025-11-04 22:06] U0875NHT5FW: 
+[2025-11-04 22:06] U0875NHT5FW: For braintree
+[2025-11-06 04:43] U0875NHT5FW: {
+             "companyId": "UNITYCRM0021",
+             "userID": 1,
+             "searchTerm": "62",
+             "tab": "customers",
+             "tab": "orders",
+             "tab": "subscriptions",
+             "tab": "payments",
+             "tab": "addresses",
+             "tab": "tickets",
+             ,"per_page": 1,
+             "page": 2
+         }
+         /orders/testGlobalSearch
+[2025-11-06 04:45] U086NTVN7K3: Change limit with per_page
+[2025-11-06 04:47] U0875NHT5FW: response will be changed as pagination is added
+[2025-11-06 04:48] USLACKBOT: 
+[2025-11-06 19:28] U086NTVN7K3: <https://manage-api.aqsatel.com/api/orders/testGlobalSearch%20?searchTerm=112&amp;tab=Customers&amp;companyId=UNITYCRM0021&amp;userID=179>
+[2025-11-06 19:38] U086NTVN7K3: ``` {
+             "params": {
+                 "searchTerm": "112",
+                 "tab": "Orders"
+             },
+             
+             "companyId": "UNITYCRM0021",
+             "userID": "179"
+         }```
+[2025-11-08 00:37] U0875NHT5FW: FirstName
+         LastName
+[2025-11-11 21:22] USLACKBOT: 
+[2025-11-11 21:25] USLACKBOT: 
+[2025-11-12 05:06] U086NTVN7K3: matchedproperty is not correct, i am searching 112, records come but matchedproperty should be customerId not name
+[2025-11-12 05:07] U0875NHT5FW: select the customers -&gt; customer-specific
+[2025-11-12 05:08] U086NTVN7K3: customer specific, obiviously it will work , but in generic matcg property is not correct
+[2025-11-12 05:08] USLACKBOT: 
+[2025-11-12 19:08] U086NTVN7K3: hello robin, add paymentId in the resposne of api/orders/testGlobalSearch in case of tab: "Payments" , like in this api: api/transactions/list,
+[2025-11-12 19:15] U086NTVN7K3: first name is not coming correct
+[2025-11-12 20:30] U0875NHT5FW: fixed all the above
+[2025-11-13 04:51] U0875NHT5FW: No record found fixed
+[2025-11-13 04:51] U0875NHT5FW: For global search
+[2025-11-13 23:20] U0875NHT5FW: 120035098212
+[2025-11-14 01:31] U086NTVN7K3: 2918 CYPRESS POINT DR, BENTON, PA, 72019
+[2025-11-14 21:39] U0875NHT5FW: CardNumber
+         CardType
+[2025-11-15 00:17] U086NTVN7K3: <https://manage-api.aqsatel.com/api/Search/Advance>
+[2025-11-17 21:54] U0875NHT5FW: api/Customer/getEmail
+         to get customer mail exists or not on Ombee
+         therefore providing a check before the payment(Stripe)
+[2025-11-17 21:54] U0875NHT5FW: {
+             "companyId": "UNITYCRM0021",
+             "email" : "<mailto:defthuman@yahoo.com|defthuman@yahoo.com>"
+         }
+[2025-11-17 22:12] U0875NHT5FW: {
+             "Status": *true*,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 "exists": *true*
+             },
+             "Token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2FwaS9BdXRob3JpemF0aW9uL2F1dGhlbnRpY2F0ZSIsImlhdCI6MTc2MzM5NjIwNywiZXhwIjoxNzYzNDI2MjA3LCJuYmYiOjE3NjMzOTYyMDcsImp0aSI6IllaenplM2lRTlNMbm5Cd2giLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.pdyOUH4FaNou-5EGkpE9R7EJm8FglQ5GSKSmacFgANQ"
+         }
+[2025-11-19 00:11] U0875NHT5FW: Customer/ChangeCustomerPlanFree
+[2025-11-19 00:15] U0875NHT5FW: 'CustomerId' =&gt; 'required|numeric|Min:1',
+                         'planId' =&gt; 'required|exists:tbl_plans,id'
+[2025-11-19 00:20] U0875NHT5FW: see
+[2025-11-19 00:23] U0875NHT5FW: {
+             "CustomerId": "2021505",
+             "companyId": "UNITYCRM0021",
+             "userID": 9078,
+             "chargeCreditCard": [
+                 "N"
+             ],
+             "planId": 2892
+         }
+[2025-11-19 01:29] U0875NHT5FW: 2021505
+         Test Customer
+[2025-11-19 01:44] U086NTVN7K3: ```api/subscription/renewal/summary: Need to add Total summery
+         api/report/renewalCustomers: based on key : the records count should be match with summary api count of that particular key```
+[2025-11-19 21:27] U0875NHT5FW: *subscription/getLiveSubscriptions*
+         replace the below with the above
+         */subscription/getAuthorizeNetSubscription*
+[2025-11-20 22:17] U0875NHT5FW: GET /integration/get-integrations-list
+         
+         {
+             "companyId" : "UNITYCRM0021",
+             "typeId" : "1"
+         }
+         to get the gateways
+[2025-11-27 00:38] U086NTVN7K3: api/report/misAlignedSubscriptions
+[2025-11-27 00:49] U086NTVN7K3: 
+[2025-11-27 00:54] U0875NHT5FW: ```{
+             "companyId": "UNITYCRM0021",
+             "riskLevel": "Critical",
+             "filter": {
+                 "customerStatus": "Active",
+                 "subscriptionStatus": "Suspend"
+             }
+         }```
+         payload for /report/misAlignedSubscriptions
+[2025-11-27 01:07] U0875NHT5FW: ```{
+           "searchTerm": "",
+           "riskLevel": "High",
+           "filter": {
+             "subscriptionStatus": "Active",
+             "customerStatus": "Deactivated"
+           },
+           "billingDate": {
+             "dateFrom": "2025-01-01",
+             "dateTill": "2025-01-20"
+           },
+           "renewalDate": {
+             "dateFrom": "2025-02-01",
+             "dateTill": "2025-02-10"
+           },
+           "per_page": 50
+         }```
+[2025-11-27 01:10] U0875NHT5FW: \/misAlignedSubscriptionsV2
+[2025-11-27 18:31] U086NTVN7K3: ```Need to pass Iccid, in this api : 'api/downgrade-jobs/getPlanScheduler'```
+[2025-11-27 20:32] U086NTVN7K3: api/downgrade-jobs
+[2025-11-27 20:36] U086NTVN7K3: 
+[2025-11-27 20:55] U0875NHT5FW: ```downgrade-jobs/{id}/retry  -> FOR REPROCESS
+         
+         Request Payload
+         statusId -> from the records  StatusId
+         id -> from the record id
+         
+         
+         downgrade-jobs/{id}/cancel -> FOR CANCEL 
+         
+         Request payload
+         id -> from the record id
+         userID -> required```
+         In renewal report downgrade jobs
+[2025-11-27 22:21] U086NTVN7K3: ```Column not found: 1054 Unknown column 'Remarks' in 'field list' (Connection: mysql, SQL: update `tbl_plan_schedule_handler` set `Remarks` = ? where `id` = 5)"```
+[2025-11-27 23:36] U086NTVN7K3: api/Customer/AdvancePlan:
+         ```1. plan name
+         2. customer name
+         3. Next Billing date 
+         4. Next renewal date
+         5. isCappedPlan
+         6. CappedPlanid
+         7. IscappedDone
+         8. IsPlanSwitched
+         9. CreatedDate
+         10. CreatedBy
+         11. Update Date
+         12. updated by
+         13. Remarks```
+         
+[2025-11-28 02:11] U0875NHT5FW: Merged
+[2025-11-28 02:11] U086NTVN7K3: ok, let me see
+[2025-11-28 04:21] U086NTVN7K3: api/Customer/UpdateAdvancePlan/11
+         also confirm 11 is record Id or Planid?
+         ```payload:
+         {
+             "planId": "2052",
+             "billingPeriod": 30,
+             "trialOccurences": 400,
+             "trialAmount": "250",
+             "transactionId": null,
+             "status": "Applied",
+             "companyId": "UNITYCRM0021",
+             "userID": "147"
+         }```
+[2025-11-28 22:07] U086NTVN7K3: {
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": "Unable to update information at this stage.",
+             "Token": null
+         }
+[2025-11-28 23:52] U086NTVN7K3: api/Customer/UpdateAdvancePlan/10
+         
+         ```{
+             "planId": 2,
+             "billingPeriod": 90,
+             "trialOccurences": 500,
+             "trialAmount": "250",
+             "transactionId": null,
+             "status": "New",
+             "companyId": "UNITYCRM0021",
+             "userID": "147"
+         }```
+         
+[2025-11-28 23:54] U086NTVN7K3: api/Customer/AddAdvancePlan
+         ```{
+             "CustomerId": 131,
+             "planId": "2240",
+             "billingPeriod": 30,
+             "trialOccurences": 1,
+             "trialAmount": 23,
+             "transactionId": null,
+             "status": "New",
+             "companyId": "UNITYCRM0021",
+             "userID": "147"
+         }```
+[2025-11-29 00:49] U086NTVN7K3: ```eyJ0eXAiOiJKV1QiLCJhbGciOiJSUzI1NiJ9.eyJpc3MiOiJodHRwczovL21pbmdsZS1zdGctYXBpLmFxc2F0ZWwuY29tL2FwaS9DQVMvbG9naW4iLCJpYXQiOjE3NjQzNTY1MDYsImV4cCI6MTc2NDM4NjUwNiwibmJmIjoxNzY0MzU2NTA2LCJqdGkiOiJNR2twWHo3STRjaHBLMnhGIiwic3ViIjoiMTQ3IiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.Cl0RZapCiWxyPCWXUHnU0dkqfWwLVMzp58D58sNl0xEoqPGvQi8X7NGaZg_UCKO21HChTAC1JAw033jY3uaGHs9H5gYDciDk8dFxjIcKqK2JI1ZBTgCKBw0jXuDNljXYQMxy5Se318ukJ4A0Xfv4pLOLdsDeIVab_B4EiRTcVCTGJuCsX2Nre4CDqkpf2bNEZOM4BcpoSuH5U8In9sRtSGHpwyGqLGzPTduRRYWm4zKl7O8WQTUzYOel65Vnewcj5hpxJayZquRUUSi4HxbxIIlUpH8YEcM0jh7O7oR0ZJxOvqP9XrHxKeoki7vjCBriWNbOdOQHmrw3TJcr1PnUxZTdxzpLIzBShxk0vJkZl2Iyp3kM72N__O8CE9D3ZC3vgFKX1U2xD5J9rmFNMewRJgpP_uvSgGFFIFPFGsUJAg4tKzRPdECBClhyynnlQcZfTy6_RNm2KZlYDsNEoZkETdPWmwAy4yfVjgUkrrGYYSTxgOBIt_9VKbyzq3YEz0kRcuOERqqaxUjuOacjdek9Aql4fmcsEuyZj18qi5MfLTP74HL5zr1674NcvRGqOlzK6T1ApCym67EB4NpOhbjSWGyeKPu_ku3ih6cETs7gnLyCvuWIVAucMYoflPlk_69w8XHq7PFsZxzfHsI3VBixZf-yQ8UyonlqUWKRM```
+[2025-12-01 19:58] U086NTVN7K3: Outworkers@12345
+[2025-12-09 22:43] U086NTVN7K3: api/subscription/subscriptionsList
+[2025-12-09 23:06] U086NTVN7K3: api/subscription/subscriptionsListCounts
+[2025-12-09 23:09] U0875NHT5FW: startDate
+         endDate
+[2025-12-10 16:29] U086NTVN7K3: pending count not matching
+[2025-12-11 00:39] U086NTVN7K3: api : api/transactions/list,
+         Search term not works:
+    [2025-12-11 03:30] U0875NHT5FW: fixed please test!
+    [2025-12-11 04:22] U086NTVN7K3: in staging or production?
+    [2025-12-11 04:23] U0875NHT5FW: in staging
+    [2025-12-11 04:23] U086NTVN7K3: ok
+    [2025-12-11 04:23] U0875NHT5FW: will push to  production soon
+    [2025-12-11 04:25] U086NTVN7K3: yes its working: Thanks
+    ---end thread---
+[2025-12-11 00:44] U0875NHT5FW: range
+         
+         
+         CUSTOM{
+         customEndDate
+         customStartDate
+         }
+         
+         TODAY
+         YESTERDAY
+         LAST_7_DAYS
+         LAST_WEEK
+         LAST_MONTH
+         LAST_30_DAYS
+         LAST_60_DAYS
+         LAST_90_DAYS
+         CUSTOM
+[2025-12-11 00:46] U086NTVN7K3: ```"error": "SQLSTATE[42S22]: Column not found: 1054 Unknown column 'pi.Email' in 'where clause' (Connection: mysql, SQL: select count(*) as aggregate from ((select `tbl_payments`.`id`, `tbl_payments`.`id` as `PaymentId`, `tbl_payments`.`InvoiceID`, `tbl_payments`.`CustomerID`, `tbl_payments`.`Amount`, `NameOnCard`, `EmailAddress`, `ResponseCode`, `AccountNumber`, `AccountType`, `TracID`, `RefID`, `Message`, `MessageCode`, `tbl_payments`.`CreatedDate`, `ps`.`Code` as `PaymentStatus`, `ip`.`RefundedDate`, `ip`.`DisputeAmount`, `cr_dispute`.```
+[2025-12-11 19:27] U086NTVN7K3: ```api :- 'api/report/interActiveReport' not giving response ```
+[2025-12-11 19:50] U086NTVN7K3: correct spelling of executive dashboard urlroute name
+    [2025-12-13 01:03] U0875NHT5FW: Done
+    ---end thread---
+[2025-12-16 19:37] U086NTVN7K3: api/orders/shipmentOrders
+[2025-12-16 21:33] U0875NHT5FW: searchTerm
+         perPage
+         page
+         orderBy
+         
+         request payload for `api/Customer/_GetPortIns_`
+[2025-12-16 23:13] U086NTVN7K3: api/orders/shipmentOrders
+[2025-12-16 23:13] U0875NHT5FW: fromDate
+         endDate
+[2025-12-16 23:17] U0875NHT5FW: IsExport
+[2025-12-17 21:06] U0875NHT5FW: fromDate
+         toDate
+[2025-12-17 21:15] U086NTVN7K3: {
+             "status": false,
+             "message": "Internal Server Error, please contact support",
+             "error": "Shopify API credentials are missing."
+         }
+[2025-12-18 21:45] U086NTVN7K3: api/system/getFiles
+[2026-01-08 20:51] U0875NHT5FW: <https://app.asana.com/1/1208184324533131/inbox/1210061276800108/item/1212665307220214/story/1212669872316050>
+[2026-01-13 01:28] U0875NHT5FW: Aajao racket leana
+[2026-01-13 01:29] U086NTVN7K3: 2 le aana...2 hi hai
+[2026-01-15 20:46] U086NTVN7K3: iska payload : /api/Pre-paid/ValidateCode
+[2026-01-15 20:54] U0875NHT5FW: activationCode: alpha_num ,required
+         simNumber : optional
+[2026-01-19 20:57] U0875NHT5FW: orders/globalSearchV2
+[2026-01-20 21:52] U086NTVN7K3: api/Pre-paid/GetNetworks
+[2026-01-20 22:33] U086NTVN7K3: api/Pre-paid/SaveNetworks
+[2026-01-20 22:55] U0875NHT5FW: networkId
+         option
+[2026-01-20 22:55] U086NTVN7K3: ```{
+             "networkId": 1,
+             "option": 2,
+             "companyId": "UNITYCRM0021"
+         }```
+[2026-01-20 23:49] U0875NHT5FW: CustomerId
+[2026-01-21 00:39] U086NTVN7K3: POST /Pre-paid/PortIn
+[2026-01-21 00:45] U086NTVN7K3: GetPortInDetail
+[2026-01-21 02:44] U086NTVN7K3: *OrderPortInUpdate*
+[2026-01-21 02:45] U0875NHT5FW: ```'CustomerId'                =&gt; 'required|numeric|exists:tbl_customers,id',
+         'portInMdn'                 =&gt; 'required|numeric|digits:10',
+         'zipCode'                   =&gt; 'required|exists:tbl_zip_codes,ZipCode',
+         'ospAccountNumber'          =&gt; 'required|string|Max:20',
+         'ospAccountPassword'        =&gt; 'required|string|Max:15',
+         'address1'                  =&gt; 'nullable|string|Max:100',
+         'address2'                  =&gt; 'nullable|string|Max:50',
+         'city'                      =&gt; 'required_with:address1|string|Max:50',
+         'state'                     =&gt; 'required_with:address1|string|Max:2',
+         'zip'                       =&gt; 'required_with:address1|exists:tbl_zip_codes,ZipCode',```
+[2026-01-21 23:04] U0875NHT5FW: <https://app.asana.com/1/1208184324533131/inbox/1210061276800108/item/1212519153621836/story/1212891156487337>
+    [2026-01-22 02:02] U0875NHT5FW: can you please check!
+    ---end thread---
+[2026-01-22 02:13] U0875NHT5FW: Uthe ho?
+[2026-01-24 01:26] U086NTVN7K3: api/transactions/cardAuthorization
+         ```paylaod: {
+             "CustomerId": 6176,
+             "amount": 420,
+             "creditCard": {
+                 "cardNumber": 4242424242424242,
+                 "expirationDate": "2028-11",
+                 "cardCode": "123",
+                 "nameOnCard": "rajnish",
+                 "cardZipCode": "14410",
+                 "cardBillingAddress": "111, Bravery hill",
+                 "cardCity": "ADAMS BASIN",
+                 "cardState": "NY"
+             },
+             "companyId": "UNITYCRM0021"
+         }
+         
+         error :
+         {
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": "The card number field must be between 13 and 17 digits.",
+             "Token": null
+         }```
+[2026-01-24 01:36] U086NTVN7K3: "/Pre-paid/OrderActivation"
+[2026-01-27 15:49] U086NTVN7K3: see this generate-token eror :  AND response:
+         ```{"Status":false,"msgCode":"API001","message":"Login fails.","Token":null}```
+    [2026-01-27 18:48] U086NTVN7K3: Any update?
+    [2026-01-27 20:25] U0875NHT5FW: Have told aabid sir to conform some values ...once i'll have it then i'll fix the issue
+    [2026-01-27 20:31] U086NTVN7K3: ok let me update
+    ---end thread---
+[2026-01-27 22:21] U086NTVN7K3: are you doing any changes in generate-token api in mingle stagiing , right now on mingle staging also not running
+    [2026-01-27 22:22] U0875NHT5FW: No changes have been done!
+    [2026-01-27 22:24] U086NTVN7K3: ok, when will it fixed
+    [2026-01-27 22:24] U0875NHT5FW: Have again asked aabid sir no reply yet
+    [2026-01-27 22:31] U086NTVN7K3: arre yr .....wo tumhe bol rahe hain tum unhe bol rahe ......ek kaaam kerat hun group pr daal deta hun nadeem sir ko tag karke............tum log dekh lo
+    ---end thread---
+[2026-01-27 22:41] USLACKBOT: 
+[2026-01-27 22:46] U086NTVN7K3: NEXT_PUBLIC_ENCRYPTION_KEY=84917230561793825106482937512345
+         NEXT_PUBLIC_CLIENT_ID=my-app
+         NEXT_PUBLIC_SECRET_MESSAGE=my-secret-message
+         NEXT_PUBLIC_TOKEN_EXPIRATION=300
+[2026-01-28 00:19] USLACKBOT: 
+[2026-01-28 00:20] U0875NHT5FW: Issue fixed!
+[2026-01-28 00:20] U086NTVN7K3: Ok
+[2026-01-28 00:22] U0875NHT5FW: Check for CardAuthorization issue also it is fixed for now if any issue do contact!
+[2026-01-29 21:02] U086NTVN7K3: {
+             "planType": "Prepaid",
+             "stateAbbr": "IL",
+             "planAreas": [
+                 "CSR"
+             ],
+             "planCategoryName": [
+                 "ACP_ONLY"
+             ],
+             "companyId": "UNITYCRM0021"
+         }
+[2026-01-29 22:37] U0875NHT5FW: pravnes4e0e0wr9t
+[2026-01-29 22:55] U0875NHT5FW: {
+             "companyId": "UNITYCRM0021",
+             "CustomerId": 778899,
+             "amount": 0.5,//for adn and braintree
+             // "amount" : 0.5, // for stripe
+             "source": "shopify_activation_flow",
+             "creditCard": {
+                 "cardNumber": "eyJpdiI6ImpNS2lNdi9EU0FlUUlRaSt5ZUN5L3c9PSIsInZhbHVlIjoiYTgycHg0UUlsUGtLQ3pBQzloaGRxM1VCY2k1NnJSd2lLYVdycmNPUC9mUT0iLCJtYWMiOiIyZDMzOTczZGQ1NjJlOWM0ODRiNTYzZmE5MWVkY2MzYzVjOTA3YjE5M2Y3NGNlZmE0MWE2MDliZmI1NTMwZDA2IiwidGFnIjoiIn0=",
+                 "expirationDate": "eyJpdiI6InRTQW9uZitiL0J5SVVxS0kyMDRZTlE9PSIsInZhbHVlIjoiMzNLcTYxZE5aRWpJdkVNUmo5S3hzZz09IiwibWFjIjoiN2QwMjM5MGNhZDg1YmE5MDNkYWEyZGYwYjI4ZjhiOGNiNmYyMDg0YTc5N2NhODU5Y2I2YjQ0OTcwMjM1OWNjOSIsInRhZyI6IiJ9",
+                 "cardCode": "eyJpdiI6InE0Y1ZvSjVURjJPZVR4d3FWdkF4WEE9PSIsInZhbHVlIjoiOUpYNVB5ZUVzdVlvOStFSGc4WXlkdz09IiwibWFjIjoiNzFiYmM2YTVjNmU3NzAwOTE5MTVkYzNkYzQzYWI1NGFiNDdkM2FlNzFmMWRlOTllYjZmNzhjNDM4NTI0NWZlMCIsInRhZyI6IiJ9",
+                 "nameOnCard": "eyJpdiI6Im0vTFF2NjMxY1lLQ0lub1VibVBZUHc9PSIsInZhbHVlIjoiRjBpYis4RnNWV1FkTWFPNGU0VjZrVlBqUGhTMGpOQ25rOW9PenlqN0o5TT0iLCJtYWMiOiIwYzcxNDdmYThkYjQ0MjE4MTIwMzMzZjliNTgyNTQ1MTZlYmYzODBiN2MyOGY1YzI4MmNmYTE0NDZkMzE3ZDk2IiwidGFnIjoiIn0=",
+                 "cardZipCode": "eyJpdiI6Ill1cEdaRm5tV2pSaWw1d0RUOHhOQnc9PSIsInZhbHVlIjoiV3k1V3pWZWRhUHJOeGQwQ2htWEl4QT09IiwibWFjIjoiMTdkN2U3MzM2MTFlOWRmNzQ3MTAxNzdhNzI0OGVhZTAxYjhkZDYwMTYzMDRhOGQzODI4ZDcwNTlkY2U0OTkxYiIsInRhZyI6IiJ9",
+                 "cardBillingAddress": "eyJpdiI6ImN0ZWovU0dUZXJuVi9wVU1LWkNncFE9PSIsInZhbHVlIjoieHZhRW9UWW0rRm85Nk80RTNVV09LMDdDdWNmVG5mZXQ5a29zZlA0YmJsWT0iLCJtYWMiOiI2MTc5N2MyMDY0YzdiZDg5N2ZlMmJiMTA5ZDZmNjVhY2FkNjdlMjA5MDJjYzdjNmMwZWIxZTU5NjBiOGQ2ZDhhIiwidGFnIjoiIn0=",
+                 "cardState": "eyJpdiI6ImZUZHFPdzRYQkpPTmdicVVHOXlZcFE9PSIsInZhbHVlIjoiYXN5REZka0RWeUVteDZpbVQwM05zZz09IiwibWFjIjoiODJmY2YyNmVhYzM5ZDQ0OWM3ZTc1Y2ExNmNkN2QzNWM3OGEwYTExZjQ5OGQ1N2U4MWM5Y2M5YjBmMzYzMjMyMiIsInRhZyI6IiJ9",
+                 "cardCity": "eyJpdiI6Im5POTdadHhSYU53ZzRuUE42OFJGNUE9PSIsInZhbHVlIjoiTG5iVGdpc3pvbFNNbEFGK081K29IOU1maHhiYmNPUys4Rm5YTTVGSkdnVT0iLCJtYWMiOiJjOTcyOWZhNWU1NmY3MzMwM2QwMmViMWQ3ZTUyYTAzMWJlNjE0MGQ0NDY4MzJhYWI1MWVjMWE2YTMzZTkxNjgxIiwidGFnIjoiIn0="
+             }}
+[2026-01-29 23:00] U086NTVN7K3: ```{
+             "CustomerId": 50,
+             "amount": 0,
+             "creditCard": {
+                 "cardNumber": "eyJpdiI6ImNISnZ2bVo1eS9zcTVMcThMa1l6TkE9PSIsInZhbHVlIjoiL0xlcWJoQStTRUZnRWpwaWRtT0JrU1ZTZmxzbVVmdXV1eXppYStBM2RTND0iLCJtYWMiOiI4ZWM5M2E5ZmJmNzMzNzg3NjJhMjQ2NzgyMjY4NzNlMGRhMmMwMjA4ZmZkMzlhZjk2NzEyNjMwOTdhYTdiZTNiIiwidGFnIjoiIn0=",
+                 "expirationDate": "eyJpdiI6IkppZ3UwT2VtMTFzYmp5YVc1cHM0eGc9PSIsInZhbHVlIjoiR3liRDlseFpvRFRPb012bW1qM2ZiZz09IiwibWFjIjoiZjBlN2RjMjcwNzRmM2Q5NDY2YjI5Mzk4NzQ3N2U2NTcyNWUyOWY1ZTZhMDFhNGU4Y2RkOWJiMWUyMTM0NjU2NSIsInRhZyI6IiJ9",
+                 "cardCode": "eyJpdiI6InFBVDZSeVFqaHpjUTdvRzkyb3ZYN2c9PSIsInZhbHVlIjoicEg2Nks2YVNZMHg3QjZjLzNTVzIrUT09IiwibWFjIjoiZTBmY2NiYTUxOGQ2OGJmNDk0ZDVkYmExY2NjODBiNzNmZWNkYjI4M2Q3ZDliMDJjMmRlNmU1ZTNiMzRiMjdjMCIsInRhZyI6IiJ9",
+                 "nameOnCard": "eyJpdiI6IkMvQzB2dERXQTBQZGt2bWpxQWhBM0E9PSIsInZhbHVlIjoiejBJQXVtRWtEQTJ3cnNVb0N1aWs2UT09IiwibWFjIjoiNzc3NzlkYmRjM2FlMTFlY2JmNGI0NDEzYjJiYTEyZWE2ZDU1YTdkZmZlMjA4MWExY2FiYTI4YzU2NjE3MWYyNCIsInRhZyI6IiJ9",
+                 "cardZipCode": "eyJpdiI6IjFiL1h5NkhTd1Q4dkZsVDFNcTg5N2c9PSIsInZhbHVlIjoiemh6clhoN3E2TTNSVHdNb3kxSElYQT09IiwibWFjIjoiOTY2NWMxMDNmOTViZWM4NGNmMWRkNzdjZTdmMWI1MTg1NDk4MjIwMWEyYTVhNjIxMTkxMzhhYjQ3NDlmOGNkMCIsInRhZyI6IiJ9",
+                 "cardBillingAddress": "eyJpdiI6IlR2WExzTE9uWkIvVjBUYjFyMTFaOVE9PSIsInZhbHVlIjoiZGcxWWZLN3VONGhmSlZRditmT2lVZ09WaHFPUzl1alNHa21oUlFac1Zyaz0iLCJtYWMiOiIyODA2YWY4NWNlMDhkYTUyODNjNTIyYTUxYzQ2NzExMzVjNjI1OTI2ZDA2ZDNiOTExMDM2MGE5NmRhZTZmNzFiIiwidGFnIjoiIn0=",
+                 "cardCity": "eyJpdiI6Inp4c1BmdTNJeGxwRTdjRUFPUVNTWWc9PSIsInZhbHVlIjoieHVrTVM0Yk5iNlFIaVZsbkFYZ2FWdz09IiwibWFjIjoiODNmYTVkOTI1OTlmMDgzZDEyZjdiYzQ3MzlmNjk1MzRkYTRmOTE2ZjI2NDE0YzU5ODY2MmRjMTIyOWM0M2JjNCIsInRhZyI6IiJ9",
+                 "cardState": "eyJpdiI6IkFobjB5aUpQOTNiNnJLYUVZYVdRdEE9PSIsInZhbHVlIjoiMkl1ZC9XYktjRnJHMk45RW1GU1FsZz09IiwibWFjIjoiNDAxYjIxYzdkMTZlNDVhMGI0MzY1NDFmM2Q3ZjAwOGFjMTVhM2YzM2VjMzAxYjg0YWE0YTkyNjU4YTdkOWI1ZiIsInRhZyI6IiJ9"
+             },
+             "companyId": "UNITYCRM0021"
+         }```
+[2026-01-29 23:14] U086NTVN7K3: ```{
+             "CustomerId": 50,
+             "amount": 0,
+             "creditCard": {
+                 "cardNumber": "eyJpdiI6Inc3bG5RTHA3MVJKSHlzbWpBVTRmQUE9PSIsInZhbHVlIjoiTStWNHc5NmVBdFo4eG9DYzVBZ2JDaUNmT0lXNTR2SHhKa0ZiWVJsTHJDMD0iLCJtYWMiOiJmOTE1MTMwMDA1MzgwZmEyODU0Mjg5OGRiNTkzZWFmOGRmMWZiMWNiYmMyNWFkODdiMzI4ZjJlMDI4NjQyNWM4IiwidGFnIjoiIn0=",
+                 "expirationDate": "eyJpdiI6IlM2dDlVY0pvR1JlQm5POTZnR0o2NEE9PSIsInZhbHVlIjoiTXc1YUtUYzdLUWFVTnM2NGxuWHNUUT09IiwibWFjIjoiODRmOGI5NWViMmQ4NmEyYTM2NzhkZTVhYWZiNmQwMzUzNTZhNzU0YTE4MTNlMzY2YjMzNTU5YWJiNDFjZDljNyIsInRhZyI6IiJ9",
+                 "cardCode": "eyJpdiI6IjF0dWtzM2hVT05HY0MwaStBWlNnTmc9PSIsInZhbHVlIjoiMWFOWTFUQTEwVHdSMGxBUk9IWFZUZz09IiwibWFjIjoiOWQ0NjllYjM5MjI1ZjIzYWFlNzU5ZjU0NGZjYzU3NDBlNjI2M2Y2Zjc5YWUxZjU5YjlkZmE1YTA4ZWQxODllZiIsInRhZyI6IiJ9",
+                 "nameOnCard": "eyJpdiI6Im5pVWhPWlNpZFFreXQvSE4remRzVlE9PSIsInZhbHVlIjoic2MydWVja1NyL09OZzhYblU1Ty9TQT09IiwibWFjIjoiZDM1NjVlMWMxMzMzY2YzNTQ3YTIwNTVlN2QwMjJjOWMwMTFlZWYxY2Y5N2U5NzNhNzc3MDc1ZThiNjJhOWM4YSIsInRhZyI6IiJ9",
+                 "cardZipCode": "eyJpdiI6ImpubDVLUWsvbDE1NWRYdXRUcFJCdnc9PSIsInZhbHVlIjoiSEVBMGJ0SThVMkkweEVYQ1JBTWhPZz09IiwibWFjIjoiYTQ0NDcxZDQ2ZGZlNDUzZGQzYTkwZjIwN2EyMmJmMDcyNzU4Y2UzOGRjNDQ0ZGEyNWI1ODcxZjYzYzE3Njc4OSIsInRhZyI6IiJ9",
+                 "cardBillingAddress": "eyJpdiI6IitvMjI3QmZoSTIzcmNnS0NZVnBvQnc9PSIsInZhbHVlIjoiYm1aUXU0RHNQVlVCTWJWdEs1YTBWK0ExT3B5bmsrYUc0RlRpM1pUWFJBMD0iLCJtYWMiOiI5MGNkZmZjMmU3NzRkYzk5ODgwOTM3N2Y4ZWNlYzBmNWMxZDE3ZTkwMDhiNWE4MmFhOGU3NWI3NzRhYzhkZmNiIiwidGFnIjoiIn0=",
+                 "cardCity": "eyJpdiI6Ik1WWHF6c0JsNHpOVWgyNEROc2hKcGc9PSIsInZhbHVlIjoiNi9YdElFbGV3eHJESVBZaDAxenY1QT09IiwibWFjIjoiZDc2YmU3N2ZhYmU4OGQ1ZjBiNTcwODBiYWY3YzQzYWU2ZTM4M2VmYmZiNDRkYzQ1ZjFiMDYwY2UzOWM2ODkwYyIsInRhZyI6IiJ9",
+                 "cardState": "eyJpdiI6IklGWE15bVhsNEVPOVVJbVp6SUNmblE9PSIsInZhbHVlIjoiNlUyMkE3ckJMQkNRcEVNQ0p6NGtKUT09IiwibWFjIjoiMzZmMzBhNWQ0Yjg2MGE4MjE2ZTU2NjNlNWU1YzUzMmRmZmQ0NzYzNDUwYjdiNzkzOTdkMzNlM2VkOTk5MDJmNCIsInRhZyI6IiJ9"
+             },
+             "companyId": "UNITYCRM0021"
+         }```
+[2026-01-29 23:43] U086NTVN7K3: ```{
+             "CustomerId": 50,
+             "amount": 0,
+             "creditCard": {
+                 "cardNumber": "eyJpdiI6ImpMbWFUeE53WHZ5U2NiOHJFbVkrMnc9PSIsInZhbHVlIjoia3RUY3pqMVVJV1pRZW1tYnBmUnUwUW9JbFZYWkw0VVl1bmZ1QUNZYWNLUT0iLCJtYWMiOiJhMGUwYjFlYTEzZjFiNTQ3ZmJlYTU3MDM5NDdlZTVhMWI5NDZhMTRhNjI3NDI0MTYyMDQ4YTE0ZTViZjkyNjRlIiwidGFnIjoiIn0=",
+                 "expirationDate": "eyJpdiI6IjIzZmpXMHptM0dwa2lQblhUTm9HSlE9PSIsInZhbHVlIjoiU2VOWUc5c2dWODJjazNjZGVaU3pQdz09IiwibWFjIjoiMzUzMzM4NWQ0NzUxMTE1MTYzYjE5MWI2ZmRiODllZGNjOTAyNWU0MDczMDczY2QxODU0MjQ4ZWQ0ZGVmMzNkNiIsInRhZyI6IiJ9",
+                 "cardCode": "eyJpdiI6IkNBV1NwL3ZMbC9CSDRWMHVFOUU1RFE9PSIsInZhbHVlIjoiTmE0TW1CdEg0b3RtekVEMThlYkdEQT09IiwibWFjIjoiZDc2NzIzZDE0MDM1NTIwOGI1OWNhNjRkNDY3MWI2YThiMGNiZDA1Yjk0YzBmYjJjMTE1YjY5MDFiMjlhZTFlNiIsInRhZyI6IiJ9",
+                 "nameOnCard": "eyJpdiI6IktJNjV3OTN1Mms0bWozeE03SlQ2TUE9PSIsInZhbHVlIjoiQUpZdWtUQ3J0NUh3L2phby9YcHcxZz09IiwibWFjIjoiMzc0YzhhZTQ0Y2M0MjAxNDg5ZjkwODIwNzI5ZjkzZGZjNDBjNzRkOTY4NDU1NzZmNWVhYzY3MGRiMDBiNDQzYyIsInRhZyI6IiJ9",
+                 "cardZipCode": "eyJpdiI6IlBwbEhOSVJRS3J4d1BUMC9aMXEveXc9PSIsInZhbHVlIjoiWStWcTB5Y3JpdXZFVUlBQ1gxTnhuQT09IiwibWFjIjoiOTk0ODhmOTNmNzc1YWVmNzgxYTFhN2MzY2I2ODEyOTNjMDVhY2ZiM2U0NzQxZDBhNjg3YzIwNTVmMDYxOTQ1YiIsInRhZyI6IiJ9",
+                 "cardBillingAddress": "eyJpdiI6InN4QjNIUExWdVRFNEJJTXRsRmhLc2c9PSIsInZhbHVlIjoiWnZkZ1RqOE1zSncrY1dlM3lLZEhNeE5qMGFmTy9tbWlGNFY3MVRmMTlHND0iLCJtYWMiOiI1ZWIwMmE5YTUwMTNmYTA5YjNjM2I1NjlkNGNhOWE4ZjM3OWJmNTdhYWM5ZTIyZjJjZTNiOGEwOWU1ZjAxOGRiIiwidGFnIjoiIn0=",
+                 "cardCity": "eyJpdiI6IjMvZFV2VjVCRmV0M1ZaOXVSdkxoNmc9PSIsInZhbHVlIjoidWtJVDFHOElBUENkenhpSUtvZ2NzQT09IiwibWFjIjoiZGM5Nzg2MTc2NzM0ZjZhM2NmOTdlZmRmOGM2NzczMjFkYjA2ZGNmNjY1ZjQ0ZmQ2Y2QzNGM4YjFjOTYxZDcyZCIsInRhZyI6IiJ9",
+                 "cardState": "eyJpdiI6Ik5IZndaNHkrQ0h6cWFnTXNzYVdadVE9PSIsInZhbHVlIjoiQSt0UjYvejRUVTFuWjRmRGdnOGpMdz09IiwibWFjIjoiMWVlNGI2ZDY5MWIwZWE4MWE0NGM3Nzg3ZGRkNzJlZjY2YWZiMjhlOWExODZmMTgwODBmMzM2NjA3Yzc1YzY2NSIsInRhZyI6IiJ9"
+             },
+             "companyId": "UNITYCRM0021"
+         }```
+[2026-01-30 02:06] U086NTVN7K3: Order activation ka payload bhejna
+[2026-01-30 02:09] U086NTVN7K3: "/Pre-paid/OrderActivation"
+[2026-01-30 02:10] U0875NHT5FW: CustomerId
+         zipCode
+[2026-01-30 02:11] U086NTVN7K3: txn id , nahi h, ........to txn Id kahan bhejna h...
+[2026-01-30 02:11] U086NTVN7K3: 
+[2026-01-30 02:13] U0875NHT5FW: Pre-paid/subscription mein bhejna h docs mein likha h
+[2026-01-30 02:14] USLACKBOT: 
+[2026-01-30 02:18] U0875NHT5FW: Pre-paid/subscription
+         CustomerId
+         transactionId
+         billingPeriod
+         totalAmount
+[2026-01-30 02:33] U086NTVN7K3: ```this error come in orderActivation Api :{
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": {
+                 "message": "Sim yet to be allocate."
+             },
+             "Token": null
+         }```
+[2026-01-30 02:36] U086NTVN7K3: robin are u there?
+[2026-01-30 02:46] U0875NHT5FW: yes
+[2026-01-30 02:46] U086NTVN7K3: are u there
+[2026-01-30 02:46] U0875NHT5FW: looking
+[2026-01-30 02:46] U086NTVN7K3: ok
+[2026-01-30 02:47] U0875NHT5FW: customerid?
+[2026-01-30 02:47] U086NTVN7K3: 50
+[2026-01-30 02:48] U0875NHT5FW: cehck now?
+[2026-01-30 02:49] U086NTVN7K3: 
+[2026-01-30 02:49] USLACKBOT: 
+[2026-01-30 02:50] U086NTVN7K3: 
+[2026-01-30 03:36] U086NTVN7K3: robin ek bar payload dekhna iska :
+         Pre-paid/subscription
+         CustomerId
+         transactionId
+         billingPeriod
+         totalAmount
+         
+         isma simType payload nhi h kya , kyunki yahan user choose kar rha h , esim or physical
+[2026-01-30 03:38] U0875NHT5FW: nope
+[2026-01-30 03:39] U086NTVN7K3: ok
+[2026-01-30 03:40] U086NTVN7K3: aur ye dono payload kiska h,
+         billingPeriod
+         totalAmount
+         
+         user se plan select karwana h , ?
+[2026-01-30 03:40] USLACKBOT: 
+[2026-01-30 03:42] U086NTVN7K3: are u there
+[2026-01-30 03:49] U086NTVN7K3: robinnnnn,
+[2026-01-30 03:50] U086NTVN7K3: if simtype is not in payload , then what is the meaning of selection of esim or physical
+[2026-01-30 04:18] U0875NHT5FW: Maybe earlier we select sim type
+[2026-01-30 16:51] U086NTVN7K3: <https://meet.google.com/xpg-ykgw-dry>
+[2026-01-30 21:15] U086NTVN7K3: Pre-paid/OrderPortIn
+[2026-01-30 21:16] U086NTVN7K3: OrderPortInUpdate
+[2026-01-30 22:01] U086NTVN7K3: Use Update Port-In endpoint in instead of Activate Port-In.
+[2026-01-30 22:05] U086NTVN7K3: ```{
+             "portInMdn": "6282896673",
+             "CustomerId": 50,
+             "zipCode": "31031",
+             "ospAccountNumber": "352398204859716",
+             "ospAccountPassword": "8342",
+             "address1": "176 Fox Rd",
+             "zip": "31031",
+             "city": "MACON",
+             "state": "GA",
+             "companyId": "UNITYCRM0021"
+         }```
+[2026-01-30 22:06] U086NTVN7K3: ```{
+             "Status": false,
+             "error": {
+                 "currentStep": 44,
+                 "nextStep": "",
+                 "portIn": "Failed",
+                 "error": {
+                     "code": "106",
+                     "message": "Sim is not valid.",
+                     "description": " The Sim was not found in the system. ",
+                     "partnerTransactionId": "26b4228c-2738-4e70-9d42-bb2f895de6b2"
+                 }
+             },
+             "Token": null
+         }```
+[2026-01-30 22:09] U0875NHT5FW: 6282896673
+[2026-01-30 22:10] U0875NHT5FW: 7067503473
+[2026-01-30 22:46] U0875NHT5FW: isActualPlanAmount : false
+[2026-02-03 22:34] U0875NHT5FW: 
+[2026-02-03 22:36] U0875NHT5FW: globalSearchV2
+[2026-02-09 23:07] U086NTVN7K3: robin isko sahi kar sakte ho
+[2026-02-09 23:07] U0875NHT5FW: let me check
+[2026-02-09 23:09] U0875NHT5FW: customerid?
+[2026-02-09 23:11] U0875NHT5FW: activation code?
+[2026-02-09 23:11] U086NTVN7K3: act code: "114088"
+[2026-02-09 23:13] U0875NHT5FW: customerid?
+[2026-02-09 23:14] U086NTVN7K3: for ValidateCode api , customerId not required
+[2026-02-10 01:15] U0875NHT5FW: update access have been removed on my side on ombee ... will have to ask irfan sir ... i got the scenario which you stated
+[2026-02-10 01:16] U0875NHT5FW: ask irfan sir to update the column OrderStatusId to 5
+[2026-02-10 01:16] U0875NHT5FW: in Ombee db
+[2026-02-10 20:29] U086NTVN7K3: <https://meet.google.com/xqz-ubjp-ere>
+[2026-02-10 20:38] U086NTVN7K3: {
+             "Status": false,
+             "msgCode": "API004",
+             "message": "No record found",
+             "error": "No record found",
+             "Token": null
+         }
+[2026-02-10 20:40] U0875NHT5FW: request payload bhejna
+[2026-02-10 22:01] U086NTVN7K3: ```{
+             "CustomerId": 50,
+             "amount": 35,
+             "creditCard": {
+                 "cardNumber": "eyJpdiI6IkxWMVE0SmU5WEI3M0ZiTE9Eb3p6V3c9PSIsInZhbHVlIjoiV2Nac2QrZHZaaEFTTWMzRzFwemhwWndKUXFoRC93d0Uzck5UR0VuckhYND0iLCJtYWMiOiI0ZTMyMzRkMzczNGIxMDdkNTdmMTBkYjlmNjZkYzQ1N2E2OThkOGEwYzE1MmQyZGUyNDhjMWE5NDdkMGRjZmMxIiwidGFnIjoiIn0=",
+                 "expirationDate": "eyJpdiI6IjkzYVJEcUg3WnNQc3pic3M4cmVZc0E9PSIsInZhbHVlIjoiZzBiUVFmeXZXMG5EN2I5S3Z3RDlvQT09IiwibWFjIjoiNmUxNzY4MmRmN2NlOGI0ZWY1ZWY5NWFhYjIxMTE1YzM5M2ZiMGEwNzNhMDBkZDI1Y2RhNDAyYjQ2MDc2Y2JlMSIsInRhZyI6IiJ9",
+                 "cardCode": "eyJpdiI6IlFZc3FTenFJc2ZtbEE3eTFOSWI4YlE9PSIsInZhbHVlIjoiV1pzZTlaczNuQjdDaytwWUxMUFFWUT09IiwibWFjIjoiMzAwZDk3MzZjNzJjOWI4ODJjYjQ1YWNjMjYzOGYzMDM3OGE0NzAyNzRlNjJjOTExOWYwNGNhNmJlMjBkMDA4ZSIsInRhZyI6IiJ9",
+                 "nameOnCard": "eyJpdiI6IllMaTNZbmNyZXFIRWQ3MHdxVXF3Znc9PSIsInZhbHVlIjoiV1c5UHo1YWgxeWkzODdtaGdaVkdNZz09IiwibWFjIjoiODNlZmEwM2UyMTRmMjhjZjQ5OGQyNmNhYTc1ZWE1NTU3YzY2OWRiM2I1NTBlNGZmMzlhZjA5ZGU3MmE4OGI0ZiIsInRhZyI6IiJ9",
+                 "cardZipCode": "eyJpdiI6IlByb0ltc1pDOVM0UjRTeDd4MDlPS2c9PSIsInZhbHVlIjoiSjExd2RoK2xrRUFyN2h4anVQbGdwQT09IiwibWFjIjoiZmQ2MTZlZGYzNTk2ZGM2YmNhZmMzZTAyMjlhYWRlYzE1YThmNWRlNTBhNTQ0MDc2NDdmMzBjNDFlM2JhMzUyNSIsInRhZyI6IiJ9",
+                 "cardBillingAddress": "eyJpdiI6InQ4dXJPTHZOckpnYnZjZ3grNHV0Unc9PSIsInZhbHVlIjoiVFJNVFlRNVo4Z21RSWF4Nnk3VllxQjJHV29HdU1yTkNsUlRVdENrSUZzVT0iLCJtYWMiOiI5Yzk5MDcyYmFkNDEyNmQwNWVhYWM4N2M3MjM2MTk1NzEyN2VhY2IzZmRmZTk1MjNjZGUyZDJmNWI3ZTlkNzAzIiwidGFnIjoiIn0=",
+                 "cardCity": "eyJpdiI6IkZsS01hMjVIWDZaRWJObG4rckxPalE9PSIsInZhbHVlIjoiTG1PVWlkc1J6VjZlOXV5Mm9Oc1RkUT09IiwibWFjIjoiYmVmYjBhYmFjMmU2ZmQzZTg1YjE5ZTMxOGI5ZjdiODQ0NDE4Njg0NjY5MDlmM2ZhYWRmNTZmNTMzYjEwN2U1ZiIsInRhZyI6IiJ9",
+                 "cardState": "eyJpdiI6IlQ4cDRxRXROLzZQd3c0SmF6cE1JZnc9PSIsInZhbHVlIjoiRlNZUHlxMkUzSjQwOEthakNabE96Zz09IiwibWFjIjoiYTAyMmY2ODczYmE3N2EyY2RjMjI5YmY0ZjNkNTQyODE3OTQ4MDcxOTA4ODZkNTRmMTdmMTVjODM4ZjJkZmQ3YSIsInRhZyI6IiJ9"
+             },
+             "companyId": "UNITYCRM0021"
+         }```
+         
+[2026-02-11 19:16] U086NTVN7K3: <https://app.asana.com/1/1208184324533131/task/1213202347353128>
+[2026-02-17 22:18] U0875NHT5FW: *IRFAN ALI*  [1:32 AM]
+         <https://unity-lifeline-buyflow-git-staging-pixelters-projects.vercel.app/pages/buyflow>
+[2026-02-19 21:15] U086NTVN7K3: ENCRYPTION_KEY=84917230561793825106482937512345
+[2026-02-19 23:16] U086NTVN7K3: the api gives successful response but instead 200 OK status its gives '502 Bad gateway', see this and fix it
+         API: api/integration/getDeafultSubscriptionType (GET)
+[2026-02-19 23:32] USLACKBOT: This message was deleted.
+    [2026-02-19 23:32] U086NTVN7K3: fixed
+    ---end thread---
+[2026-02-20 00:28] U086NTVN7K3: Need to append this section 'success?session_id=cs_test_c1TASnbgxJssNAlQwumcznRunpYyZbM4KF5oXn64FJZQ1gwOzC370J3x3D', after the origin in which we are passing in the payload , after coming from stripe checkout
+[2026-02-20 01:50] U086NTVN7K3: 
+[2026-02-20 12:49] U0875NHT5FW: connect when available!
+[2026-02-20 12:50] U0875NHT5FW: in ombee i am not able to click proceed to pay button in buyflow !
+[2026-02-20 15:24] U0875NHT5FW: for buyflow ombee POST {{host}}/integration/getDeafultSubscriptionType pass amount as you were passing earlier no need to change request payload
+         only the response for /getDeafultSubscriptionType  is changed
+[2026-02-20 20:00] U086NTVN7K3: i sent zipCodeId and remove the zipCode parameter , then why this come
+         ```{
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": {
+                 "service.zipCode": [
+                     "The service.zip code field is required."
+                 ],
+                 "mailing.zipCode": [
+                     "The mailing.zip code field is required."
+                 ]
+             },
+             "Token": null
+         }```
+[2026-02-23 17:00] U086NTVN7K3: Hi Robin , uss din kaam ho gya tha?
+[2026-02-23 17:04] U0875NHT5FW: Ha
+[2026-02-23 17:05] U086NTVN7K3: ok , perfect
+[2026-02-24 22:51] USLACKBOT: 
+[2026-02-24 23:03] U086NTVN7K3: Hard refresh and check now
+[2026-02-25 00:45] U086NTVN7K3: ye error dekhna , pravendra sir bol rahe tumhe contact karne ko : Got Internal Server Error , when calling this api : <https://api-prepaid-omb.edgebss.com/api/Pre-paid/GetDeviceCompatibility>
+         image.png
+[2026-02-25 01:05] U0875NHT5FW: hit krna again
+[2026-02-25 01:06] U086NTVN7K3: same error
+[2026-02-25 01:07] U0875NHT5FW: payload kya h?
+[2026-02-25 01:07] U086NTVN7K3: {
+             "CustomerId": 50,
+             "imei": "357681610088714",
+             "companyId": "UNITYCRM0021"
+         }
+[2026-02-25 01:08] U086NTVN7K3: pahle chal rha th a, kal se nhi chal rha
+[2026-02-25 01:10] U0875NHT5FW: wait dekhta
+[2026-02-25 03:27] U0875NHT5FW: fixed
+[2026-02-25 09:20] U086NTVN7K3: API gives successful response, but got 502 bad gateway:
+[2026-02-25 09:21] U086NTVN7K3: when i call again 2nd times , then it is working fine
+[2026-02-25 09:23] U086NTVN7K3: order activation api , get error 'api/Pre-paid/OrderActivation'
+[2026-02-25 09:26] U0875NHT5FW: Please provide payload for this
+[2026-02-25 09:31] U086NTVN7K3: maine pravender sir ko message kiya h , mujhe laga tum available ho nhi issliye
+         {
+             "CustomerId": 50,
+             "zipCode": "12345",
+             "companyId": "UNITYCRM0021"
+         }
+[2026-02-25 09:31] U086NTVN7K3: ek aur baat iss api ki jarurat h kya , agar payment gateway integrate ho gay h to
+[2026-02-25 09:31] USLACKBOT: 
+[2026-02-25 19:50] USLACKBOT: 
+[2026-02-25 19:51] U0875NHT5FW: did the /subscription endpoint worked?
+[2026-02-25 19:53] U086NTVN7K3: OrderActivation hi work nhi kr rhi....to subscription kahan se check karunga....pravendra sir kaam ksr rahe hain ussprr
+[2026-02-25 19:54] U0875NHT5FW: sure! chill!
+[2026-02-25 23:10] U086NTVN7K3: robin connect: <https://meet.google.com/ssx-fmxn-rut>
+[2026-02-26 01:32] U086NTVN7K3: mike off kar lo
+[2026-02-26 03:02] U0875NHT5FW: "trialOccurrences"
+[2026-02-26 03:17] U0875NHT5FW: GET Customer/GetPortInStatus
+         CustomerId
+         iccid
+[2026-02-26 03:58] U086NTVN7K3: Illuminate\Database\QueryException: SQLSTATE[42S22]: Column not found: 1054 Unknown column &amp;#039;IsActve&amp;#039; in &amp;#039;field list&amp;#039; (Connection: mysql, SQL: update `tbl_portins` set `IsActve` = 0, `IsFailed` = 1 where `id` = 24139) in file /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 829
+[2026-02-26 04:03] U086NTVN7K3: Illuminate\Database\QueryException: SQLSTATE[42S22]: Column not found: 1054 Unknown column &amp;#039;IsFailed&amp;#039; in &amp;#039;field list&amp;#039; (Connection: mysql, SQL: update `tbl_portins` set `IsActive` = 0, `IsFailed` = 1 where `id` = 24139) in file /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/vendor/laravel/framework/src/Illuminate/Database/Connection.php on line 829
+[2026-02-26 20:58] U0875NHT5FW: Activation flow completed?
+[2026-02-26 20:59] U086NTVN7K3: yes functionality wise completed , a few changes still but from frontend side not backend side ......
+[2026-02-26 20:59] U0875NHT5FW: Great !
+[2026-02-26 21:00] U086NTVN7K3: Robin , ye staging pr cors error aa rha h , dekhna ek baar  "<https://identity-stg.aqsatel.com/api/CAS/login>"
+[2026-02-26 21:00] U0875NHT5FW: yes irfan sir is working on this issue!
+[2026-02-26 21:00] U086NTVN7K3: ok
+[2026-02-26 21:06] U0875NHT5FW: {{host}}/Pre-paid/OrderActivation
+         Job-Stopped for Transaction Payment{
+             "Status": *true*,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 "MDN": 990129391
+             },
+             "Token": 1
+         }
+         
+         yehi response aata h order activation men?
+[2026-02-26 21:06] U086NTVN7K3: haan almost , mdn ke saath aur bhi kuch aata h
+[2026-02-26 21:06] U0875NHT5FW: okay
+[2026-02-26 21:43] U0875NHT5FW: Lets connect with aabid sir at 10
+[2026-02-26 21:43] U086NTVN7K3: ok
+[2026-02-26 21:58] U086NTVN7K3: <https://meet.google.com/cjy-gtxv-mrn>
+[2026-03-09 21:33] U086NTVN7K3: look this username and password accepted in ativation flow , but get error in my account:
+         api: <https://api-prepaid-omb.edgebss.com/api/Authorization/authUserLogin>
+    [2026-03-09 21:45] U086NTVN7K3: activation flow:
+             api: <https://api-prepaid-omb.edgebss.com/api/Pre-paid/AccountPassword>
+    ---end thread---
+[2026-03-11 21:33] U086NTVN7K3: getdefaultsubscribtionType api has typo error
+[2026-03-12 20:31] U086NTVN7K3: give me payload of ;'/api/Search/Advance'
+[2026-03-12 20:35] U0875NHT5FW: ```{
+           "companyId": "", //required
+           "userID": 10, //required
+         
+           "CustomerId": null,
+           "enrollmentId": null,
+           "nvApplicationId": null,
+         
+           "firstName": "John",
+           "lastName": "Doe",
+           "states": ["CA", "NV"],
+           "zipCode": "89101",
+           "status": ["completed", "shipped"],
+         
+           "perPage": 10,
+           "page": 1,
+         
+           "orderType": "NEW",
+           "fromDate": "2026-01-01",
+           "toDate": "2026-03-01"
+         }```
+    [2026-03-13 23:47] U086NTVN7K3: ΓÇó ordertype field should be array
+             ΓÇó address,contantno, not being passed
+             ΓÇó status should be of customer account not order status
+             ΓÇó account type not being passed like postpaid and prepaid like
+    [2026-03-17 02:41] U0875NHT5FW: {
+               "companyId": "REQUIRED",
+               "userID": 0,
+             
+               "perPage": 10,
+               "pageName": "page",
+               "page": 1,
+             
+               "enrollmentId": null,
+               "CustomerId": null,
+             
+               "nladSubscriberId": null,
+               "nvApplicationId": null,
+             
+               "firstName": null,
+               "lastName": null,
+               "fullName": null,
+               "customerName": null,
+             
+               "alternateContactNumber": null,
+             
+               "states": [],
+               "zipCode": null,
+               "address": null,
+             
+               "status": [],
+               "accountType": [],
+             
+               "mdn": null,
+             
+               "orderType": [],
+               "orderId": null,
+             
+               "fromDate": null,
+               "toDate": null
+             }
+    [2026-03-20 02:42] U0875NHT5FW: 
+    [2026-03-20 02:42] U0875NHT5FW: Also order in desc
+    [2026-03-20 22:08] U086NTVN7K3: in globalSearchV2:
+             ΓÇó need to add all tab.
+             ΓÇó sorting for digit and text both way
+    [2026-03-20 22:18] U0875NHT5FW: 
+    [2026-03-20 22:21] U0875NHT5FW: const TYPE_CALIFORNIA_LIFELINE = '*UCL*';
+             const TYPE_CALIFORNIA_NLAD = '*NLAD*';
+             const TYPE_PREPAID = '*PREPAID*';
+    [2026-03-20 22:28] U0875NHT5FW: orderBy:"asc" / "desc"
+             AdvanceSearch
+             GlobalSearch
+             Search
+    [2026-03-20 22:29] U086NTVN7K3: create a getAccountType or getCustomerType, to show the various account type exist in our system
+    [2026-03-20 23:04] U0875NHT5FW: request parameter *: sortBy*
+             values:(allows frontend to sort values like in asc and desc order by the below)
+             
+             'serialNumber' =&gt; 'orders.id',
+             'orderDate' =&gt; 'orders.CreatedDate',
+             'customerId' =&gt; 'cust.id',
+             'firstName' =&gt; 'personal_info.FirstName',
+             'lastName' =&gt; 'personal_info.LastName',
+             'status' =&gt; 'customerStatus.Name',
+             'enrollNumber' =&gt; 'enroll.EnrollNumber',
+             
+             
+             Bydefault the sorting happens based on customerId
+    [2026-03-23 03:52] U0875NHT5FW: 
+    [2026-03-23 03:52] U0875NHT5FW: for advance search
+    [2026-03-23 04:04] U0875NHT5FW: 
+    [2026-03-23 04:04] U0875NHT5FW: for Customer/search
+    [2026-03-23 04:14] U0875NHT5FW: Customer/getCustomerTypes
+             
+             to provide you with customer types
+    [2026-03-23 19:36] U0875NHT5FW: search
+             advancesearch
+             globalsearchv2
+             sort in the basis of regex pattern
+    ---end thread---
+[2026-03-23 14:02] U086NTVN7K3: api/orders/orderActivityLogTimeline
+[2026-03-23 14:02] U086NTVN7K3: 
+[2026-03-23 14:04] U086NTVN7K3: 
+[2026-03-23 17:48] U0875NHT5FW: <https://be2a-103-49-232-150.ngrok-free.app>
+[2026-03-23 17:50] U0875NHT5FW: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vMTI3LjAuMC4xOjgwMDEvYXBpL0F1dGhvcml6YXRpb24vYXV0aGVudGljYXRlIiwiaWF0IjoxNzc0MjY4NDAxLCJleHAiOjE3NzQyOTg0MDEsIm5iZiI6MTc3NDI2ODQwMSwianRpIjoibzNWYlpmTjdsenA4WUE1diIsInN1YiI6IjEiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.cFOXp7GSXHjwRlc5RO1EpKdI1rA3-MyGsFoSYl5e4dc
+[2026-03-23 18:24] U086NTVN7K3: <https://be2a-103-49-232-150.ngrok-free.app/api/CAS/login>
+[2026-03-23 18:25] U0875NHT5FW: IrfanAK01
+[2026-03-23 18:25] U0875NHT5FW: Kjss@8108
+[2026-03-23 18:31] U0875NHT5FW: <https://fb26-103-49-232-150.ngrok-free.app>
+[2026-03-23 19:21] U0875NHT5FW: headers: {
+           'ngrok-skip-browser-warning': 'true'
+         }
+[2026-03-23 21:02] U0875NHT5FW: customerType
+[2026-03-23 23:11] U086NTVN7K3: Add ΓÇ£AllΓÇ¥ tab in search container
+         Show Customer status in Customer tab (same as Subscription tab)
+[2026-03-23 23:11] U086NTVN7K3: 
+    [2026-03-31 01:53] U086NTVN7K3: robin please fix this
+    ---end thread---
+[2026-03-25 20:14] U086NTVN7K3: api/orders/review-details
+[2026-03-30 20:29] U086NTVN7K3: ```/api/integration/frontend```
+         
+[2026-03-30 20:31] U0875NHT5FW: // Parse the response body
+         *var* jsonData = pm.response.json();
+         
+         // Check if Token exists in the response
+         *if* (jsonData.Token) {
+             // Set the environment variable
+             pm.environment.*set*("token", jsonData.Token);
+         
+             // Optional: You can also set other values if needed
+             // pm.environment.set("refreshToken", jsonData.data[0].refreshToken);
+         
+             console.log("Token set successfully: " + jsonData.Token);
+         } *else* {
+             console.log("No token found in response");
+         }
+[2026-03-30 20:35] U0875NHT5FW: {
+             "success": *true*,
+             "data": {
+                 "G_CAPTCHA_SITE_KEY": "6LfAuBgpAAAAAJNyzQNZS1qgS69LVWD37CcmH3D",
+                 "G_CAPTCHA_SECRET_KEY": "6LfAuBgpAAAAAFIf5zPZGy_yI54hAooCunpIrRre",
+                 "sentryAuthToken": "[REDACTED]",
+                 "SENTRY_AUTH_TOKEN": "[REDACTED]",
+                 "REVERB_APP_KEY": "l1ylkjx1fe40lqlskwce"
+             }
+         }
+[2026-03-30 22:17] U0875NHT5FW: Done wajid sir id is working for unity staging
+[2026-03-31 18:15] U086NTVN7K3: <https://www.figma.com/design/WJrRmQWpDrWKHrG8wTRZik/Telco-Edge?node-id=0-7&amp;p=f&amp;t=x4w7NDZYgBGkQ0Xj-0>
+         
+         go to Platforms UIs Components
+[2026-03-31 21:20] U086NTVN7K3: add this in response 'priorityStatus' in globalSearchV2 in ticket tab
+[2026-04-04 21:32] U086NTVN7K3: Hii Robin,
+         
+         Iss api ka payload send kar paoge?
+         
+         ```api/v2/tickets/analytics```
+[2026-04-04 21:32] U0875NHT5FW: wait
+[2026-04-04 21:32] U086NTVN7K3: ok
+[2026-04-04 21:33] U0875NHT5FW: ```"assigneeId": ```
+[2026-04-04 21:35] U086NTVN7K3: ok
+[2026-04-04 21:52] U086NTVN7K3: look from this api :
+         ```api/v2/tickets/analytics
+         
+         payload:
+         {
+         assigneeId: 9078
+         companyId: UNITYCRM0021
+         userID : 9078
+         }
+         
+         and response:
+         {
+             "pendingApplications": 0,
+             "assignedTickets": 5,
+             "resolvedToday": 0,
+             "pctChange": {
+                 "pending": 0,
+                 "assigned": 0,
+                 "resolved": 0
+             }
+         }```
+         means assignedTickets is 5 , but when we trying to get the ticket details
+         
+         ```with this api : api/v2/tickets/getTicket
+         
+         having payload :
+         {
+         statusId: 7
+         assigneeId: 9078
+         companyId: UNITYCRM0021
+         userID : 9078
+         }
+         
+         and response is :
+             "Status": true,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 "tickets": [],
+                 "pagination": {
+                     "total": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 }
+             },```
+         there should be 5 tickets returned from api , but currently not , Can you tell me why?
+    [2026-04-04 22:08] U086NTVN7K3: <https://app.asana.com/1/1208184324533131/project/1210522062956444/task/1213945980386969?focus=true>
+    ---end thread---
+[2026-04-08 00:16] U086NTVN7K3: api/Customer/getCustomerTypes
+    [2026-04-08 21:06] U086NTVN7K3: {
+               "Status": true,
+               "data": [
+                 {
+                   "id": 1,
+                   "Name": "Lifeline"
+                 },
+                 {
+                   "id": 2,
+                   "Name": "Broadband"
+                 },
+                 {
+                   "id": 3,
+                   "Name": "Postpaid"
+                 }
+               ]
+             }
+    ---end thread---

@@ -1,0 +1,45 @@
+Date	Task	Type	Endpoint/Area	Project	Section	Status	Assignee	Created By	Asana Link
+2025-05-02	advance search api bugs	Bug Fix		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1210142434081109
+2025-05-16	Resource permission issue 	Bug Fix		OSS	Staging	Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1210266901321319
+2025-06-03	Add TopupTypeCode to GetTopUps API Response	Enhancement	/api/MyAccount/GetTopUps	OSS	Staging	Completed	wajidirshad92@gmail.com	Aadil Khan	https://app.asana.com/0/0/1210451412369444
+2025-06-24	non-sync api behaviour	Other		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1210624966200687
+2025-07-02	System setting APIs Fixes	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1210687636007295
+2025-07-02	We need Apis for Combo type and  list of Applications 	Other				Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1210687636007297
+2025-07-07	Tags Manager api modifications	Other	/api/tickets/createTag	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1210732842661862
+2025-07-11	Feature Request: Add Dashboard Filter by TransactionTypeCode	Bug Fix		Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1210774678080653
+2025-07-11	Need to improve this api : /api/subscription/subscriptionsList	Enhancement	/api/subscription/subscriptionsList	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1210776764259953
+2025-11-04	Global Search Enhancement – Filter Results by Tab, Prioritize Customer-Specific Matches, and Add Match Metadata	Enhancement	/api/orders/globalSearch	Wildly Important Goals	To do	Completed	Robin	Rajnish	https://app.asana.com/0/0/1211839032816810
+2025-12-08	API Endpoint for Dashboard Statistics	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1212342443363925
+2025-12-08	API for Fetching New Tickets List	Enhancement				Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1212342443363928
+2025-12-15	pagination issues 	Bug Fix	api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Rajnish	https://app.asana.com/0/0/1212456451213422
+2025-12-16	Date filter not works in  api/orders/getOrderMetrics	Bug Fix	api/orders/getOrderMetrics			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212478242048998
+2025-12-17	Add date range for each metrics in api/orders/getOrderMetrics 	Enhancement	api/orders/getOrderMetrics			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212498786105910
+2025-12-18	Add isExport Parameter to api/system/getFiles for Export Functionality	Enhancement	api/system/getFiles			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212519153621836
+2025-12-26	pagination issue	Bug Fix	api/system/agents-list			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212591047026405
+2025-12-26	Add pagination data in api response	Enhancement	api/system/groups-list			Completed	Robin	Rajnish	https://app.asana.com/0/0/1212591047026412
+2025-12-27	Naming convention of API Response	Other	/api/dashboard/executiveDashboard			Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1212598872072554
+2025-12-27	Api error in getEligibilityInfo	Bug Fix	/api/Customer/getEligibilityInfo?CustomerId=112&companyId=UNITYCRM0021&userID=88			Completed	ALI Outworker	Rajnish	https://app.asana.com/0/0/1212598872072562
+2025-12-27	Add total order growth percentage	Enhancement				Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1212598872072565
+2025-12-27	frequency DAILY is not working	Bug Fix				Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1212598872072570
+2025-12-30	Need two varient of cmds ORDERS	Other				Completed	wajidirshad92@gmail.com	Rajnish	https://app.asana.com/0/0/1212583872104562
+2026-01-06	Api Error in Customer/CustomerStatus	Bug Fix	/api/Customer/CustomerStatus			Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1212665307220213
+2026-01-06	Api response modification in Customer/GetPlansDetails	Enhancement				Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1212665307220214
+2026-01-09	Customer not found in Customer/adhoc/invoices 	Enhancement	/api/Customer/adhoc/invoices			Completed	ALI Outworker	Aadil Khan	https://app.asana.com/0/0/1212716428459911
+2026-01-15	Api missing in mingle production env 	Other	/api/v2/tickets/getTicket			Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1212827417069662
+2026-02-03	Tickets date range api issue 	Bug Fix	api/tickets/getTicketsByStatus			Completed	ALI Outworker	Aadil Khan	https://app.asana.com/0/0/1213055143494369
+2026-02-05	api/Customer/getActivityInfo	Other	api/Customer/getActivityInfo			Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1213134539224722
+2026-02-17	Secure Refresh Token Handling in Laravel Backend	Enhancement				Completed	ALI Outworker	Aadil Khan	https://app.asana.com/0/0/1213309499410391
+2026-02-24	API Enhancement Request – Support Icon Upload for Resources	Enhancement				Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1213418535119047
+2026-03-10	Api response typo err and Customer userName static	Other		Ui UX Review	To Do 	Completed	ALI Outworker	Aadil Khan	https://app.asana.com/0/0/1213601595074886
+2026-03-10	Activity api response update need to add the customer details in response 	Enhancement	api/Customer/getActivityInfo	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1213601595074892
+2026-03-11	DisplayPrice Format Inconsistent in API Response	Other				Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1213612654493343
+2026-03-13	Bulk process export api 404	Other	/api/bulk-operations/export?operationCode=BULK_SIM_SWAP&page=1&pageSize=10&searc	Wildly Important Goals	To do	Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1213643628612215
+2026-03-13	Rearrange and update the title of tickets 	Enhancement				Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1213645830767693
+2026-03-14	CORS error in https://prepaid.unitywireless.com/generate-link/112	Bug Fix		Ui UX Review	 🏁 Complete	Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1213650617032726
+2026-03-16	Implement SSN/DOB masking w/ permissioned View; ensure backend supports full values	Other	/api/Customer/getCustomerPersonalInfo	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Aadil Khan	https://app.asana.com/0/0/1213697795252978
+2026-03-19	Port-in , port out date filter not working 	Bug Fix	/api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1213737121501328
+2026-03-19	Return created by Name 	Other	/api/system/getStagingRecords/4332?			Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1213737121501333
+2026-04-01	Fix Search Filter Issue manage user and manage agent 	Bug Fix				Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1213896507303311
+2026-04-02	User Status Not Updating in View API	Enhancement	/api/unity/update-user/1710050			Completed	wajidirshad92@gmail.com	Mihir Gupta	https://app.asana.com/0/0/1213911253566318
+2026-04-06	Update the logic for api/system/agents-list-no-page to send only active agent list 	Enhancement	api/system/agents-list-no-page	AI Powered CRM - TIBSS V2	To Do	Completed	wajidirshad92@gmail.com	Aadil Khan	https://app.asana.com/0/0/1213947467214344
+2026-04-13	Toal amount and item amount mismatch 	Other	api/transactions/viewInvoice/17905	OSS	Staging	Completed	wajidirshad92@gmail.com	Aadil Khan	https://app.asana.com/0/0/1214037067393652

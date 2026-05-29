@@ -1,0 +1,11 @@
+Date	Change	Endpoint	Dependency
+2025-06-03	Add TopupTypeCode field to response (keep existing TopupTypeID)	api/MyAccount/GetTopUps	Also apply to Mingle staging
+2025-08-06	Build custom payment nonce — save encrypted card details (cardNumber, cardCode, expirationDate) using backend encrypt/decrypt helpers	Payment nonce / card storage APIs	Backend encrypt/decrypt helpers from userOnboarding module
+2025-09-04	Fix customerID filter not working in ticket list API	Ticket list API	None
+2026-02-10	Add orderType (array) and orderStatus filters; fix payload variable spelling (orderType, orderStatus)	shipmentOrders API	None
+2026-02-11	Fix count mismatch — add provision=pending condition to match ordersCountByType logic	shipmentOrders API	ordersCountByType API
+2026-02-12	Proposed: create new dedicated API for shipmentOrders page (stop sharing ordersCountByType which is used on another page)	New shipment orders count API	ordersCountByType (shared, should not be modified)
+2026-03-31	Fix API issue; code merged to development branch (Unity staging)	Unspecified API (discussed via call)	Branch: development (Unity staging)
+2026-04-06	Add createdById optional filter — filters tickets created by logged-in user	api/tickets/getTicketsByStatus	None
+2026-04-06	Deprecate agentId filter — use assigneeId instead for assigned tickets	api/tickets/getTicketsByStatus	None
+2026-04-07	Add new created_by_me object in response with own ticket cards (separate from Open, New, Resolved); created_by_me tickets excluded from other groups; same filters apply	api/tickets/getTicketsByStatus	None

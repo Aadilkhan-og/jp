@@ -1,0 +1,1420 @@
+[2025-01-02 22:30] U0875NHT5FW: Robin joined Slack ΓÇö take a second to say hello.
+[2025-01-13 20:30] U086A7MS6TU: <https://meet.google.com/vkw-ovsj-hfn?authuser=0>
+[2025-03-19 22:59] U086A7MS6TU: cardAuthorization
+[2025-03-19 23:57] U0875NHT5FW: 'cardNumber' => 'required:|digits:16',
+                         'expirationDate' => 'required|date_format:Y-m',
+                         'cardCode' => 'required|digits_between:3,4',
+                         'nameOnCard' => 'required|string|max:255',
+                         'cardZipCode' => 'required|string|max:10',
+                         'cardBillingAddress' => 'required|string|max:255',
+                         'cardState' => 'required|string',
+                         'cardCity' => 'required|string|max:255'
+[2025-03-19 23:57] U086A7MS6TU: thank you
+[2025-06-19 21:51] U086A7MS6TU: tickets/update/
+[2025-06-19 21:51] U086A7MS6TU: tickets/single-ticket
+[2025-06-19 21:53] U0875NHT5FW: \/create
+         'Title' =&gt; 'required|string|max:255',
+                    'CustomerId' =&gt; 'required|integer|exists:tbl_customers,id',
+                             'AssignmentType' =&gt; 'required|string',
+                             'CreatedBy' =&gt; 'required|integer',
+[2025-06-19 21:55] U0875NHT5FW: tickets/update/
+         'AssignmentType' =&gt; 'required|string',
+         'UpdatedBy' =&gt; 'required|integer',
+         
+         \/add-ticket-comment/
+         'CommentText' =&gt; 'required|string',
+                             'IsInternalNote' =&gt; 'required|boolean',
+                             'CreatedBy' =&gt; 'required|integer',
+[2025-10-10 18:51] U086A7MS6TU: 
+[2025-10-15 21:39] U0875NHT5FW: \/stripe/createCustomerSession
+         
+         {
+             "companyId" : "UNITYCRM0021",
+         
+             "origin" : "<http://localhost:8003>"
+         }
+[2025-10-16 19:19] U086A7MS6TU: {
+           "Status": false,
+           "msgCode": "API001",
+           "message": "Validation errors",
+           "error": {
+             "status": false,
+             "error": "Error in findOrCreateCustomer: No such PaymentMethod: 'cs_test_c1eUDTGXdSxvVICY6WKqiwsNmEk77CNjnUBDCK8vBPzGSetZCZ7yiHWcRW'"
+           },
+           "Token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL2FwaS1wcmVwYWlkLW9tYi5lZGdlYnNzLmNvbS9hcGkvQ0FTL2xvZ2luIiwiaWF0IjoxNzYwNjE0Mjc2LCJleHAiOjE3NjA3MDQyNzYsIm5iZiI6MTc2MDYxNDI3NiwianRpIjoiWkI0U0lNUktmcWU5dkRUNSIsInN1YiI6IjUiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.aLuSLZQfG77YMQSQDa4y1PeWWSg89yEw8CC9NiVYVxg"
+         }
+[2025-10-16 19:20] U086A7MS6TU: <https://api-prepaid-omb.edgebss.com/api/subscription/11/edit>
+[2025-10-16 21:49] U086A7MS6TU: Sim not attached with this customer
+[2025-10-16 21:56] U086A7MS6TU: 1. {message: "Undefined array key 1", exception: "ErrorException",ΓÇª}
+         2. exception
+         3. : 
+             a. "ErrorException"
+         4. file
+         5. : 
+             a. "/var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/app/Http/Middleware/PaymentMiddlewareV2.php"
+         6. line
+         7. : 
+             a. 202
+         8. message
+         9. : 
+             a. "Undefined array key 1"
+         .
+[2025-10-17 02:29] U0875NHT5FW: uthe ho?
+[2025-10-17 02:42] U0875NHT5FW: Wherever we are charging instantly for an existing customer we use /createCheckoutSession where amount is passed
+         Now there is a slight change for the payload
+         *'customerId'* -&gt; integer
+         pass this extra payload for an existing customer if we are charging instantly
+         Thanks!
+[2025-10-17 18:24] U086A7MS6TU: <https://api-prepaid-omb.edgebss.com/api/Customer/AddCustomerTopUp>
+         {
+           "CustomerId": "1",
+           "companyId": "UNITYCRM0021",
+           "userID": 5,
+           "topUpID": "10",
+           "zipCode": "",
+           "chargeCreditCard": "Y",
+           "taxAmount": 0,
+           "taxIncluded": true,
+           "paymentMethodToken": "cs_test_a1Y9JCdjVWCqVgYeAJInt8HkbIiHGz01S35kUCoMbXvG6Bt4clOsQFrNAy",
+           "address": {
+             "address1": "",
+             "address2": "",
+             "state": "",
+             "city": "",
+             "zip": ""
+           },
+           "createTransactionRequest": {
+             "refId": "123456",
+             "transactionRequest": {
+               "amount": 100,
+               "quantity": 1,
+               "payment": {
+                 "creditCard": {
+                   "cardNumber": "",
+                   "expirationDate": "",
+                   "cardCode": "",
+                   "nameOnCard": ""
+                 }
+               }
+             }
+           }
+         }
+[2025-10-17 20:13] U086A7MS6TU: <https://api-prepaid-omb.edgebss.com/api/>
+[2025-10-17 20:25] U086A7MS6TU: <https://checkout.stripe.com/c/pay/cs_test_c1d6IDBwMQgMiHOe6IKHvdd1IxuS9EI5vbjmBzTszeymcDUqyGH44kf0yX#fidnandhYHdWcXxpYCc%2FJ2FgY2RwaXEnKSdkdWxOYHwnPyd1blpxYHZxWmMxXVxua0JWSkRuXWd8cDZgXGpwNDZRfzU1VDxCQjNMSUsnKSdjd2poVmB3c2B3Jz9xd3BgKSdnZGZuYndqcGthRmppancnPycmY2NjY2NjJyknaWR8anBxUXx1YCc%2FJ3Zsa2JpYFpmamlwaGsnKSdga2RnaWBVaWRmYG1qaWFgd3YnP3F3cGB4JSUl|https://checkout.stripe.com/c/pay/cs_test_c1d6IDBwMQgMiHOe6IKHvdd1IxuS9EI5vbjmBzTszeymcDUqyGH44kf0yX#fidnandhYHdWcXxpYCc%2F[ΓÇª]1qaWFgd3YnP3F3cGB4JSUl>
+[2025-10-17 20:33] U0875NHT5FW: Maxwest07205155
+[2025-10-17 20:33] U0875NHT5FW: TIBSS00113243OMBEE
+[2025-10-17 20:42] U086A7MS6TU: <https://api-prepaid-omb.edgebss.com/api/Customer/SaveDeviceCombos>
+         
+         "foreach() argument must be of type array|object, null given"
+         
+         {
+           "CustomerId": 1,
+           "companyId": "UNITYCRM0021",
+           "userID": 5,
+           "amount": 95,
+           "chargeCreditCard": "Y",
+           "taxAmount": 0,
+           "taxIncluded": true,
+           "paymentMethodToken": "cs_test_a1KSXYzrjS2BZMoVBoEhl8CuVfjKH1kggDAhcCO1yHrp64yNelPqiB1PSe",
+           "subscriptionId": "28",
+           "createTransactionRequest": {
+             "refId": "123456",
+             "transactionRequest": {
+               "amount": 95,
+               "quantity": 1,
+               "payment": {
+                 "creditCard": {
+                   "cardNumber": "",
+                   "expirationDate": "",
+                   "cardCode": "",
+                   "nameOnCard": ""
+                 }
+               }
+             }
+           },
+           "billingAddress": {
+             "address1": "",
+             "address2": "",
+             "zipCode": ""
+           }
+         }
+[2025-10-17 21:16] U086A7MS6TU: 1. exception
+         2. : 
+         3. "ErrorException"
+         4. file
+         5. : 
+         6. "/var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/app/Http/Middleware/ValidatorMiddleware.php"
+         7. line
+         8. : 
+         9. 142
+         10. message
+         11. : 
+         12. "Attempt to read property \"PlanCategoryID\" on null"
+         
+         {
+           "CustomerId": "19",
+           "companyId": "UNITYCRM0021",
+           "userID": 5,
+           "planId": 4890,
+           "chargeCreditCard": "Y",
+           "taxAmount": 0,
+           "taxIncluded": false,
+           "paymentMethodToken": "cs_test_c1LyCZ4bu648MajhKOuagf6PGoQKhtnKfv8Xd9gQf7cTAnDRfLRUFkOVSK",
+           "billingAddress": {
+             "address1": "35 Dolores Street",
+             "address2": "text",
+             "zipCode": "95220"
+           },
+           "createTransactionRequest": {
+             "refId": "123456",
+             "transactionRequest": {
+               "amount": 0,
+               "quantity": 1,
+               "payment": {
+                 "creditCard": {
+                   "cardNumber": "",
+                   "expirationDate": "",
+                   "cardCode": "",
+                   "nameOnCard": ""
+                 }
+               }
+             }
+           }
+         }
+         
+         
+         <https://api-prepaid-omb.edgebss.com/api/Customer/ConvertToPrePaid>
+[2025-10-17 21:36] U086A7MS6TU: 1. {message: "Undefined array key "creditCard"", exception: "ErrorException",ΓÇª}
+         2. exception
+         3. : 
+             a. "ErrorException"
+         4. file
+         5. : 
+             a. "/var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/app/Http/Controllers/API/CustomerController.php"
+         6. line
+         7. : 
+             a. 13980
+         8. message
+         9. : 
+             a. "Undefined array key \"creditCard\""
+         
+[2025-10-18 01:19] U0875NHT5FW: for saveDeviceCombos enpoint /createcheckoutsession is being called
+         Instead /createCustomerSession should be called
+         Please change
+         Thanks!
+[2025-10-18 01:20] U086A7MS6TU: Kispe check kar rhe ho
+[2025-10-18 01:20] U0875NHT5FW: demo.aqsatel ombee
+[2025-10-18 01:20] U0875NHT5FW: crm
+[2025-10-18 01:21] U086A7MS6TU: Uspe nhi h hua hoga
+[2025-10-18 01:21] U086A7MS6TU: Te-crm pe check k karo
+[2025-10-18 01:22] U0875NHT5FW: ok
+[2025-10-18 02:13] U0875NHT5FW: <https://identity.aqsatel.com/api/CAS/login>
+         this is the production being used in te-crm
+         please change
+         <https://identity-stg.aqsatel.com/api/CAS/login>
+[2025-10-18 02:14] U0875NHT5FW: Cors error is being shown
+[2025-10-18 02:31] U086A7MS6TU: Okay
+[2025-10-18 02:33] U086A7MS6TU: Mene kardiya hai
+[2025-10-18 02:34] U086A7MS6TU: Update ho jayega to check karna
+[2025-10-18 03:21] U0875NHT5FW: Working
+[2025-10-18 03:21] U086A7MS6TU: Okay
+[2025-10-22 21:25] U0875NHT5FW: subscription/getAuthorizeNetSubscription
+         add -&gt; 'gatewayId'
+[2025-10-23 19:47] U0875NHT5FW: 
+[2025-10-30 20:51] U086A7MS6TU: <https://manage-api.aqsatel.com/api/Customer/ChangeStatusSystem>
+         
+         {
+           "companyId": "UNITYCRM0021",
+           "userID": "176",
+           "CustomerId": "112",
+           "status": "New"
+         }
+[2025-10-30 20:51] U086A7MS6TU: {
+           "status": [
+             "The selected status is invalid."
+           ]
+         }
+[2025-10-30 20:51] U0875NHT5FW: Active,Restore,Suspend,Deactivated
+[2025-10-30 20:52] U086A7MS6TU: <http://i.aqsatel.com/api/Customer/GetCustomerStatus?companyId=UNITYCRM0021&amp;userID=176|GetCustomerStatus>
+[2025-10-30 21:00] U086A7MS6TU: 1. {status: false, message: "Internal Server Error, please contact support",ΓÇª}
+         2. error
+         3. : 
+             a. "Pusher error: cURL error 7: Failed to connect to 127.0.0.1 port 8007 after 0 ms: Connection refused (see <https://curl.haxx.se/libcurl/c/libcurl-errors.html>) for <http://127.0.0.1:8007/apps/354551/events?auth_key=1smrnm8etum4efaptuyt&amp;auth_timestamp=1761838173&amp;auth_version=1.0&amp;body_md5=d582784a06e2fd9cb9eacb333f8648c3&amp;auth_signature=25597087a6173ddeb184d10fd8ddce6270c243dc4c33e0026eccf1a01a8009f5>."
+         4. message
+         5. : 
+             a. "Internal Server Error, please contact support"
+         6. status
+         7. : 
+             a. false
+         
+[2025-10-30 21:00] U086A7MS6TU: <https://manage-api.aqsatel.com/api/note/112/join>
+[2025-10-30 21:44] U086A7MS6TU: {
+             "status": false,
+             "message": "Internal Server Error, please contact support",
+             "error": "Trying to access array offset on value of type bool"
+         }
+         
+         
+         
+         
+         <https://manage-api.aqsatel.com/api/subscription/536682627/edit>
+         
+         {
+           "cardNumber": "4111111111111111",
+           "cardExpiryDate": "29-12",
+           "cardCode": "1010",
+           "billingInfo": {
+             "firstName": "aadil",
+             "lastName": "outworktech",
+             "address": "Old Broken Bow Highway",
+             "address2": "",
+             "city": "SEQUOIA NATIONAL FOREST",
+             "state": "CA",
+             "zip": "00016",
+             "country": "US"
+           },
+           "CustomerId": "112",
+           "companyId": "UNITYCRM0021",
+           "userID": "176"
+         }
+    [2025-11-04 00:26] U0875NHT5FW: Was this in Unity staging v2 or ombee?
+    [2025-11-04 00:27] U086A7MS6TU: Unity atg
+    [2025-11-06 05:00] U0875NHT5FW: fixed please check
+    ---end thread---
+[2025-11-07 18:39] U086A7MS6TU: <https://manage-api.aqsatel.com/api/Customer/SaveDeviceCombos>
+         {
+           "Status": false,
+           "msgCode": "API001",
+           "message": "Validation errors",
+           "error": "Something is wrong while taking payment",
+           "Token": null
+         }
+[2025-11-07 18:39] U086A7MS6TU: {
+           "CustomerId": "112",
+           "combos": [
+             {
+               "comboId": 4,
+               "products": [
+                 {
+                   "productId": 11
+                 }
+               ]
+             },
+             {
+               "comboId": 31,
+               "products": []
+             }
+           ],
+           "taxIncluded": 1,
+           "taxAmount": 0,
+           "chargeCreditCard": "Y",
+           "createTransactionRequest": {
+             "refId": "1762520522664",
+             "transactionRequest": {
+               "amount": 0.1,
+               "quantity": 2,
+               "payment": {
+                 "creditCard": {
+                   "cardNumber": "4111111111111111",
+                   "expirationDate": "2029-12",
+                   "cardCode": "123",
+                   "nameOnCard": "aadil outworktech"
+                 }
+               }
+             }
+           },
+           "companyId": "UNITYCRM0021",
+           "userID": "176"
+         }
+    [2025-11-07 22:58] U0875NHT5FW: fixed
+    ---end thread---
+[2025-11-07 18:45] U086A7MS6TU: <https://manage-api.aqsatel.com/api/Customer/GetTopUpTaxes?CustomerId=112&amp;topupId=1906&amp;companyId=UNITYCRM0021&amp;userID=176>
+         
+         
+         1. CustomerId
+         2. 112
+         3. topupId
+         4. 1906
+         5. companyId
+         6. UNITYCRM0021
+         7. userID
+         8. 176
+         {
+           "Status": false,
+           "msgCode": "API001",
+           "message": "Validation errors",
+           "error": {
+             "topupId": [
+               "The selected topup id is invalid."
+             ]
+           },
+           "Token": null
+         }
+[2025-11-07 20:22] U086A7MS6TU: AddCustomerTopUp
+[2025-11-10 19:58] U086A7MS6TU: {
+           "CustomerId": "112",
+           "companyId": "UNITYCRM0021",
+           "userID": 176,
+           "combos": [
+             {
+               "comboId": 4,
+               "products": [
+                 {
+                   "productId": 11
+                 }
+               ]
+             }
+           ],
+           "taxIncluded": 1,
+           "taxAmount": 0,
+           "chargeCreditCard": "Y",
+           "customerId": 112,
+           "createTransactionRequest": {
+             "refId": "123456",
+             "transactionRequest": {
+               "amount": 144,
+               "quantity": 1,
+               "payment": {
+                 "creditCard": {
+                   "cardNumber": "4111111111111111",
+                   "expirationDate": "2029-4",
+                   "cardCode": "Mihi",
+                   "nameOnCard": "Aadil khan"
+                 }
+               }
+             }
+           }
+         }
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         
+         {
+           "Status": false,
+           "msgCode": "API001",
+           "message": "Validation errors",
+           "error": {
+             "createTransactionRequest.transactionRequest.payment.creditCard.cardCode": [
+               "The create transaction request.transaction request.payment.credit card.card code field must be a number.",
+               "The create transaction request.transaction request.payment.credit card.card code field must be between 3 and 4 digits."
+             ]
+           },
+           "Token": null
+         }
+[2025-11-10 20:09] U086A7MS6TU: {
+           "CustomerId": "112",
+           "companyId": "UNITYCRM0021",
+           "userID": 176,
+           "combos": [
+             {
+               "comboId": 4,
+               "products": [
+                 {
+                   "productId": 11
+                 }
+               ]
+             }
+           ],
+           "taxIncluded": 1,
+           "taxAmount": 0,
+           "chargeCreditCard": "Y",
+           "customerId": 112,
+           "createTransactionRequest": {
+             "refId": "123456",
+             "transactionRequest": {
+               "amount": 120,
+               "quantity": 1,
+               "payment": {
+                 "creditCard": {
+                   "cardNumber": "4111111111111111",
+                   "expirationDate": "2029-4",
+                   "cardCode": "123",
+                   "nameOnCard": "Aadil khan"
+                 }
+               }
+             }
+           }
+         }
+[2025-12-11 22:45] U0875NHT5FW: ```{
+             "Status": true,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": [
+                 {
+                     "id": 1,
+                     "title": "Open",
+                     "cards": [
+                         {
+                             "id": 5,
+                             "Title": "Testing",
+                             "Description": null,
+                             "TicketTypeID": 2,
+                             "AgentID": 8,
+                             "GroupID": null,
+                             "CustomerID": 1134,
+                             "AssigneeID": 176,
+                             "DepartmentID": null,
+                             "StatusID": 1,
+                             "PriorityId": null,
+                             "AssignmentType": "AGENT",
+                             "CreatedDate": "2024-10-03T15:15:07.000000Z",
+                             "CreatedBy": 176,
+                             "DueDate": "2024-10-03 00:00:00",
+                             "UpdatedDate": "2024-10-04T08:50:32.000000Z",
+                             "UpdatedBy": 176,
+                             "ResolvedBy": null,
+                             "ClosedBy": null,
+                             "IsNotified": 0,
+                             "ClosedDate": null,
+                             "EscalationLevel": null,
+                             "ParentId": null,
+                             "IsCallbackRequired": 0,
+                             "CallbackDate": null,
+                             "CallbackTime": null,
+                             "IsActive": 1,
+                             "IsDeleted": 0,
+                             "TicketDetails": null
+                         },
+                         {
+                             "id": 13,
+                             "Title": "New ticket",
+                             "Description": null,
+                             "TicketTypeID": 2,
+                             "AgentID": 8,
+                             "GroupID": null,
+                             "CustomerID": 112,
+                             "AssigneeID": 174,
+                             "DepartmentID": null,
+                             "StatusID": 1,
+                             "PriorityId": 2,
+                             "AssignmentType": "AGENT",
+                             "CreatedDate": "2024-10-04T12:04:07.000000Z",
+                             "CreatedBy": 174,
+                             "DueDate": "2024-10-12 00:00:00",
+                             "UpdatedDate": "2024-10-04T12:04:07.000000Z",
+                             "UpdatedBy": 174,
+                             "ResolvedBy": null,
+                             "ClosedBy": null,
+                             "IsNotified": 0,
+                             "ClosedDate": null,
+                             "EscalationLevel": null,
+                             "ParentId": null,
+                             "IsCallbackRequired": 0,
+                             "CallbackDate": null,
+                             "CallbackTime": null,
+                             "IsActive": 1,
+                             "IsDeleted": 0,
+                             "TicketDetails": null
+                         }
+                     ],
+                     "total_tickets": 2,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 2,
+                     "title": "In Progress",
+                     "cards": [
+                         {
+                             "id": 4,
+                             "Title": "Parent Tikect 2 in progress status",
+                             "Description": null,
+                             "TicketTypeID": 2,
+                             "AgentID": 40,
+                             "GroupID": null,
+                             "CustomerID": 62,
+                             "AssigneeID": 176,
+                             "DepartmentID": null,
+                             "StatusID": 2,
+                             "PriorityId": 1,
+                             "AssignmentType": "AGENT",
+                             "CreatedDate": "2024-10-03T14:57:31.000000Z",
+                             "CreatedBy": 176,
+                             "DueDate": "2024-10-02 00:00:00",
+                             "UpdatedDate": "2024-10-03T14:57:31.000000Z",
+                             "UpdatedBy": 176,
+                             "ResolvedBy": null,
+                             "ClosedBy": null,
+                             "IsNotified": 0,
+                             "ClosedDate": null,
+                             "EscalationLevel": null,
+                             "ParentId": null,
+                             "IsCallbackRequired": 0,
+                             "CallbackDate": null,
+                             "CallbackTime": null,
+                             "IsActive": 1,
+                             "IsDeleted": 0,
+                             "TicketDetails": null
+                         },
+                         {
+                             "id": 622,
+                             "Title": "Parent Tikect 2 in progress status",
+                             "Description": null,
+                             "TicketTypeID": 2,
+                             "AgentID": 40,
+                             "GroupID": null,
+                             "CustomerID": 43,
+                             "AssigneeID": 176,
+                             "DepartmentID": null,
+                             "StatusID": 2,
+                             "PriorityId": 1,
+                             "AssignmentType": "AGENT",
+                             "CreatedDate": "2024-10-03T14:57:31.000000Z",
+                             "CreatedBy": 176,
+                             "DueDate": "2024-10-02 00:00:00",
+                             "UpdatedDate": "2024-10-03T14:57:31.000000Z",
+                             "UpdatedBy": 176,
+                             "ResolvedBy": null,
+                             "ClosedBy": null,
+                             "IsNotified": 0,
+                             "ClosedDate": null,
+                             "EscalationLevel": null,
+                             "ParentId": null,
+                             "IsCallbackRequired": 0,
+                             "CallbackDate": null,
+                             "CallbackTime": null,
+                             "IsActive": 1,
+                             "IsDeleted": 0,
+                             "TicketDetails": null
+                         }
+                     ],
+                     "total_tickets": 2,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 3,
+                     "title": "Resolved",
+                     "cards": [
+                         {
+                             "id": 1,
+                             "Title": "Parent ticket 1 in open status",
+                             "Description": "Some info",
+                             "TicketTypeID": 2,
+                             "AgentID": 23,
+                             "GroupID": null,
+                             "CustomerID": 112,
+                             "AssigneeID": 176,
+                             "DepartmentID": null,
+                             "StatusID": 3,
+                             "PriorityId": null,
+                             "AssignmentType": "AGENT",
+                             "CreatedDate": "2024-10-03T13:24:20.000000Z",
+                             "CreatedBy": 176,
+                             "DueDate": "2024-10-08 00:00:00",
+                             "UpdatedDate": "2024-10-04T16:29:02.000000Z",
+                             "UpdatedBy": 174,
+                             "ResolvedBy": 174,
+                             "ClosedBy": 176,
+                             "IsNotified": 0,
+                             "ClosedDate": "2024-10-04 06:38:55",
+                             "EscalationLevel": null,
+                             "ParentId": null,
+                             "IsCallbackRequired": 0,
+                             "CallbackDate": null,
+                             "CallbackTime": null,
+                             "IsActive": 1,
+                             "IsDeleted": 0,
+                             "TicketDetails": null
+                         }
+                     ],
+                     "total_tickets": 1,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 4,
+                     "title": "Closed",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 5,
+                     "title": "On Hold",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 6,
+                     "title": "Escalated",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 7,
+                     "title": "Open",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 8,
+                     "title": "In Progress",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 9,
+                     "title": "Resolved",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 10,
+                     "title": "Closed",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 11,
+                     "title": "On Hold",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 },
+                 {
+                     "id": 12,
+                     "title": "Escalated",
+                     "cards": [],
+                     "total_tickets": 0,
+                     "current_page": 1,
+                     "total_pages": 1
+                 }
+             ],
+             "Token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwOi8vbG9jYWxob3N0L2FwaS9BdXRob3JpemF0aW9uL2F1dGhlbnRpY2F0ZSIsImlhdCI6MTc2NTQ3MTUxOSwiZXhwIjoxNzY1NTAxNTE5LCJuYmYiOjE3NjU0NzE1MTksImp0aSI6IkVDZlJSOHNETGdwMzFSdU8iLCJzdWIiOiIxIiwicHJ2IjoiMjNiZDVjODk0OWY2MDBhZGIzOWU3MDFjNDAwODcyZGI3YTU5NzZmNyJ9.y7Aex4NXw1z_th-zblaLQCzDQ9jTM_gcE6OSCizEYe4"
+         }```
+[2025-12-15 21:15] U0875NHT5FW: api/v2/tickets/getTicket
+[2025-12-15 21:40] U0875NHT5FW: check krna
+[2025-12-23 20:52] U0875NHT5FW: 
+[2025-12-23 21:07] U086A7MS6TU: 
+[2025-12-23 21:18] U086A7MS6TU: 
+[2025-12-23 21:33] U0875NHT5FW: Thanks
+[2025-12-26 21:32] U086A7MS6TU: [REDACTED]
+[2025-12-31 16:24] U086A7MS6TU: {
+           "Status": false,
+           "msgCode": "API001",
+           "message": "Validation errors",
+           "error": "XmlNodeConverter cannot convert JSON with an empty property name to XML. Path 'validateCustomerPaymentProfileRequest.cardCode.', line 1, position 233.",
+           "Token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL0NBUy9sb2dpbiIsImlhdCI6MTc2NzE3ODM5MiwiZXhwIjoxNzY3Mzk0MzkyLCJuYmYiOjE3NjcxNzgzOTIsImp0aSI6Ik40V2JOVTh3MHZBTVB5NFIiLCJzdWIiOiIxNzkiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.daa6z4Ubze7C3BnDfd9jXQUM6wWoo4dyIUx-WSnpEcM"
+         }
+[2025-12-31 16:24] U086A7MS6TU: subscription/renewSubscription
+[2025-12-31 16:24] U086A7MS6TU: <https://manage-api.aqsatel.com/api/subscription/537136779/edit>
+[2025-12-31 16:25] U086A7MS6TU: {
+           "Status": false,
+           "msgCode": "API001",
+           "message": "Validation errors",
+           "error": "Execution failed for chargeCreditCard | Response : E00027  The transaction was unsuccessful.\n",
+           "Token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL0NBUy9sb2dpbiIsImlhdCI6MTc2NzE3ODM5MiwiZXhwIjoxNzY3Mzk0MzkyLCJuYmYiOjE3NjcxNzgzOTIsImp0aSI6Ik40V2JOVTh3MHZBTVB5NFIiLCJzdWIiOiIxNzkiLCJwcnYiOiIyM2JkNWM4OTQ5ZjYwMGFkYjM5ZTcwMWM0MDA4NzJkYjdhNTk3NmY3In0.daa6z4Ubze7C3BnDfd9jXQUM6wWoo4dyIUx-WSnpEcM"
+         }
+[2026-01-06 21:52] U0875NHT5FW: report/saveCustomerCard
+         CustomerId
+         isPrimary : "true"
+[2026-01-08 22:07] U0875NHT5FW: {
+             "Status": true,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 "liveUsage": {
+                     "voice": {
+                         "used": 9,
+                         "limit": 5000,
+                         "remaining": 4991,
+                         "notifications": []
+                     },
+                     "sms": {
+                         "used": 0,
+                         "limit": 5000,
+                         "remaining": 5000,
+                         "notifications": []
+                     },
+[2026-01-09 22:41] U0875NHT5FW: 
+[2026-01-09 22:41] U0875NHT5FW: 
+[2026-01-17 04:26] U086A7MS6TU: <https://app.asana.com/1/1208184324533131/task/1212827417069662|https://app.asana.com/1/1208184324533131/task/1212827417069662>
+[2026-01-20 03:39] U086A7MS6TU: getActivityInfo
+         
+         Isme customerid required hai ya nhi
+[2026-01-20 03:41] U086A7MS6TU: Thank you bhai
+[2026-01-29 03:42] U0875NHT5FW: GET :  api/braintree/token
+         
+         The above endpoint provides client token like this
+         {
+             "success": *true*,
+             "clientToken": "xxx"
+         }
+         
+         JS Code (maybe like this)
+         &lt;script src="<https://js.braintreegateway.com/web/dropin/1.42.0/js/dropin.min.js>"&gt;&lt;/script&gt;
+         fetch('/api/braintree/token')
+           .then(res =&gt; res.json())
+           .then(data =&gt; {
+             braintree.dropin.create({
+               authorization: data.clientToken,
+               container: '#dropin-container'
+             }, function (err, instance) {
+               window.braintreeInstance = instance;
+             });
+           });
+         
+         At the end a payment-method-nonce will be provided which will be passed to the backend
+[2026-01-29 03:43] U0875NHT5FW: Test it on mingle staging
+[2026-02-02 18:29] U086A7MS6TU: robin bro mingle m khuc issue hai staging m login wali api
+[2026-02-04 21:47] U086A7MS6TU: PriorityID
+[2026-02-04 21:47] U086A7MS6TU: api/tickets/create
+[2026-02-04 21:48] U0875NHT5FW: 'Title' =&gt; 'required|string|max:255',
+                             'CustomerId' =&gt; 'nullable|integer|exists:tbl_customers,id',
+                             'Description' =&gt; 'nullable|string',
+                             'TicketTypeID' =&gt; 'nullable|integer|exists:tbl_ticket_types,id',
+                             'AgentID' =&gt; 'nullable|integer|exists:tbl_agents,id',
+                             'GroupID' =&gt; 'nullable|integer|exists:tbl_groups,id',
+                             'AssigneeID' =&gt; 'nullable|integer|exists:users,id',
+                             'DepartmentID' =&gt; 'nullable|integer|exists:tbl_departments,id',
+                             'StatusID' =&gt; 'nullable|integer|exists:tbl_ticket_statuses,id',
+                             'PriorityId' =&gt; 'nullable|integer',
+                             // 'AssignmentType' =&gt; 'required|string',
+                             'DueDate' =&gt; 'nullable|date|after_or_equal:today',
+                             'EscalationLevel' =&gt; 'nullable|integer',
+                             'ParentId' =&gt; 'nullable|integer',
+                             'IsCallbackRequired' =&gt; 'boolean',
+                             'CallbackDate' =&gt; 'nullable|date',
+                             'CallbackTime' =&gt; 'nullable|date_format:H:i',
+                             'IsActive' =&gt; 'boolean',
+                             // 'CreatedBy' =&gt; 'required|integer',
+                             'TicketDetails' =&gt; 'nullable|array',
+                             'tags' =&gt; 'sometimes|array',
+                             'tags.*' =&gt; 'integer|exists:tbl_tags,id',
+[2026-02-05 03:08] U0875NHT5FW: GET api/Customer/getActivityInfo
+         "reportType" : "User"
+         
+         pass the above payload
+[2026-02-09 18:11] U086A7MS6TU: {
+             "companyId": "UNITYCRM0021",
+             "userID": 8880,
+             "CommentText": "test",
+             "IsInternalNote": 0,
+             "AgentID": 8880,
+             "CreatedBy": 8880,
+             "commentText": "test",
+             "isInternalNote": false,
+             "agentId": 8880
+         }
+[2026-02-09 20:17] U0875NHT5FW: endpoint bhejna poora
+[2026-02-09 20:18] U086A7MS6TU: Ho gya fix frontend se issue tha
+    [2026-02-09 20:18] U0875NHT5FW: pta tha
+    [2026-02-09 20:18] U086A7MS6TU: Okay bro
+    ---end thread---
+[2026-02-09 23:18] U086A7MS6TU: 
+[2026-02-09 23:21] U086A7MS6TU: "Unable to write in the \"/var/www/unity_wireless/public_html/TIBSS-OSS-API-FILES/attachments/tickets/\" directory."
+[2026-02-09 23:22] U0875NHT5FW: Changes have been made but not yet pushed to the production ask orfan sir to check the pr for this
+[2026-02-11 04:36] U0875NHT5FW: braintree.dropin.create({
+           authorization: clientToken,
+           vaultManager: true,
+           container: '#dropin'
+         });
+[2026-02-11 17:23] U086A7MS6TU: 
+[2026-02-11 18:12] U086A7MS6TU: CustomerId
+         
+         aise bhej rha hum cusomerId sahi hai ya nhi ?
+[2026-02-11 18:12] U0875NHT5FW: customer_id
+[2026-02-11 19:59] U0875NHT5FW: 
+[2026-02-11 20:00] U086A7MS6TU: api/system/getZipCodeId
+[2026-02-11 20:44] U086A7MS6TU: {
+             "status": false,
+             "message": "Internal Server Error, please contact support",
+             "error": "App\\Services\\Integration\\Core\\IntegrationFactory::make(): Argument #2 ($provider) must be of type string, null given, called in /var/www/unity_wireless/public_html/TIBSS-OSS-API/src/app/Http/Controllers/API/SubscriptionController.php on line 4971"
+         }
+[2026-02-11 20:44] U086A7MS6TU: subscription/cancelSubscription
+[2026-02-11 21:17] U086A7MS6TU: 
+[2026-02-11 21:17] U086A7MS6TU: 
+[2026-02-11 21:18] U086A7MS6TU: 1. 
+         2. "The credit card field is required when charge from is card."
+         3. message
+         4. : 
+         5. "Validation errors"
+         
+[2026-02-11 21:55] U086A7MS6TU: 
+[2026-02-11 21:56] U086A7MS6TU: "Execution failed for chargeCreditCard | Response : E00027  The transaction was unsuccessful.\n".
+[2026-02-11 21:56] U086A7MS6TU: {
+             "customerId": "62",
+             "invoiceId": 273,
+             "invoiceType": "PlanChange",
+             "chargeFrom": "card",
+             "advancePlanId": 2090,
+             "creditCard": {
+                 "cardNumber": "4111111111111111",
+                 "expirationDate": "2029-12",
+                 "cardCode": "123",
+                 "nameOnCard": "Aadil Khan",
+                 "cardZipCode": "74728",
+                 "cardBillingAddress": "Old Broken Bow Highway",
+                 "cardState": "NE",
+                 "cardCity": "BROKEN BOW"
+             },
+             "billingAddress": {
+                 "address1": "Old Broken Bow Highway",
+                 "address2": "",
+                 "city": "BROKEN BOW",
+                 "state": "NE",
+                 "zipCode": "74728"
+             },
+             "companyId": "UNITYCRM0021",
+             "userID": "176"
+         }
+[2026-02-11 23:38] U086A7MS6TU: {"cardNumber":"","cardExpiryDate":"","cardCode":"","paymentMethodToken":"cs_test_c11drdG1MCc4KqKZVKtUtNMuNQCQSbP90EVkDoqnXHDfnBea6MuVOYir77","CustomerId":"62","billingInfo":{"firstName":"","lastName":"","address":"Old Broken Bow Highway","address2":"","city":"BROKEN BOW","state":"NE","zip":14863,"country":"US"},"companyId":"UNITYCRM0021","userID":"176"}
+[2026-02-12 14:15] U086A7MS6TU: {
+             "status": false,
+             "message": "Internal Server Error, please contact support",
+             "error": "Undefined array key \"cardNumber\""
+         }
+[2026-02-12 14:16] U086A7MS6TU: <https://manage-api.aqsatel.com/api/subscription/9754153/edit>
+[2026-02-12 14:16] U086A7MS6TU: {
+             "CustomerId": "62",
+             "planId": "auto-renew",
+             "planName": "20GB Plan with voice and SMS",
+             "amount": 60,
+             "chargeCreditCard": "Y",
+             "taxAmount": 4.8,
+             "taxIncluded": false,
+             "paymentMethodToken": "cs_test_c1TRRanWlctKauZEfc06yqnBGuwPe5IVpC9YcGHXEX9WepHKV5q42YxPcm",
+             "createTransactionRequest": {
+                 "refId": "123456",
+                 "transactionRequest": {
+                     "amount": 60,
+                     "quantity": 1,
+                     "payment": {
+                         "creditCard": {
+                             "cardNumber": "",
+                             "expirationDate": "",
+                             "cardCode": "",
+                             "nameOnCard": ""
+                         }
+                     }
+                 }
+             },
+             "billingAddress": {
+                 "address1": "Old Broken Bow Highway",
+                 "address2": "",
+                 "zipCode": 14863
+             },
+             "companyId": "UNITYCRM0021",
+             "userID": "176"
+         }
+[2026-02-12 14:30] U086A7MS6TU: <https://manage-api.aqsatel.com/api/subscription/cancelSubscription>
+         
+         
+         {
+             "userID": 176,
+             "companyId": "UNITYCRM0021",
+             "CustomerId": "62",
+             "SubscriptionId": "sub_1SzvgkEKPZUH5YOWj7mFQUfW",
+             "remarks": "Cancel Subscription via the Auto-Renewal Toggle in the Customer Profile."
+         }
+         
+         
+         {
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": {
+                 "SubscriptionId": [
+                     "The subscription id field must be an integer."
+                 ]
+             },
+             "Token": null
+         }
+[2026-02-12 15:39] USLACKBOT: 
+[2026-02-12 15:57] U0875NHT5FW: <https://meet.google.com/vow-qxtf-jrh>
+[2026-02-12 16:29] U0875NHT5FW: fixed
+[2026-02-12 16:33] U086A7MS6TU: Getsavecard wali api send kardo with payload
+[2026-02-12 16:39] U0875NHT5FW: call pe ana
+[2026-02-12 16:53] USLACKBOT: 
+[2026-02-12 17:12] U086A7MS6TU: Bro ek mint bas
+[2026-02-12 17:12] U086A7MS6TU: Arha hu
+[2026-02-12 17:28] U086A7MS6TU: {
+             "status": false,
+             "message": "Internal Server Error, please contact support",
+             "error": "SQLSTATE[42S02]: Base table or view not found: 1146 Table 'Unity_Tibss_Mig.tbl_subscription_gateways' doesn't exist (Connection: mysql, SQL: select count(*) as aggregate from `tbl_subscription_gateways` where `GatewayId` = braintree)"
+         }
+[2026-02-12 17:39] U0875NHT5FW: \/report/getCustomerCards
+         {
+             "companyId" : "UNITYCRM0021",
+             "CustomerId" : 62,
+             "isPrimary" : *false*
+         }
+[2026-02-12 17:52] U086A7MS6TU: {
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": {
+                 "topUpID": [
+                     "The top up i d field is required."
+                 ],
+                 "cvv": [
+                     "The cvv field is required."
+                 ]
+             },
+             "Token": null
+         }
+         
+         
+         {
+             "CustomerId": "62",
+             "companyId": "UNITYCRM0021",
+             "userID": 176,
+             "planId": 3,
+             "planName": "7000292 3 GB Add-on",
+             "taxAmount": 0,
+             "taxIncluded": true,
+             "chargeCreditCard": "Y",
+             "isUpdateCard": false,
+             "paymentMethodToken": null,
+             "createTransactionRequest": {
+                 "refId": "123456",
+                 "transactionRequest": {
+                     "amount": "50.00",
+                     "quantity": 1,
+                     "payment": {
+                         "creditCard": {
+                             "cardNumber": "",
+                             "expirationDate": "",
+                             "cardCode": "",
+                             "nameOnCard": ""
+                         }
+                     }
+                 }
+             },
+             "billingAddress": {
+                 "address1": "Old Broken Bow Highway",
+                 "address2": null,
+                 "zipCode": 14863
+             }
+         }
+         
+         
+         
+         <https://manage-api.aqsatel.com/api/Plan/TopUp-Profile>
+[2026-02-12 17:54] U0875NHT5FW: Topuid deni padegi
+[2026-02-12 17:54] U0875NHT5FW: Cvv abhi koi bhi pass krdo
+[2026-02-12 17:55] U086A7MS6TU: okay
+[2026-02-12 19:16] U086A7MS6TU: {
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": "customer with id 19724330314 not found",
+             "Token": 1
+         }
+         
+         
+         {
+             "amount": "50.00",
+             "topUpID": 3,
+             "cvv": "112",
+             "CustomerId": "112",
+             "userID": 176,
+             "companyId": "UNITYCRM0021"
+         }
+[2026-02-12 23:47] U0875NHT5FW: isPrimary
+[2026-02-13 00:07] U0875NHT5FW: 
+[2026-02-13 00:09] U086A7MS6TU: {
+             "CustomerId": "112",
+             "companyId": "UNITYCRM0021",
+             "userID": 176,
+             "planId": 1906,
+             "planName": "Unlimited Talk, Text with 15GB &amp; Hotspot 3GB",
+             "creditCard": {
+                 "cardNumber": "4111111111111111",
+                 "expirationDate": "2029-12",
+                 "cardCode": "122",
+                 "nameOnCard": "aadil outworktech"
+             },
+             "billingAddress": {
+                 "address1": "Old Broken Bow Highway",
+                 "address2": null,
+                 "zipCode": 19931
+             }
+         }
+[2026-02-13 23:31] U086A7MS6TU: {
+             "cardNumber": "",
+             "cardExpiryDate": "",
+             "cardCode": "",
+             "billingInfo": {
+                 "firstName": "",
+                 "lastName": "",
+                 "address": "Old Broken Bow Highway",
+                 "address2": "",
+                 "city": "SEQUOIA NATIONAL FOREST",
+                 "state": "CA",
+                 "zip": "00016",
+                 "country": "US"
+             },
+             "CustomerId": "112",
+             "paymentMethodToken": "bb795a62-2a72-1f22-4b8d-17c8649879f6",
+             "rawData": {
+                 "nonce": "bb795a62-2a72-1f22-4b8d-17c8649879f6",
+                 "details": {
+                     "cardholderName": null,
+                     "expirationMonth": "12",
+                     "expirationYear": "2029",
+                     "bin": "411111",
+                     "cardType": "Visa",
+                     "lastFour": "1111",
+                     "lastTwo": "11"
+                 },
+                 "type": "CreditCard",
+                 "vaulted": true,
+                 "description": "ending in 11",
+                 "binData": {
+                     "prepaid": "Unknown",
+                     "healthcare": "Unknown",
+                     "debit": "Unknown",
+                     "durbinRegulated": "Unknown",
+                     "commercial": "Unknown",
+                     "payroll": "Unknown",
+                     "issuingBank": "Unknown",
+                     "countryOfIssuance": "Unknown",
+                     "productId": "Unknown",
+                     "business": "UNKNOWN",
+                     "consumer": "UNKNOWN",
+                     "purchase": "UNKNOWN",
+                     "corporate": "UNKNOWN"
+                 }
+             },
+             "companyId": "UNITYCRM0021",
+             "userID": "176"
+         }
+[2026-02-13 23:52] U0875NHT5FW: pk_test_51RvmeBB4asEjYMKXiWMSMNBB3X09XqHy8r7johur55RFuqhSTo9DRcfXdkCNSlcqM6g5X7AszGYgavt9FX7OWDIn00XWC8y74U
+         publishable key
+[2026-02-16 21:01] U0875NHT5FW: device purchase "process to pay" not working
+[2026-02-16 21:02] U086A7MS6TU: Okay m karta hu kal Aaj chutti pe ho bro
+[2026-02-17 17:35] U086A7MS6TU: fixed
+[2026-02-17 21:24] U086A7MS6TU: 
+[2026-02-17 22:28] U086A7MS6TU: 
+[2026-02-20 13:39] U0875NHT5FW: document update krke bhejna for 3ds secure in braintree
+[2026-02-21 00:15] U086A7MS6TU: h
+[2026-02-21 00:41] U0875NHT5FW: 4000 0027 6000 3184
+[2026-02-21 01:11] U0875NHT5FW: 
+[2026-02-21 06:42] U086A7MS6TU: V2 pe bro production api on ho gye hai
+[2026-02-21 06:42] U086A7MS6TU: Koi action na karna
+[2026-03-03 04:27] U0875NHT5FW: 
+[2026-03-09 22:25] U0875NHT5FW: async initBraintree(clientToken, threeDSecureEnabled = false) {
+                     // console.log('Initializing Braintree payment');
+                     // console.log('Client token type:', typeof clientToken);
+                     // console.log('Client token value:', clientToken);
+         
+                     if (!clientToken || clientToken === 'null' || clientToken === 'undefined') {
+                         const errorMsg = 'Braintree client token is missing or invalid. Check Laravel logs for API response.';
+                         this.showError(errorMsg);
+                         throw new Error(errorMsg);
+                     }
+         
+                     // Validate token format (Braintree tokens are base64 encoded and quite long)
+                     if (typeof clientToken !== 'string' || clientToken.length &lt; 20) {
+                         const errorMsg = `Invalid Braintree token format. Expected long string, got: ${typeof clientToken} with length: ${clientToken ? clientToken.length : 0}`;
+                         this.showError(errorMsg);
+                         throw new Error(errorMsg);
+                     }
+         
+                     $('#card-payment-form').hide();
+                     $('#braintree-payment-form').show();
+                     $('#stripe-payment-form').hide();
+         
+                     // Load Braintree SDK if not already loaded
+                     if (!window.braintree) {
+                         console.log('Braintree SDK not loaded, loading now...');
+                         await this.loadBraintreeSDK();
+                     }
+         
+                     // Create Braintree Drop-in instance
+                     const button = document.querySelector('#btnSaveCard, #btnPayNow');
+         
+                     // Get amount from config or default
+                     const amount = this.config?.data?.amount || '0.00';
+         
+                     // console.log('Creating Braintree dropin with token:', clientToken.substring(0, 20) + '...');
+                     console.log('Initializing Braintree with 3D Secure:', threeDSecureEnabled);
+                     console.log('Payment amount:', amount);
+         
+                     const dropinConfig = {
+                         authorization: clientToken,
+                         container: '#braintree-dropin-container',
+                         vaultManager: true,
+                         card: {
+                             // cardholderName: {
+                             //     required: true
+                             // }
+                         }
+                     };
+         
+                     // 3DS only applies to card payments, not Google/Apple Pay
+                     if(threeDSecureEnabled){
+                         // 3DS configuration with amount for card payments only
+                         dropinConfig.threeDSecure = {
+                             amount: amount.toString()
+                         };
+                         console.log('3D Secure enabled for card payments with amount:', amount);
+                     }
+         
+                     // Add Google Pay configuration
+                     // Google Pay is enabled in Braintree Control Panel &gt; Settings &gt; Processing &gt; Google Pay
+                     const googlePayMerchantId = this.config?.data?.googlePayMerchantId;
+         
+                      const googlePayConfig = {
+                         googlePayVersion: 2,
+                         // merchantId: googlePayMerchantId || undefined,
+                         transactionInfo: {
+                             totalPriceStatus: 'FINAL',
+                             totalPrice: amount.toString(),
+                             currencyCode: 'USD'
+                         },
+                     };
+                     if(googlePayMerchantId){
+                         googlePayConfig.merchantId = googlePayMerchantId;
+                     }
+                         dropinConfig.googlePay = googlePayConfig;
+         
+                     // console.log('Google Pay configuration:', {
+                     //     googlePayVersion: 2,
+                     //     merchantId: googlePayMerchantId || 'not provided (optional)',
+                     //     amount: amount,
+                     //     currencyCode: 'USD'
+                     // });
+         
+                     // Add Apple Pay configuration
+                     dropinConfig.applePay = {
+                         displayName: 'Unity Wireless',
+                         paymentRequest: {
+                             total: {
+                                 label: 'Unity Wireless',
+                                 amount: amount.toString()
+                             },
+                             requiredBillingContactFields: ['postalAddress']
+                         }
+                     };
+                     console.log('Apple Pay enabled');
+         
+                     braintree.dropin.create(dropinConfig, (err, instance) =&gt; {
+                         if (err) {
+                             console.error('=== BRAINTREE INITIALIZATION ERROR ===');
+                             console.error('Error object:', err);
+                             console.error('Error name:', err.name);
+                             console.error('Error message:', err.message);
+                             console.error('Error code:', err.code || err._braintreeWebError?.code);
+                             console.error('Full error details:', JSON.stringify(err, null, 2));
+                             console.error('=== END ERROR ===');
+         
+                             let errorMessage = 'Failed to initialize Braintree: ' + err.message;
+                             if (err._braintreeWebError) {
+                                 errorMessage += ` (${err._braintreeWebError.code}: ${err._braintreeWebError.message})`;
+                             }
+         
+                             this.showError(errorMessage);
+                             return;
+                         }
+         
+                         this.braintreeInstance = instance;
+                         console.log('Braintree initialized successfully');
+         
+                         // Override submit button click
+                         if (button) {
+                             const originalClick = button.onclick;
+                             button.onclick = null;
+         
+                             $(button).off('click').on('click', async (event) =&gt; {
+                                 event.preventDefault();
+                                 event.stopPropagation();
+         
+                                 try {
+                                     // Request payment method with 3DS options (only applies to cards)
+                                     const requestOptions = {};
+                                     if (threeDSecureEnabled) {
+                                         requestOptions.threeDSecure = {
+                                             amount: amount.toString()
+                                         };
+                                     }
+         
+                                     const payload = await instance.requestPaymentMethod(requestOptions);
+                                     $('#braintree-nonce').val(payload.nonce);
+                                     console.log('Braintree payment method:', payload.type);
+                                     console.log('Braintree nonce obtained:', payload.nonce);
+         
+                                     // Detect payment method type and store in hidden field
+                                     let paymentMethodType = 'card'; // Default
+                                     if (payload.type === 'CreditCard' || payload.type === 'DebitCard') {
+                                         paymentMethodType = 'card';
+                                         // Log 3DS verification result for cards
+                                         if (payload.liabilityShifted !== undefined) {
+                                             console.log('3DS Verification Result:', {
+                                                 liabilityShifted: payload.liabilityShifted,
+                                                 liabilityShiftPossible: payload.liabilityShiftPossible
+                                             });
+                                         }
+                                     } else if (payload.type === 'AndroidPayCard' || payload.type === 'GooglePayCard') {
+                                         paymentMethodType = 'googlepay';
+                                         console.log('Google Pay selected - 3DS not applicable');
+                                     } else if (payload.type === 'ApplePayCard') {
+                                         paymentMethodType = 'applepay';
+                                         console.log('Apple Pay selected - 3DS not applicable');
+                                     } else if (payload.type === 'VenmoAccount') {
+                                         paymentMethodType = 'venmo';
+                                     } else if (payload.type === 'PayPalAccount') {
+                                         paymentMethodType = 'paypal';
+                                     }
+         
+                                     $('#payment-method').val(paymentMethodType);
+                                     console.log('Payment method type stored:', paymentMethodType);
+         
+                                     // Trigger original payment logic with nonce
+                                     if (typeof window.processBraintreePayment === 'function') {
+                                         window.processBraintreePayment(payload.nonce);
+                                     }
+                                 } catch (error) {
+                                     if (error.message !== 'No payment method is available.') {
+                                         this.showError('Payment failed: ' + error.message);
+                                     }
+                                 }
+                             });
+                         }
+                     });
+                 },
+[2026-03-10 01:24] U0875NHT5FW: <https://aebd-103-49-232-150.ngrok-free.app/billing/update?customer=62&amp;expires=1775677064&amp;signature=df9d669a0c32ddbb1ba2c06a226adda691267ad28b52f7171c18ddd8e83b8334|https://aebd-103-49-232-150.ngrok-free.app/billing/update?customer=62&amp;expires=1775677064&amp;signature=df9d669a0c32ddbb1ba2c06a226adda691267ad28b52f7171c18ddd8e83b8334>
+[2026-03-11 21:48] U0875NHT5FW: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL0F1dGhvcml6YXRpb24vYXV0aGVudGljYXRlIiwiaWF0IjoxNzczMjQ1OTAzLCJleHAiOjE3NzMzMzIzMDMsIm5iZiI6MTc3MzI0NTkwMywianRpIjoiZno2cE02QjdzaGN6M3lXViIsInN1YiI6IjE2NyIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.BFDIqSNUFdB8x4n5_A_MpGjkAF_eKiQQUBHc5Vj2gV4
+[2026-03-11 21:50] U0875NHT5FW: IrfanAK01
+         Kjss@8108
+[2026-03-11 22:14] U0875NHT5FW: eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL0F1dGhvcml6YXRpb24vYXV0aGVudGljYXRlIiwiaWF0IjoxNzczMjQ3NDcwLCJleHAiOjE3NzMzMzM4NzAsIm5iZiI6MTc3MzI0NzQ3MCwianRpIjoic2NvcHE2YXVXT0ppSUZ5RyIsInN1YiI6IjE2NyIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.Y1dnUcub7PKq2FZFCJ-azZRR8IoRbozqgcM8QV63ILU
+[2026-03-11 22:26] U086A7MS6TU: <https://app.asana.com/1/1208184324533131/project/1213563944116941/task/1213601595074886?focus=true>
+[2026-03-11 22:27] U086A7MS6TU: Api response typo err and Customer userName static
+[2026-03-11 22:27] U086A7MS6TU: Getcustomerinfo
+[2026-03-11 23:21] U086A7MS6TU: shiprackingNo
+[2026-03-11 23:22] U0875NHT5FW: shipTrackingNo
+[2026-03-12 06:23] U0875NHT5FW: ALIALI
+         Kjss@8108
+[2026-03-12 06:49] U086A7MS6TU: Cannot use object of type Illuminate\\Http\\JsonResponse as array
+[2026-03-13 22:17] U0875NHT5FW: 
+[2026-03-14 00:12] U0875NHT5FW: Since i am using braintree drop in ui and it is going to get depreceated in upcoming months i have decided to use my custom ui card input ... i receive the client token for a specific customer_id from POST integration/getDeafultSubscriptionType where i pass this customer_id ... now since i am using custom ui for nonce generation i want you keep some features of drop in ui .. like in this i  pass vaultmanager as true which helped me fetch the previous saved card of that customer ... now i want this for my custom ui to show both option like if they want to pass new card or if they want to use the saved card .... use the latest braintree sdk v3
+[2026-03-14 02:36] U0875NHT5FW: PlanChange,Renewal,EquipmentPurchase,ESIM
+[2026-03-16 21:42] U086A7MS6TU: Access Denied
+[2026-03-17 05:26] U0875NHT5FW: <https://docs.google.com/document/d/1Sg7IFgp7mr9jxoYZSBt6rGnpvyX7rwT6vQo5kAwBuDo/edit?tab=t.0>
+[2026-03-17 06:05] U086A7MS6TU: <https://docs.google.com/document/d/1rew-5XOt73jNofkgOoQURTxjU8BhAY0TL34iL48zl_8/edit?usp=sharing>
+[2026-03-18 00:02] U086A7MS6TU: {
+             "status": false,
+             "message": "Internal Server Error, please contact support",
+             "error": "Undefined property: stdClass::$EnrollmentID"
+         }
+         
+         <https://api.aqsatel.com/api/Customer/getEligibilityInfo>
+    [2026-03-18 21:57] U0875NHT5FW: Test the above endpoint on this customer id 2102181
+    ---end thread---
+[2026-03-18 00:05] U086A7MS6TU: {
+             "status": false,
+             "message": "Internal Server Error, please contact support",
+             "error": "Unable to write in the \"/var/www/unity_wireless/public_html/TIBSS-OSS-API-FILES/attachments/tickets/\" directory."
+         }
+         
+         
+         1. companyId
+         2. UNITYCRM0021
+         3. userID
+         4. 8880
+         5. TicketID
+         6. 11073
+         files[]
+         1. (binary)
+         
+    [2026-03-18 00:50] U0875NHT5FW: Check krna upload krke
+    ---end thread---
+[2026-03-26 19:57] U086A7MS6TU: <https://app.asana.com/1/1208184324533131/project/1213563944116941/task/1213603452954695>
+[2026-03-27 00:30] U0875NHT5FW: On crm-v1 change customer free plan is calling wrong endpoint! please refer to crm-v2 for the correct call!
+[2026-03-27 19:04] U0875NHT5FW: 671405
+[2026-03-30 19:06] U0875NHT5FW: This is for reference only  how the 3ds is enforced.
+         *NOTE :* Do your research as well on this
+[2026-03-31 16:46] U086A7MS6TU: 
+    [2026-03-31 16:49] U086A7MS6TU: add activity array related to that ticket in /api/tickets/single-ticket/11156
+    ---end thread---
+[2026-03-31 19:13] U086A7MS6TU: 
+[2026-03-31 19:48] U0875NHT5FW: 
+[2026-03-31 19:48] U0875NHT5FW: update() inside tiketcontroller
+[2026-04-07 00:20] U0875NHT5FW: staging crm-v1 is running on production api
+         Can you change it to staging api?
+[2026-04-07 03:49] U0875NHT5FW: api/Customer/adhoc/invoices/payNow
+         
+         {
+         "chargeFrom": "profile",
+         "cvv" : 123,
+         }
+         Add this field in adhoc paynow
+         If we charge the customer via profile then *cvv* field is required
+[2026-04-07 03:49] U086A7MS6TU: Okay
+[2026-04-08 21:14] U086A7MS6TU: {
+             "CustomerId": "567927",
+             "cvv": "123",
+             "chargeCreditCard": "N",
+             "amount": 19.99,
+             "combos": [
+                 {
+                     "comboId": 1,
+                     "products": [
+                         {
+                             "productId": 1
+                         }
+                     ]
+                 }
+             ],
+             "companyId": "UNITYCRM0021",
+             "userID": "8880"
+         }
+[2026-04-08 21:15] U086A7MS6TU: {
+             "CustomerId": "567927",
+             "combos": [
+                 {
+                     "comboId": 1,
+                     "products": [
+                         {
+                             "productId": 1
+                         }
+                     ]
+                 }
+             ],
+             "taxIncluded": 1,
+             "taxAmount": 0,
+             "chargeCreditCard": "Y",
+             "paymentMethodToken": "tokencc_bh_m7s4cs_trn2jm_x39gsg_bg6sfb_c56",
+             "createTransactionRequest": {
+                 "refId": "1775663102520",
+                 "transactionRequest": {
+                     "amount": 19.99,
+                     "quantity": 1,
+                     "payment": {
+                         "creditCard": {
+                             "cardNumber": "",
+                             "expirationDate": "",
+                             "cardCode": "",
+                             "nameOnCard": ""
+                         }
+                     }
+                 }
+             },
+             "companyId": "UNITYCRM0021",
+             "userID": "8880"
+         }
+[2026-04-09 23:36] U086A7MS6TU: 

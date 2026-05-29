@@ -1,0 +1,243 @@
+Date	Task/Change	Type	Endpoint	Project	Section	Status	Assignee	Created By	Source	Dependency	Asana Link
+2024-12-30	Added validation rules for customer data fields (companyId, userID, enrollmentId, CustomerId, nladSubscriberId, etc.)	Enhancement	api/Customer			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-01-08	Created Adhoc endpoints structure for backend	New API	/Customer/adhoc/invoices			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-01-09	Added three new adhoc invoice endpoints: Get Invoices, Pay By Card, Create Invoice	Enhancement	/Customer/adhoc/invoices, /Customer/adhoc/invoices/payNow			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-01-17	Created AdvancePlan endpoint	New API	/api/Customer/AdvancePlan			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-01-18	Fix: planId vs advancePlanId validation — response should be same for both	Bug Fix	/Customer/adhoc/invoices			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-02-04	Created Global Search Log API with validation rules	New API	POST /api/getGlobalSearchLog			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-02-12	Implement AES-128-CBC encryption (Laravel-compatible) for card fields using key with HMAC-SHA256 MAC	Other	All card payment APIs			From Slack	Irfan Ali		Slack DM	Backend encrypt/decrypt helpers	
+2025-02-18	Added date format modification, perPage filter, agentId to Global Search Log	Enhancement	/api/getGlobalSearchLog			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-02-28	Database schema: pos_payments table — PO can have multiple invoices, invoice can have multiple payments	Other	Database schema change			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-03-19	Shared cardAuthorization validation rules (cardNumber, expirationDate, cardCode, nameOnCard, cardZipCode, cardBillingAddress, cardState, cardCity)	Enhancement	cardAuthorization			From Slack	Robin		Slack DM	None	
+2025-04-02	BuyFlow/CreateCustomer validation errors — card fields and billingAddress fields must match expected format	Bug Fix	BuyFlow/CreateCustomer			From Slack	Irfan Ali		Slack DM	Encryption required for card fields	
+2025-04-22	Created password change endpoint	New API	POST /companies/user/change/password			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-04-22	Fixed CORS policy error	Bug Fix	CORS configuration			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-04-29	New endpoint: inventory addItem with appearance name for stock tracking	New API	/inventory/addItem			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-04-29	New endpoint: incoming stock management	New API	/inventory/updateStock			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-04-29	New endpoint: sales reporting with inbound/outbound totals	New API	/inventory/salesReport			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-04-29	New endpoint: benchmark settings management	New API	/inventory/updateBenchmarkSetting			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-04-29	New endpoint: retrieve inbound inventory data	New API	/inventory/getInBound			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-04-30	New endpoint: update alert benchmark status	New API	/inventory/updateAlertBenchmarkStatus			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-04-30	Fix: getAlertBenchmark response filtering corrected	Bug Fix	/inventory/getAlertBenchmark			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-01	Fix: status field parameter requires capital S in getAlertBenchmark	Bug Fix	/inventory/getAlertBenchmark			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-02	advance search api bugs	Bug Fix		Wildly Important Goals	To do	Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1210142434081109
+2025-05-09	Renamed getinventorytypes to getInventoryTypes for naming convention	Other	/inventory/getInventoryTypes			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-09	Enhancement: multiple images with new items	Enhancement	/inventory/addItem			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-09	Added pagination to all inventory GET endpoints	Enhancement	/inventory/* (GET endpoints)			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-09	New endpoint: move stock between application areas	New API	/inventory/distributeAvailability			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-09	Websocket support for bulk upload processing	Other	/inventory/bulkUpload			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-09	New endpoint: bulk upload status count	New API	/inventory/stgBulkUploadStatusCount			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-09	New endpoint: outbound status graph data	New API	/inventory/getOutBoundStatusCounts			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-09	New endpoint: delete benchmark settings	New API	/inventory/deletebenchmark			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-09	Enhancement: orderItemId now accepts array format	Enhancement	/inventory/updateOrderStatusOutBound			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-09	Enhancement: IMEI(s) required for inventory type 1 updates	Enhancement	/inventory/updateStock			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-16	Resource permission issue 	Bug Fix		OSS	Staging	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1210266901321319
+2025-05-17	Created Order Review API with metadata (updatedBy, createdBy, approvedBy, deniedBy)	New API	api/orders/updateOrder/{orderId}			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-05-20	Added order status checklist validation and reopen pending status with email notification	Enhancement	Order checklist validation			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-05-22	Added order status codes: RO_CARD_PENDING_DOCUMENT_REVIEW, RO_CARD_PENDING_REVIEW_ORDERS, PENDING_DOCUMENT_UPLOAD	Enhancement	Order status codes			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-05-27	Added required_documents response with id, status, title, type, description fields	Enhancement	/api/orders/review-details			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-05-27	Changed appAreaId field; added appAreaCode array parameter	Enhancement	/api/orders/getDeviceCombos			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-05-28	Activated Order Review Tab feature	Other	Order Review feature			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-05-29	New endpoint: retrieve IMEI details with application area name	New API	/inventory/getDeviceDetails			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-29	New endpoint: update inbound order status	New API	/inventory/updateOrderStatusInBound			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-05-30	Added dummy data in API response for chart display	Enhancement	api/Customer/GetUsagesCDR			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-06-02	Shared getActivityInfo validation rules: reportType (Customer/User), CustomerId, NoteTypeID, logType array (activity/note/ticketLog/poLog), range filter	Enhancement	Customer/getActivityInfo	AI Powered CRM - TIBSS V2		From Slack	Irfan Ali	Aadil Khan	Slack DM	None	https://app.asana.com/0/0/1213601595074892
+2025-06-02	Resolved staging API server downtime issue	Bug Fix	Staging environment			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-06-02	Integrated Sentry webhook for Unity project	Other	POST api/sentry-webhook			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-06-03	Add TopupTypeCode field to response (keep existing TopupTypeID)	Enhancement	api/MyAccount/GetTopUps	OSS		From Slack	Wajid	Aadil Khan	Slack DM	Also apply to Mingle staging	https://app.asana.com/0/0/1210451412369444
+2025-06-03	New endpoint: DmdCheck for eligibility verification	New API	POST /NationalDB/DmdCheck			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-06-03	New endpoint: top 5 highest selling items	New API	/inventory/getHighestSoldInventory			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-03	Enhancement: search by product name and SKU	Enhancement	/inventory/getStock			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-03	Enhancement: added summary array with total pricing and stock info	Enhancement	/inventory/getInventoryItems			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-03	Enhancement: added summary of inbound/outbound data	Enhancement	/inventory/getInBound, /inventory/getOutBound			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-03	Added resume_link field in getReminderEmailLogs response	Enhancement	api/orders/getReminderEmailLogs			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-06-04	Created Sendlane Postscript API with filters (isFailed, isCompleted, fromDate, toDate, per_page)	New API	GET /api/orders/getSendlanePostscript			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-06-05	Created Reminder Email Logs API with searchTerm parameter	New API	GET /orders/getReminderEmailLogs			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-06-05	Enhancement: records in weekly/monthly/yearly format	Enhancement	/inventory/getInBoundStatusCounts, /inventory/getOutBoundStatusCounts			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-05	New endpoint: download failed bulk upload records	New API	/api/inventory/failed-records/download			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-05	New endpoint: set primary image	New API	/inventory/updateInventoryPrimaryImage			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-05	New endpoint: inventory benchmark report	New API	/inventory/getInventoryBenchmarkReport			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-05	Enhancement: multiple ICCID array for types 2 and 3	Enhancement	/inventory/addItem			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-05	Enhancement: incoming stock for SIM and eSIM types	Enhancement	/inventory/updateStock			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-05	Data type change: IMEI search now uses string type	Enhancement	/inventory/getDeviceDetails			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-05	New endpoint: retrieve SIM/eSIM ICCID details	New API	/inventory/getSimDetails			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-06-07	Fix: getReminderEmailLogs searchTerm filter not working	Bug Fix	api/orders/getReminderEmailLogs			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-06-10	Added separate CustomerId field for filtering instead of searchTerm	Enhancement	api/orders/getReminderEmailLogs			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-06-10	Fix: RESET flag display based on registration.deleted_at field	Bug Fix	Backend flag logic			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-06-11	Fixed Login API authentication issue	Bug Fix	/api/CAS/login			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-06-14	Added DenialReason and IsCGMFileRecord fields	Enhancement	/api/orders/getOrder			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-06-19	Shared ticket create validation: Title, CustomerId, AssignmentType, CreatedBy required	Other	tickets/create	AI Powered CRM - TIBSS V2		From Slack	Robin	Mihir Gupta	Slack DM	None	https://app.asana.com/0/0/1210732842661862
+2025-06-19	Shared ticket update validation: AssignmentType, UpdatedBy required; add-ticket-comment: CommentText, IsInternalNote, CreatedBy	Enhancement	tickets/update, add-ticket-comment			From Slack	Robin		Slack DM	None	
+2025-06-20	Added current_step field for registration status	Enhancement	/api/orders/getOrder			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-06-24	non-sync api behaviour	Other		Wildly Important Goals	To do	Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1210624966200687
+2025-07-02	System setting APIs Fixes	Bug Fix		AI Powered CRM - TIBSS V2	To Do	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1210687636007295
+2025-07-02	We need Apis for Combo type and  list of Applications 	Other				Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1210687636007297
+2025-07-03	Created California Lifeline registration status endpoint	New API	GET /californiaLifeline/registration/{ID}/status			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-07-07	Created USPS address validation endpoint	New API	POST /api/orders/checkUspsUpdateAddress			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-07-07	Created manual address validation endpoint	New API	POST /api/orders/manuallyValidateAddress			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-07-08	Fix: getCustomerAddress API error on production	Bug Fix	/api/orders/getCustomerAddress			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-07-08	Added StateCode, CityCode, cityName fields to getOrder	Enhancement	/api/orders/getOrder			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-07-08	Made updatedAddress required in address validation	Enhancement	/api/orders/forceAddressValidate			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-07-08	Fixed WebSocket URL configuration in staging	Bug Fix	/websocket			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-07-11	Feature Request: Add Dashboard Filter by TransactionTypeCode	Bug Fix		Wildly Important Goals	To do	Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1210774678080653
+2025-07-11	Need to improve this api : /api/subscription/subscriptionsList	Enhancement	/api/subscription/subscriptionsList	AI Powered CRM - TIBSS V2	To Do	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1210776764259953
+2025-07-14	Created auth token generation endpoint with encryption	New API	POST api/generate-token			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-07-15	Implemented AES-256-CBC encryption for auth key decryption	Other	POST api/generate-token			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-07-16	Created token generation API	New API	POST /api/generate-token			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-07-16	Created encrypted auth key generation API	New API	POST /api/generate-encrypted-auth-key			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-07-24	Added ENCRYPTION_SECRET and AUTH credentials to server config	Enhancement	Environment config			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-08-06	Build custom payment nonce — save encrypted card details (cardNumber, cardCode, expirationDate) using backend encrypt/decrypt helpers	Other	Payment nonce / card storage APIs			From Slack	Wajid		Slack DM	Backend encrypt/decrypt helpers from userOnboarding module	
+2025-08-08	Added zipCode URL parameter for pre-filling enrollment form	Enhancement	/enroll form			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-08-10	New endpoint: getStagingCounts for bulk transfer operations	New API	GET /api/system/getStagingCounts			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-08-10	New endpoint: getStagingRecords with filters	New API	GET /api/system/getStagingRecords/{id}			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-08-15	Fixed document validation — resolved SAN and RID conflict	Bug Fix	Document validation			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-09-02	Added device constants: DEVICE_OWN, DEVICE_FREE, DEVICE_PREMIUM	Enhancement	Device configuration			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-09-03	Updated checklist payload — only selected requirement object passed	Enhancement	Checklist validation			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-09-04	Fix customerID filter not working in ticket list API	Bug Fix	Ticket list API			From Slack	Wajid		Slack DM	None	
+2025-09-10	Added Medical SubscriberId validation rules with specific format	Enhancement	Medical ID validation			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-09-15	Created CreatePrepaidCustomer API with comprehensive validation	New API	POST api/Customer/CreatePrepaidCustomer			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-09-16	Added orderType field (physical/esim) to CreatePrepaidCustomer	Enhancement	POST api/Customer/CreatePrepaidCustomer			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-09-17	New endpoint: get active payment gateway/subscription type	New API	/integration/getDeafultSubscriptionType			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-09-18	Updated response structure for gateway info endpoint	Enhancement	/integration/getDeafultSubscriptionType			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-09-18	Added remarks field in order rejection payload	Enhancement	/api/orders/reject			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-09-19	New Stripe endpoint: checkout session creation	Other	/stripe/createCheckoutSession			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-09-29	Added generate-token API to Mingle project	Enhancement	POST api/generate-token (Mingle)			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-09-30	Fixed generate-token internal server error in Mingle	Bug Fix	POST api/generate-token (Mingle)			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-10-03	Added getDefaultSubscriptionType API for payment gateway detection	Enhancement	/api/integration/getDefaultSubscriptionType			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-10-03	Added paymentMethodToken field in update subscription API	Enhancement	/api/subscription/update			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-10-08	Add navicon property (company-specific logo) to company API response	Enhancement	Company info API			From Slack	Irfan Ali		Slack DM	None	
+2025-10-08	Fix: Ombee logo missing in API response	Bug Fix	Company info API			From Slack	Irfan Ali		Slack DM	None	
+2025-10-08	Fix: /saveDeviceCombos endpoint issue resolved	Bug Fix	/saveDeviceCombos			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-10-08	Added paymentMethodToken to payment gateway endpoints	Enhancement	/stripe/*, /braintree/*			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-10-09	Created paidSimChange endpoint for paid SIM changes	New API	/api/Customer/paidSimChange			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-10-10	Added SimChangeNonElec endpoint for non-electronic SIM changes	Enhancement	/api/Customer/SimChangeNonElec			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-10-13	Fix: getCustomerOtherInfo returning plan data incorrectly	Bug Fix	/api/Customer/getCustomerOtherInfo			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-10-15	Shared createCustomerSession endpoint for Stripe checkout sessions with companyId + origin payload	Other	stripe/createCustomerSession			From Slack	Robin		Slack DM	None	
+2025-10-16	Fix: 403 Access Denied on agents-list-no-page and viewAccountDetail endpoints (user permission issue)	Bug Fix	system/agents-list-no-page, unity/viewAccountDetail	AI Powered CRM - TIBSS V2		From Slack	Irfan Ali	Aadil Khan	Slack DM	User permissions	https://app.asana.com/0/0/1213947467214344
+2025-10-17	Add customerId field to createCheckoutSession payload for charging existing customers instantly	Enhancement	createCheckoutSession			From Slack	Robin		Slack DM	None	
+2025-10-18	Fix: SaveDeviceCombos was calling /createCheckoutSession instead of /createCustomerSession	Bug Fix	Customer/SaveDeviceCombos			From Slack	Robin		Slack DM	stripe/createCustomerSession	
+2025-10-18	Fix: staging CRM pointing to production login API — change from identity.aqsatel.com to identity-stg.aqsatel.com	Bug Fix	CAS/login			From Slack	Robin		Slack DM	None	
+2025-10-22	Add gatewayId field to getAuthorizeNetSubscription endpoint	Enhancement	subscription/getAuthorizeNetSubscription			From Slack	Robin		Slack DM	None	
+2025-10-22	Added signatureImage key support in checklist payload	Enhancement	Checklist payload			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-10-23	Added input_type: select and data_type: signatureFile in checklist	Enhancement	Checklist rendering			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-10-23	Fixed signatureFile required attribute validation error	Bug Fix	Checklist validation			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-10-30	Shared valid status values for ChangeStatusSystem: Active, Restore, Suspend, Deactivated	Enhancement	Customer/ChangeStatusSystem			From Slack	Robin		Slack DM	None	
+2025-10-30	"Fix: subscription/edit returning ""Trying to access array offset on value of type bool"" on Unity staging"	Bug Fix	subscription/{id}/edit			From Slack	Robin		Slack DM	None	
+2025-11-04	Global Search Enhancement – Filter Results by Tab, Prioritize Customer-Specific Matches, and Add Match Metadata	Enhancement	/api/orders/globalSearch	Wildly Important Goals	To do	Completed	Robin	Rajnish	Asana		https://app.asana.com/0/0/1211839032816810
+2025-11-06	Added pagination and per_page parameter	Enhancement	/orders/testGlobalSearch			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-07	"Fix: SaveDeviceCombos returning ""Something is wrong while taking payment"" error"	Bug Fix	Customer/SaveDeviceCombos			From Slack	Robin		Slack DM	None	
+2025-11-12	Added paymentId field; fixed firstName accuracy in search	Bug Fix	/orders/testGlobalSearch			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-17	New endpoint: check if customer email exists	New API	/api/Customer/getEmail			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-18	Added cf_turnstile_response field for CloudFlare	Enhancement	General API changes			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-11-18	Created check-turnstile-enabled endpoint	New API	POST api/Authorization/check-turnstile-enabled			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-11-19	New endpoint: change customer plan to free plan	New API	/api/Customer/ChangeCustomerPlanFree			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-19	Replaced getAuthorizeNetSubscription with getLiveSubscriptions	Other	/subscription/getLiveSubscriptions			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-20	New endpoint: list active payment integrations/gateways	New API	/integration/get-integrations-list			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-20	Created Turnstile verification endpoint	New API	GET /api/Authorization/check-turnstile-enabled			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-11-26	Added adhoc invoices types endpoint	Enhancement	GET /api/Customer/adhoc/invoices/types			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2025-11-27	New endpoint: misaligned subscription reporting	New API	/api/report/misAlignedSubscriptions			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-27	Enhancement: added ICCID parameter	Enhancement	/api/downgrade-jobs/getPlanScheduler			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-27	New endpoint: retry failed downgrade jobs	New API	/api/downgrade-jobs/{id}/retry			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-27	New endpoint: cancel downgrade jobs	New API	/api/downgrade-jobs/{id}/cancel			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-27	Fix: added missing Remarks field to plan schedule	Bug Fix	/api/Customer/AdvancePlan			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-28	New endpoint: add advanced plan for customer	New API	/api/Customer/AddAdvancePlan			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-28	New endpoint: update advanced plan details	New API	/api/Customer/UpdateAdvancePlan/{id}			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-11-28	Confirmed GetPrepaidPlans API with state-based filtering	Enhancement	GET /api/Customer/GetPrepaidPlans			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2025-12-08	API Endpoint for Dashboard Statistics	Enhancement		AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Aadil Khan	Asana		https://app.asana.com/0/0/1212342443363925
+2025-12-09	Fix: RefreshToken API always returning 401 error	Bug Fix	Authorization/RefreshToken			From Slack	Irfan Ali		Slack DM	None	
+2025-12-11	Shared getTicketsByStatus full response structure with status groups and pagination	Other	tickets/getTicketsByStatus			From Slack	Robin	Aadil Khan	Slack DM	None	https://app.asana.com/0/0/1213055143494369
+2025-12-11	Fix: search term now working in transaction list	Bug Fix	/api/transactions/list			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-12-11	Enhancement: date range filtering with predefined/custom options	Enhancement	/api/subscriptions			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-12-15	New endpoint for fetching single ticket	New API	api/v2/tickets/getTicket			From Slack	Robin	Aadil Khan	Slack DM	None	https://app.asana.com/0/0/1212827417069662
+2025-12-15	pagination issues 	Bug Fix	api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Rajnish	Asana		https://app.asana.com/0/0/1212456451213422
+2025-12-16	Enhancement: added searchTerm, perPage, page, orderBy	Enhancement	/api/orders/shipmentOrders			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-12-17	Add date range for each metrics in api/orders/getOrderMetrics 	Enhancement	api/orders/getOrderMetrics			Completed	Robin	Rajnish	Asana		https://app.asana.com/0/0/1212498786105910
+2025-12-17	Enhancement: added fromDate, toDate, IsExport parameters	Enhancement	/api/orders/shipmentOrders			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2025-12-18	Add isExport Parameter to api/system/getFiles for Export Functionality	Enhancement	api/system/getFiles			Completed	Robin	Rajnish	Asana		https://app.asana.com/0/0/1212519153621836
+2025-12-27	Naming convention of API Response	Other	/api/dashboard/executiveDashboard			Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1212598872072554
+2025-12-27	Add total order growth percentage	Enhancement				Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1212598872072565
+2025-12-27	frequency DAILY is not working	Bug Fix				Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1212598872072570
+2025-12-30	Need two varient of cmds ORDERS	Other				Completed	Wajid	Rajnish	Asana		https://app.asana.com/0/0/1212583872104562
+2025-12-31	Fix: subscription/renewSubscription XmlNodeConverter error with empty cardCode property name	Bug Fix	subscription/renewSubscription			From Slack	Robin		Slack DM	None	
+2025-12-31	"Fix: subscription/edit returning ""The transaction was unsuccessful"" (E00027)"	Bug Fix	subscription/{id}/edit			From Slack	Robin		Slack DM	None	
+2025-12-31	Converted RENEWAL to RENEWALS; added ORDERSBYSOURCE command	Enhancement	/api/dashboard/executive-dashboard			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-01-01	Added RENEWALS and ORDERSBYSOURCE commands to dashboard	Enhancement	/api/dashboard/executive-dashboard			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-01-05	Fixed custom frequency parameter handling in dashboard	Bug Fix	/api/dashboard/executive-dashboard			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-01-06	"Add isPrimary field (value: ""true"") to saveCustomerCard endpoint"	Enhancement	report/saveCustomerCard			From Slack	Robin		Slack DM	None	
+2026-01-06	Api Error in Customer/CustomerStatus	Bug Fix	/api/Customer/CustomerStatus			Completed	Robin	Aadil Khan	Asana		https://app.asana.com/0/0/1212665307220213
+2026-01-14	Created on-demand payment link generation endpoint	New API	POST /api/Customer/adhoc/invoices/create-payment-link			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2026-01-15	New endpoint: validate prepaid activation code	New API	/api/Pre-paid/ValidateCode			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-16	Fix: adhoc invoice payment link creation error	Bug Fix	/api/Customer/adhoc/invoices/create-payment-link			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-01-20	New endpoint: get available networks	New API	/api/Pre-paid/GetNetworks			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-20	New endpoint: save network preferences	New API	/api/Pre-paid/SaveNetworks			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-21	New endpoint: port-in process initialization	New API	/api/Pre-paid/PortIn			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-21	New endpoint: retrieve port-in details	New API	/api/Pre-paid/GetPortInDetail			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-21	New endpoint: update port-in order status	New API	/api/Pre-paid/OrderPortInUpdate			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-24	New endpoint: card authorization and validation	New API	/api/transactions/cardAuthorization			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-28	Fix: generate-token API authentication issue	Bug Fix	/api/Pre-paid/generate-token			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-28	Fix: CardAuthorization endpoint validation	Bug Fix	/api/transactions/cardAuthorization			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-29	New GET endpoint for Braintree client token generation	Other	api/braintree/token			From Slack	Robin		Slack DM	None	
+2026-01-30	New endpoint: prepaid subscription creation	New API	/api/Pre-paid/subscription			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-01-30	New endpoint: order activation	New API	/api/Pre-paid/OrderActivation			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-02-03	Created commandGroups API for executive dashboard	New API	/api/dashboard/commandGroups			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-02-04	Updated ticket create validation — most fields now nullable; PriorityId, tags added; CreatedBy/AssignmentType commented out	Enhancement	api/tickets/create			From Slack	Robin		Slack DM	None	
+2026-02-05	"Add reportType: ""User"" payload to getActivityInfo endpoint (GET)"	Enhancement	api/Customer/getActivityInfo			From Slack	Robin		Slack DM	None	
+2026-02-09	"Fix: ticket attachment upload failing — ""Unable to write in attachments/tickets/ directory"""	Bug Fix	Ticket file upload			From Slack	Robin		Slack DM	PR pending review	
+2026-02-10	Add orderType (array) and orderStatus filters; fix payload variable spelling (orderType, orderStatus)	Bug Fix	shipmentOrders API			From Slack	Wajid		Slack DM	None	
+2026-02-10	Added rewards nextStep endpoint for yes/no action	Enhancement	POST /api/rewards/nextStep			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-02-11	Fix: customer_id field name (not CustomerId) in payload	Bug Fix	Various customer APIs			From Slack	Robin		Slack DM	None	
+2026-02-11	Fix count mismatch — add provision=pending condition to match ordersCountByType logic	Bug Fix	shipmentOrders API			From Slack	Wajid		Slack DM	ordersCountByType API	
+2026-02-11	Fix: cancelSubscription — SubscriptionId must be integer (was receiving string)	Bug Fix	subscription/cancelSubscription			From Slack	Robin		Slack DM	None	
+2026-02-12	Proposed: create new dedicated API for shipmentOrders page (stop sharing ordersCountByType)	Other	New shipment orders count API			From Slack	Wajid		Slack DM	ordersCountByType (shared, should not be modified)	
+2026-02-12	"Fix: subscription/edit returning ""Undefined array key cardNumber"" when using Stripe payment token"	Bug Fix	subscription/{id}/edit			From Slack	Robin		Slack DM	None	
+2026-02-12	Fix: tbl_subscription_gateways table missing in Unity_Tibss_Mig database	Bug Fix	Database migration			From Slack	Robin		Slack DM	None	
+2026-02-12	Shared getCustomerCards endpoint with payload: companyId, CustomerId, isPrimary	Other	report/getCustomerCards			From Slack	Robin		Slack DM	None	
+2026-02-12	Fix: TopUp-Profile requiring topUpID and cvv fields	Bug Fix	Plan/TopUp-Profile			From Slack	Robin		Slack DM	None	
+2026-02-12	Added isPrimary field requirement to getCustomerCards	Enhancement	report/getCustomerCards			From Slack	Robin		Slack DM	None	
+2026-02-17	Secure Refresh Token Handling in Laravel Backend	Enhancement				Completed	Irfan Ali	Aadil Khan	Asana		https://app.asana.com/0/0/1213309499410391
+2026-02-17	Modified rewardType from firstDeposit to signupReward	Other	POST /api/rewards/add			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-02-17	Added OAuth callback endpoint for Sage account linking	Enhancement	POST /api/rewards/sage/oauth/callback			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-02-18	Fixed Sage account linking SSL certificate error	Bug Fix	/api/rewards/sage/oauth/url			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-02-19	Fix: API now returns 200 OK instead of 502 Bad Gateway	Bug Fix	/api/integration/getDeafultSubscriptionType			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-02-24	API Enhancement Request – Support Icon Upload for Resources	Enhancement				Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213418535119047
+2026-02-25	Fix: CORS error on CAS/tokenRefresh — HandleCors middleware must be first in Kernel.php; paths must cover api/CAS/*	Bug Fix	api/CAS/tokenRefresh			From Slack	Irfan Ali		Slack DM	CORS config, Kernel.php middleware order	
+2026-02-25	Add X-Client-Code: CRM header requirement for CAS API calls	Enhancement	CAS APIs			From Slack	Irfan Ali		Slack DM	None	
+2026-02-25	Fix: GetDeviceCompatibility internal server error	Bug Fix	/api/Pre-paid/GetDeviceCompatibility			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-02-26	New endpoint: get port-in status by ICCID	New API	/api/Customer/GetPortInStatus			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-02-26	Enhancement: OrderActivation response now includes MDN	Enhancement	/api/Pre-paid/OrderActivation			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-02-26	Added Sage reward integration stub	Enhancement	/api/rewards/add			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-02-27	Implement cookie-based token refresh via CAS (HttpOnly cookie stores refresh token); add local proxy config	Enhancement	api/CAS/tokenRefresh			From Slack	Irfan Ali		Slack DM	CAS_BASE_RUL config, proxy.local.json	
+2026-02-27	Fixed authentication and credential verification issue	Bug Fix	Authentication flow			From Slack	Irfan Ali	Rajnish	Slack DM (Rajnish)		
+2026-03-05	Added CUSTOMERHEALTHCHECK command to executive dashboard	Enhancement	/api/dashboard/executive-dashboard			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-03-05	Added dateOfBirth field to customer/order APIs	Enhancement	Various endpoints			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-03-11	Fix: GetCustomerInfo response typo and static Customer userName	Bug Fix	Customer/GetCustomerInfo			From Slack	Robin		Slack DM	None	
+2026-03-11	Fix: shipTrackingNo field name (was shiprackingNo typo)	Bug Fix	Order/shipment related API			From Slack	Robin		Slack DM	None	
+2026-03-12	New endpoint: advanced customer search with multiple filters	New API	/api/Search/Advance			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-03-13	Bulk process export api 404	Other	/api/bulk-operations/export?operationCode=BULK_SIM_SWAP&page=1&pageSize=10&searc	Wildly Important Goals	To do	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213643628612215
+2026-03-13	Rearrange and update the title of tickets 	Enhancement				Completed	Robin	Aadil Khan	Asana		https://app.asana.com/0/0/1213645830767693
+2026-03-14	Created getGlobalSearchLog API endpoint	New API	GET api/orders/getGlobalSearchLog			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-03-16	Implement SSN/DOB masking w/ permissioned View; ensure backend supports full values	Other	/api/Customer/getCustomerPersonalInfo	AI Powered CRM - TIBSS V2	To Do	Completed	Robin	Aadil Khan	Asana		https://app.asana.com/0/0/1213697795252978
+2026-03-17	Enhancement: array parameters (status, accountType, orderType) and address fields	Enhancement	/api/Search/Advance			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-03-18	"Fix: getEligibilityInfo returning ""Undefined property: stdClass::$EnrollmentID"""	Bug Fix	Customer/getEligibilityInfo			From Slack	Robin	Rajnish	Slack DM	Test with CustomerId 2102181	https://app.asana.com/0/0/1212598872072562
+2026-03-18	Fix: ticket file upload directory write permission on production	Bug Fix	Ticket file upload			From Slack	Robin		Slack DM	Server permissions	
+2026-03-19	Port-in , port out date filter not working 	Bug Fix	/api/Customer/GetPortIns	AI Powered CRM - TIBSS V2	To Do	Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213737121501328
+2026-03-19	Return created by Name 	Other	/api/system/getStagingRecords/4332?			Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213737121501333
+2026-03-19	Created abort-file-processing endpoint	New API	POST api/system/abort-file-processing/{fileId}			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-03-20	Enhancement: sortBy parameter for flexible sorting	Enhancement	/api/Search/Advance			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-03-20	Added Ombee add reward stub for bypassing reward system	Enhancement	/api/rewards/add (Ombee)			From Slack	Wajid	Rajnish	Slack DM (Rajnish)		
+2026-03-23	New endpoint: get customer account types	New API	/api/Customer/getCustomerTypes			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-03-25	New endpoint: order review details	New API	/api/orders/review-details			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-03-27	Fix: CRM-v1 change customer free plan calling wrong endpoint (refer to CRM-v2)	Bug Fix	Customer plan change API			From Slack	Robin		Slack DM	None	
+2026-03-30	New endpoint: frontend integration configuration	New API	/api/integration/frontend			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-03-31	Fix API issue; code merged to development branch (Unity staging)	Bug Fix	Unspecified API (discussed via call)			From Slack	Wajid		Slack DM	Branch: development (Unity staging)	
+2026-03-31	Add activity array to single-ticket endpoint response	Enhancement	api/tickets/single-ticket/{id}			From Slack	Robin		Slack DM	None	
+2026-03-31	Enhancement: added priorityStatus field to globalSearchV2 ticket tab	Enhancement	/api/orders/globalSearchV2			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-04-01	Fix Search Filter Issue manage user and manage agent 	Bug Fix				Completed	Wajid	Mihir Gupta	Asana		https://app.asana.com/0/0/1213896507303311
+2026-04-04	New endpoint: ticket analytics (pending, assigned, resolved count)	New API	/api/v2/tickets/analytics			From Slack	Robin	Rajnish	Slack DM (Rajnish)		
+2026-04-06	Add createdById optional filter — filters tickets created by logged-in user	Enhancement	api/tickets/getTicketsByStatus			From Slack	Wajid		Slack DM	None	
+2026-04-06	Deprecate agentId filter — use assigneeId instead for assigned tickets	Enhancement	api/tickets/getTicketsByStatus			From Slack	Wajid		Slack DM	None	
+2026-04-07	Fix: staging CRM-v1 running on production API — switch to staging API	Bug Fix	CRM-v1 config			From Slack	Robin		Slack DM	None	
+2026-04-07	"Add cvv required field when chargeFrom is ""profile"" in adhoc payNow"	Enhancement	api/Customer/adhoc/invoices/payNow			From Slack	Robin	Aadil Khan	Slack DM	None	https://app.asana.com/0/0/1212716428459911
+2026-04-07	Add new created_by_me object in response with own ticket cards; excluded from other groups; same filters apply	Enhancement	api/tickets/getTicketsByStatus			From Slack	Wajid		Slack DM	None	
+2026-04-08	Merge latest production changes (including security) to main-qa branch	Enhancement	All APIs			From Slack	Irfan Ali		Slack DM	TE-NG-CRM repo, identity-qa.aqsatel.com	
+2026-04-13	Toal amount and item amount mismatch 	Other	api/transactions/viewInvoice/17905	OSS	Staging	Completed	Wajid	Aadil Khan	Asana		https://app.asana.com/0/0/1214037067393652

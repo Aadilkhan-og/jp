@@ -1,0 +1,2026 @@
+﻿[2025-05-27 00:44] U08U2UGANE6: 33J0x0NPgZqvjr37b10uIto joined Slack ΓÇö take a second to say hello.
+[2025-05-27 02:08] U08U2UGANE6: 'DOC1_CODE' =&gt; [
+                 'id' =&gt; 123,
+                 'status' =&gt; 'Pending',
+                 'title' =&gt; 'Proof of Identity',
+                 'type' =&gt; 'Input',
+                 'description' =&gt; 'Upload a government-issued ID',
+             ],
+         if you get in order detail api required_documents response like this can you show title,description in other two tabs submitted_documents,missing_documents
+[2025-05-27 02:15] U08U2UGANE6: I am also removing orderTags,source,carrier from review-details api (/api/orders/review-details)
+[2025-05-27 02:17] U086NTVN7K3: ok
+[2025-05-27 02:23] U08U2UGANE6: added on unity staging
+[2025-05-27 02:51] U08U2UGANE6: IsFreeDevices:1 ki jaga ap ne payload mein ye pass krna "appAreaId":[6]
+[2025-05-27 02:51] U08U2UGANE6: 
+[2025-05-27 02:55] U08U2UGANE6: me ne payload mein ik extra array add ki hai id ki jaga code pass krny k liye in endpoint getDeviceCombos
+         ```  "appAreaCode":["UCL"]```
+[2025-05-28 23:12] U086NTVN7K3: hello sir, How are you?
+         once you finish the issue of webSocket, kindly update me once.......i need that update urgently.
+[2025-05-28 23:38] U08U2UGANE6: okay
+[2025-05-29 22:41] U08U2UGANE6: asana task assign kiya phir delete kr diya?
+[2025-05-29 22:42] U086NTVN7K3: oh sorry, wo sentry ka delete kar rha tha .....wo bhi ho gya.......1 min ......i am creating once again
+[2025-05-29 22:50] U08U2UGANE6: check my comment on asana
+[2025-05-30 00:27] U086NTVN7K3: 
+[2025-05-30 00:27] U086NTVN7K3: sir , its urgent , fix it
+[2025-05-30 00:28] U086NTVN7K3: In edge bss application
+[2025-05-30 15:17] U08U2UGANE6: point 2 I have added dummy data in api response that is displaying in chart
+[2025-05-30 15:24] U08U2UGANE6: for point one use custom date range default
+[2025-05-30 22:10] U086NTVN7K3: Hello wajid sir, how are you?
+         sir, we have to review the whole edge bss application once again .........to fix all things if any.........
+[2025-05-30 22:10] U086NTVN7K3: can we connect in few minutes
+    [2025-05-30 22:13] U08U2UGANE6: We can connect at 11:30
+    [2025-05-30 22:14] U086NTVN7K3: sure
+    ---end thread---
+[2025-05-30 22:12] U08U2UGANE6: I am good.. How are you?
+[2025-05-30 22:13] U086NTVN7K3: sure ...
+[2025-05-31 00:07] U086NTVN7K3: wajid sir, can we connect , are u free
+[2025-05-31 00:09] U08U2UGANE6: yes
+[2025-05-31 00:10] U086NTVN7K3: ok sir, give me 5 min
+[2025-05-31 00:23] U086NTVN7K3: connect: <https://meet.google.com/drg-ahhm-wfy>
+[2025-05-31 00:33] U086NTVN7K3: API: api/Customer/GetUsagesCDR
+         payload : in image1
+         resposne :
+         ```{
+             "Status": true,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 "current_page": 1,
+                 "data": [
+                     {
+                         "id": 12060661,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": null,
+                         "VoiceID": 8678523,
+                         "MDN": "8542346385",
+                         "DialedNo": "+18439922785",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 22:35:14",
+                         "RedirectPart": "8542346385",
+                         "BillableUnit": "1",
+                         "Unit": "1",
+                         "CallType": "SMS",
+                         "FreeType": "8542346385",
+                         "UsagesType": "Outgoing SMS",
+                         "DestinationClass": "Domestic",
+                         "Roaming": "No",
+                         "BillingCode": "",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-30 03:45:12",
+                         "CreatedBy": null
+                     },
+                     {
+                         "id": 12061144,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": null,
+                         "VoiceID": 8678040,
+                         "MDN": "8542346385",
+                         "DialedNo": "+18439922785",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 22:34:56",
+                         "RedirectPart": "8542346385",
+                         "BillableUnit": "1",
+                         "Unit": "1",
+                         "CallType": "SMS",
+                         "FreeType": "8542346385",
+                         "UsagesType": "Outgoing SMS",
+                         "DestinationClass": "Domestic",
+                         "Roaming": "No",
+                         "BillingCode": "",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-30 03:45:12",
+                         "CreatedBy": null
+                     },
+                     {
+                         "id": 12067417,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": 6964556,
+                         "VoiceID": null,
+                         "MDN": "8542346385",
+                         "DialedNo": "DATA",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 22:29:19",
+                         "RedirectPart": "",
+                         "BillableUnit": "0.224328041MB",
+                         "Unit": "0.224328041MB",
+                         "CallType": "Data",
+                         "FreeType": "",
+                         "UsagesType": "Data Used",
+                         "DestinationClass": "N\/A",
+                         "Roaming": "8542346385",
+                         "BillingCode": "8542346385",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "8542346385",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-30 07:45:18",
+                         "CreatedBy": null
+                     },
+                     {
+                         "id": 12066720,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": 6965253,
+                         "VoiceID": null,
+                         "MDN": "8542346385",
+                         "DialedNo": "DATA",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 22:29:18",
+                         "RedirectPart": "",
+                         "BillableUnit": "51.619631767MB",
+                         "Unit": "51.619631767MB",
+                         "CallType": "Data",
+                         "FreeType": "",
+                         "UsagesType": "Data Used",
+                         "DestinationClass": "N\/A",
+                         "Roaming": "8542346385",
+                         "BillingCode": "8542346385",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "8542346385",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-30 07:45:18",
+                         "CreatedBy": null
+                     },
+                     {
+                         "id": 12062977,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": 6962297,
+                         "VoiceID": null,
+                         "MDN": "8542346385",
+                         "DialedNo": "DATA",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 19:26:37",
+                         "RedirectPart": "",
+                         "BillableUnit": "0.018976211MB",
+                         "Unit": "0.018976211MB",
+                         "CallType": "Data",
+                         "FreeType": "",
+                         "UsagesType": "Data Used",
+                         "DestinationClass": "N\/A",
+                         "Roaming": "8542346385",
+                         "BillingCode": "8542346385",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "8542346385",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-30 04:45:18",
+                         "CreatedBy": null
+                     },
+                     {
+                         "id": 12053836,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": null,
+                         "VoiceID": 8674850,
+                         "MDN": "8542346385",
+                         "DialedNo": "+18438619677",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 19:26:37",
+                         "RedirectPart": "8542346385",
+                         "BillableUnit": "1",
+                         "Unit": "1",
+                         "CallType": "SMS",
+                         "FreeType": "8542346385",
+                         "UsagesType": "Outgoing SMS",
+                         "DestinationClass": "Domestic",
+                         "Roaming": "No",
+                         "BillingCode": "",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-30 00:45:12",
+                         "CreatedBy": null
+                     },
+                     {
+                         "id": 12062846,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": 6962428,
+                         "VoiceID": null,
+                         "MDN": "8542346385",
+                         "DialedNo": "DATA",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 19:26:36",
+                         "RedirectPart": "",
+                         "BillableUnit": "0.572326660MB",
+                         "Unit": "0.572326660MB",
+                         "CallType": "Data",
+                         "FreeType": "",
+                         "UsagesType": "Data Used",
+                         "DestinationClass": "N\/A",
+                         "Roaming": "8542346385",
+                         "BillingCode": "8542346385",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "8542346385",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-30 04:45:18",
+                         "CreatedBy": null
+                     },
+                     {
+                         "id": 12047273,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": null,
+                         "VoiceID": 8670980,
+                         "MDN": "8542346385",
+                         "DialedNo": "+18437034054",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 18:00:32",
+                         "RedirectPart": "8542346385",
+                         "BillableUnit": "4",
+                         "Unit": "4",
+                         "CallType": "Voice",
+                         "FreeType": "8542346385",
+                         "UsagesType": "Outgoing Voice",
+                         "DestinationClass": "Domestic",
+                         "Roaming": "No",
+                         "BillingCode": "",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-29 22:45:14",
+                         "CreatedBy": null
+                     },
+                     {
+                         "id": 12046068,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": null,
+                         "VoiceID": 8672185,
+                         "MDN": "8542346385",
+                         "DialedNo": "+18437034054",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 18:00:09",
+                         "RedirectPart": "8542346385",
+                         "BillableUnit": "1",
+                         "Unit": "1",
+                         "CallType": "Voice",
+                         "FreeType": "8542346385",
+                         "UsagesType": "Outgoing Voice",
+                         "DestinationClass": "Domestic",
+                         "Roaming": "No",
+                         "BillingCode": "",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-29 22:45:14",
+                         "CreatedBy": null
+                     },
+                     {
+                         "id": 12047221,
+                         "CustomerID": 6979,
+                         "PlanID": null,
+                         "DataID": null,
+                         "VoiceID": 8671032,
+                         "MDN": "8542346385",
+                         "DialedNo": "+18437034054",
+                         "Imsi": null,
+                         "CallDate": "2025-05-29 17:42:54",
+                         "RedirectPart": "8542346385",
+                         "BillableUnit": "1",
+                         "Unit": "1",
+                         "CallType": "Voice",
+                         "FreeType": "8542346385",
+                         "UsagesType": "Outgoing Voice",
+                         "DestinationClass": "Domestic",
+                         "Roaming": "No",
+                         "BillingCode": "",
+                         "MVNOStatus": "8542346385",
+                         "Remark": "",
+                         "Status": "New",
+                         "IsActive": 1,
+                         "IsDeleted": 0,
+                         "CreatedDate": "2025-05-29 22:45:14",
+                         "CreatedBy": null
+                     }
+                 ],
+                
+                 "next_page_url": "https:\/\/prepaid-api.aqsatel.com\/api\/Customer\/GetUsagesCDR?page=2",
+                 "path": "https:\/\/prepaid-api.aqsatel.com\/api\/Customer\/GetUsagesCDR",
+                 "per_page": 10,
+                 "prev_page_url": null,
+                 "to": 10,
+                 "total": 898
+             },
+             "Token": null
+         }```
+[2025-05-31 00:45] U08U2UGANE6: 11662
+[2025-05-31 01:14] U08U2UGANE6: 
+[2025-05-31 02:44] U086NTVN7K3: sir, ,are u available
+[2025-05-31 02:47] U08U2UGANE6: yes
+[2025-05-31 02:50] U086NTVN7K3: sir, ab dinner kar ke atta hun phir connect hote hai....maine meeting m bahut awwaj di aapko appne reply hi nhi di.........wo fix ho gya h.............kuch changes h jo kar dijiye ..........
+         1. 993 records aa to rahe hain but sirf 30 may ka, har ek date m kuch na kuch data daal dijiye .
+         2. 993 records hain phir data usage bahut kam aa rha h .......sirf 20 mb  
+[2025-05-31 02:52] U08U2UGANE6: ok
+[2025-05-31 02:59] U08U2UGANE6: Is this update live?
+[2025-05-31 03:00] U086NTVN7K3: No sir, 10 to 15 min , I am coming taking dinner
+[2025-06-01 02:30] U08U2UGANE6: data is returning in api but not displaying in UI. filter not static set on page load. It should be static date filter 14-may-2025 to 29-may-025
+[2025-06-02 14:24] U086NTVN7K3: sir, staging api nhi chal rhi h.......can you fix it?
+[2025-06-02 16:47] U08U2UGANE6: kon c staging api?
+[2025-06-02 16:48] U086NTVN7K3: every apis, in both unity and mingle
+[2025-06-02 16:56] U08U2UGANE6: ok
+[2025-06-02 16:57] U086NTVN7K3: ok sir, our works are on hold today because of it , update me once its done
+[2025-06-02 16:58] U08U2UGANE6: AWS ki access jis k pass hai wo server restart kr sakta... server is down
+[2025-06-02 16:59] U086NTVN7K3: ok, sir, nadeem sir ko already maine update ki hai.....
+[2025-06-02 16:59] U08U2UGANE6: agr un ka reply nhi aya kisi aur ko waha inform kr do if he has AWS access
+[2025-06-02 17:00] U086NTVN7K3: irfan available nhi h..... aur na hi sadik sir, aabid sir kar payenge
+[2025-06-02 17:00] U086NTVN7K3: ?
+[2025-06-02 17:02] U08U2UGANE6: you can confirm Idk
+[2025-06-02 18:01] U086NTVN7K3: api to resolve nhi hui h.......abhi tak,  tab tak hum sentry discuss kar le.......
+[2025-06-02 18:01] U086NTVN7K3: ?
+[2025-06-02 18:02] U086NTVN7K3: :+1:api issue resolved..........
+[2025-06-02 18:03] U08U2UGANE6: okay
+[2025-06-02 18:03] U086NTVN7K3: sentry pr raat m discuss karte hain sir.......
+[2025-06-02 19:03] U08U2UGANE6: sentry unity k liye try kro mingle production abi updated nhi hai
+[2025-06-02 19:04] U086NTVN7K3: SIR, asaan ticket pr pata hi nhi chal rha ki ticket , unity ki create ho rhi h ki mingle ki, 2 projects hain sentry h , unity-crm and mingle-crm
+[2025-06-02 19:06] U08U2UGANE6: this will be resolved when we use separate project ID to create asana task
+[2025-06-02 19:06] U08U2UGANE6: lekin abi sary mingle k he create ho rhy hain
+[2025-06-02 19:07] U08U2UGANE6: ap mingle se try na kro mingle sentry se webhook abi remove kr do and use for unity
+[2025-06-02 19:08] U086NTVN7K3: sir, production pr main abhi kuch nhi kar sakta......mujhe local se check karna padega
+[2025-06-02 19:10] U08U2UGANE6: use unity webhook url
+[2025-06-02 19:10] U086NTVN7K3: give webhook url
+[2025-06-02 19:11] U08U2UGANE6: POST <https://api.aqsatel.com/api/sentry-webhook>
+[2025-06-02 19:11] U086NTVN7K3: ok give me few minutes i am integrating
+[2025-06-02 19:22] U086NTVN7K3: integrated
+[2025-06-02 22:37] U086NTVN7K3: sir, in resouce permission i dont have the payload for that, kindly can you share the payload with mihir
+[2025-06-03 21:06] U08U2UGANE6: Hello Rajnish can you check if web socket connecting successfully?
+[2025-06-03 21:06] U086NTVN7K3: sure sir, i am updating you
+[2025-06-04 02:29] U086NTVN7K3: 
+[2025-06-04 02:30] U086NTVN7K3: in ine api , error comes and in on api , data not coming: in unity staing
+[2025-06-04 02:40] U08U2UGANE6: try now for first screenshot
+[2025-06-04 02:40] U08U2UGANE6: for second api get data from production api
+[2025-06-05 03:16] U08U2UGANE6: date range filter not displaying here
+[2025-06-05 03:22] U086NTVN7K3: Because date range filter move all to custom date range inside drop down, all data would be reflected according to that date range
+[2025-06-05 19:45] U08U2UGANE6: Free device tab ki summary mein Imei optional add krny ki field lgani with each item
+[2025-06-05 19:46] U08U2UGANE6: aur payload mein array pass krni hai *imeis*
+[2025-06-07 03:17] U086NTVN7K3: api/orders/getReminderEmailLogs is not working with searchTerm
+[2025-06-07 03:26] U086NTVN7K3: in 2nd record, for program doc=&gt; checklist pending , it should be inside pending document upload not in pending Document review
+[2025-06-10 03:18] U08U2UGANE6: searchTerm is already added. I have added a separate field in payload to filter by CustomerId.
+[2025-06-10 03:20] U086NTVN7K3: Ok , then I need to pass customerId I payload not searchTerm?
+[2025-06-10 03:24] U08U2UGANE6: yes CustomerId
+[2025-06-10 03:24] U086NTVN7K3: Ok sir
+[2025-06-10 03:27] U08U2UGANE6: here you will also get a resume_link. You have to display Resume Link button in UI on click in new tab link will be opened
+[2025-06-10 03:53] U08U2UGANE6: added
+    [2025-06-13 23:13] U08U2UGANE6: Have you displayed the resume link?
+    ---end thread---
+[2025-06-10 03:54] U086NTVN7K3: Ok sir
+[2025-06-11 15:33] U086NTVN7K3: wajid sir , are u available
+[2025-06-11 15:33] U086NTVN7K3: ?
+[2025-06-11 18:49] U08U2UGANE6: yes
+[2025-06-14 02:47] U08U2UGANE6: In order detail right bar panel screen I have added two more fields you have to show in UI.
+         1. DenialReason
+         2. IsCGMFileRecord (true/false) if true meaning order approved/rejected using cgf file 
+    [2025-06-14 11:36] U086NTVN7K3: Not found in production getOrder api
+    [2025-06-14 17:59] U08U2UGANE6: Its in staging
+    [2025-06-17 17:12] U086NTVN7K3: what is the meaning of IsCGMFileRecord true or false? and what to display in ui?
+    [2025-06-17 19:12] U08U2UGANE6: Denied by CgmFile
+    [2025-06-17 19:24] U086NTVN7K3: Denied by CgmFile (if false) and Approved by CgmFile (true)?
+    [2025-06-17 19:57] U08U2UGANE6: only Denied by CgmFile true false
+    [2025-06-17 19:59] U086NTVN7K3: Sir, ui pr true false nhi dukha sakti.....sirf false hoga to show karenge "denied by cgmfile"  agr false hua to nhi to kuch nhi
+    [2025-06-17 19:59] U086NTVN7K3: ?
+    [2025-06-17 20:00] U08U2UGANE6: agr true ho ga phir show krna
+    [2025-06-17 20:00] U08U2UGANE6: false k case mein show na krna
+    [2025-06-17 20:00] U086NTVN7K3: Ok
+    ---end thread---
+[2025-06-14 11:29] U086NTVN7K3: wajid sir, can you tell me , Nadeem sir talking about what thing?
+    [2025-06-14 17:56] U08U2UGANE6: Irfan knows about it
+    ---end thread---
+[2025-06-14 14:44] U086NTVN7K3: wajid sir, websocket is not working
+    [2025-06-14 17:58] U08U2UGANE6: me ne kal solution diya presense-order wo try kiya hai?
+    [2025-06-16 20:22] U086NTVN7K3: i tried both approach
+    [2025-06-16 20:27] U08U2UGANE6: you can join/leave list using api
+    [2025-06-16 20:29] U086NTVN7K3: ok sir , i am requesting you to connect within few hours....i am working some intense work which i can't left in the middle.
+    ---end thread---
+[2025-06-18 03:56] U08U2UGANE6: Its a new reports both records has a lot of gap between them. Also plz make resume link as a button to open in new tab.
+    [2025-06-18 22:37] U08U2UGANE6: ye update krna
+    ---end thread---
+[2025-06-18 21:50] U08U2UGANE6: here we can show registration current step
+[2025-06-18 21:51] U086NTVN7K3: Click ucl enrollment...there you can see
+[2025-06-18 21:52] U08U2UGANE6: but we are getting registration record in order detail we can show it here also so that an agent quickly know about registration current step
+[2025-06-18 21:52] U086NTVN7K3: Ok
+[2025-06-18 22:27] U08U2UGANE6: Here I have opened postscript log detail but it always says send lane
+[2025-06-18 22:28] U086NTVN7K3: Yah it needs improvement......
+[2025-06-18 22:30] U08U2UGANE6: Vertical scroll bar also missing
+[2025-06-18 22:31] U086NTVN7K3: Sir, iski new design ban rhi h...sahil is designing it's ui...once final.. ┬áI will implement it
+[2025-06-18 22:33] U08U2UGANE6: Here close button goes on top leaved its position from footer
+[2025-06-18 22:33] U08U2UGANE6: add popup modal footer and add close button in footer
+[2025-06-18 22:41] U08U2UGANE6: Here we also get MessageId that message id we can use to show mandrill sent email
+[2025-06-19 22:22] U086NTVN7K3: sir, mandrill email nhi aa rhi aa rhi , message id pass karne pr
+    [2025-06-20 00:01] U08U2UGANE6: older than 30 days record ki nhi ay gi mail
+    [2025-06-20 00:13] U08U2UGANE6: Can you write Preview instead of Show email
+    [2025-06-20 00:14] U086NTVN7K3: yah i already did, i am working on ui
+    ---end thread---
+[2025-06-19 22:36] U086NTVN7K3: show also name of current step , then we can show in ui 7the current step and its status
+    [2025-06-20 00:12] U08U2UGANE6: Not understanding which api and what you want
+    [2025-06-20 00:13] U086NTVN7K3: sir, you said we have to show current step and its status  in order-deatil page , i am talking about that
+    [2025-06-20 00:14] U08U2UGANE6: ok
+    [2025-06-20 00:30] U086NTVN7K3: what the status , are you working on it, or what?
+    [2025-06-20 00:52] U08U2UGANE6: status of registration already fetched I am adding current_step
+    [2025-06-20 00:53] U086NTVN7K3: yes, status is coming alredy,
+    [2025-06-20 00:53] U086NTVN7K3: update me once done
+    [2025-06-20 00:54] U08U2UGANE6: done
+    [2025-06-20 00:54] U086NTVN7K3: in production?
+    [2025-06-20 00:57] U08U2UGANE6: staging
+    ---end thread---
+[2025-06-24 23:09] U08U2UGANE6: Here in screenshot it shows 6 UCL_DEVICE orders but when we export it shows 13 few orders not displaying in UI counts bcz they have past date than 7 days.
+    [2025-06-25 23:02] U086NTVN7K3: sir, can you explain what is the problem  in it, exactly
+    [2025-06-25 23:14] U08U2UGANE6: pass a default date filter on page load
+    [2025-06-25 23:14] U086NTVN7K3: what default date, last 15 days
+    [2025-06-25 23:14] U086NTVN7K3: ?
+    [2025-06-25 23:14] U08U2UGANE6: last 45 days
+    [2025-06-25 23:16] U086NTVN7K3: when i selct last 45 days , from date is displaying
+    [2025-06-25 23:16] U086NTVN7K3: 
+    [2025-06-25 23:17] U08U2UGANE6: not understanding
+    ---end thread---
+[2025-06-25 22:01] U08U2UGANE6: mere laptop screen mein ye filters section sahi nhi dikh rha
+[2025-06-25 22:02] U086NTVN7K3: reduce screen size for (ctrl+-), at 80% for now
+    [2025-06-25 22:03] U08U2UGANE6: I know this but you can update it
+    [2025-06-25 22:04] U086NTVN7K3: yes, in the new crm- version 2, what we are working on , all ui related things will be resolved , its not on a priority for now
+    ---end thread---
+[2025-06-25 22:05] U08U2UGANE6: Have you completed transfer out report task?
+[2025-06-25 23:17] U086NTVN7K3: join: <https://meet.google.com/nmv-fhxi-sfy>
+[2025-06-25 23:18] U086NTVN7K3: join the meeting
+[2025-06-25 23:19] U086NTVN7K3: are you joining?
+[2025-07-05 02:03] U08U2UGANE6: Hello web socket ka check krna unity staging demo wali website mein use port 443
+[2025-07-05 21:19] U086NTVN7K3: Hello wajid sir , are u avaiable?
+[2025-07-05 22:04] U08U2UGANE6: yes
+[2025-07-05 22:23] U08U2UGANE6: 
+[2025-07-07 16:45] U086NTVN7K3: Hello wajid sir, connect : <https://meet.google.com/uxq-arjj-caj>
+[2025-07-07 17:12] U08U2UGANE6: 
+[2025-07-07 17:45] U08U2UGANE6: POST /api/orders/checkUspsUpdateAddress
+         ```{
+             "address1": "123 Main St",
+             "address2":"APT 240",
+             "city":"New York",
+             "state":"New York",
+             "zip": "90210",
+             "addressId":234,
+             "registrationId":345
+         }```
+    [2025-07-07 17:45] U08U2UGANE6: Another endpoint for 3rd button
+    [2025-07-07 17:46] U08U2UGANE6: This api first check in usps if address validated it will update address in database also update is_address_validated=1 and dispatch ca submit job
+    [2025-07-08 01:44] U08U2UGANE6: You can ignore addressId
+    [2025-07-08 19:08] U08U2UGANE6: I am talking about this api
+    ---end thread---
+[2025-07-07 18:30] U086NTVN7K3: getCustomerAddress api gives error
+[2025-07-07 18:32] U086NTVN7K3: fix this api
+[2025-07-07 19:00] U08U2UGANE6: Check now
+[2025-07-07 19:16] U086NTVN7K3: still same issue
+[2025-07-07 20:49] U08U2UGANE6: No error on unity staging
+[2025-07-07 20:50] U086NTVN7K3: On production
+[2025-07-07 20:50] U08U2UGANE6: check for now on staging
+[2025-07-07 20:50] U086NTVN7K3: It's get request ,
+[2025-07-07 20:59] U086NTVN7K3: <https://meet.google.com/jyg-zywc-oxb>
+[2025-07-07 20:59] U086NTVN7K3: sir connet
+[2025-07-07 21:02] U08U2UGANE6: ok
+[2025-07-07 21:14] U08U2UGANE6: ```&lt;iframe
+           width="600"
+           height="450"
+           style="border:0"
+           loading="lazy"
+           allowfullscreen
+           src="<https://www.google.com/maps?q=1600+Amphitheatre+Parkway,+Mountain+View,+CA&amp;output=embed>"&gt;
+         &lt;/iframe&gt;```
+[2025-07-07 23:42] U086NTVN7K3: 
+[2025-07-08 00:26] U08U2UGANE6: Staging?
+[2025-07-08 00:26] U086NTVN7K3: yes
+[2025-07-08 00:27] U08U2UGANE6: try on production
+[2025-07-08 00:28] U08U2UGANE6: Staging mein redis queue connection issue ata ya phir ik bar Irfan se share krna
+[2025-07-08 00:29] U086NTVN7K3: ok sir
+[2025-07-08 00:54] U086NTVN7K3: pass StateCode also as like CityCode and cityName in getOrder api
+[2025-07-08 01:25] U08U2UGANE6: code updated in staging server
+[2025-07-08 15:47] U08U2UGANE6: What is the payload you are using for manually force address validate api?
+[2025-07-08 16:49] U086NTVN7K3: {
+         "registrationId":1,
+           "notes": "Confirmed using Google Maps",
+           "status": "approved",
+           "source": "manual",
+         "forcedUspsOverride":true,
+          "updatedAddress": {
+           "serviceAddress1": "1600 PENNSYLVANIA AVE NW",
+           "serviceAddress2": "APT 4",
+           "city": "WASHINGTON",
+           "state": "DC",
+           "zipCode": "20500"
+         }
+[2025-07-08 17:01] U08U2UGANE6: ok this is good Irfan shared wrong payload
+[2025-07-08 17:01] U086NTVN7K3: ok let me cross check once
+[2025-07-08 17:02] U08U2UGANE6: Plz test all apis and let me know the result
+[2025-07-08 17:05] U086NTVN7K3: sir currently this is going: i think address should be in updatedAddress object?
+[2025-07-08 17:06] U086NTVN7K3: and sir, if the payload is wrong then why error not thrown?
+[2025-07-08 17:06] U08U2UGANE6: updatedAddress was optional I have updated it to be required now
+[2025-07-08 17:07] U086NTVN7K3: so currently this is the payload, is this correct:
+[2025-07-08 17:07] U08U2UGANE6: not correct
+[2025-07-08 17:07] U086NTVN7K3: what to update
+[2025-07-08 17:08] U08U2UGANE6: address come under this object
+         ``` "updatedAddress": {
+           "serviceAddress1": "1600 PENNSYLVANIA AVE NW",
+           "serviceAddress2": "APT 4",
+           "city": "WASHINGTON",
+           "state": "DC",
+           "zipCode": "20500"
+         }```
+[2025-07-08 17:08] U086NTVN7K3: wahi to mai bhi bol rha tha, address will be wrap inside updatedAddress...ok i am updating it
+[2025-07-08 17:13] U086NTVN7K3: sir, i changes address payload , but error come for address 1
+[2025-07-08 17:16] U08U2UGANE6: "updatedAddress": {
+           "serviceAddress1": "1600 PENNSYLVANIA AVE NW",
+           "serviceAddress2": "APT 4",
+           "city": "WASHINGTON",
+           "state": "DC",
+           "zipCode": "20500"
+         }
+[2025-07-08 17:17] U08U2UGANE6: serviceAddress1 required hai payload mein ap ne just address1 use kiya hai
+[2025-07-08 17:17] U086NTVN7K3: Ok
+[2025-07-08 17:32] U086NTVN7K3: is it correct:
+[2025-07-08 17:35] U086NTVN7K3: sir, is this correct , can i push the code?
+[2025-07-08 17:36] U08U2UGANE6: yes this is correct now the passed city,state,zipcode checked in database but not found
+[2025-07-08 17:37] U086NTVN7K3: ok sir, thank you
+[2025-07-08 18:41] U08U2UGANE6: ap ne ye process sahi se implement kr diya hai?
+[2025-07-08 18:41] U08U2UGANE6: agr koi chiz pending hai ya meeting mein check krna we can connect
+[2025-07-08 18:41] U086NTVN7K3: <https://meet.google.com/vhq-kbuc-dgp>
+[2025-07-08 19:32] U08U2UGANE6: websocket ka check krna
+[2025-07-08 19:32] U086NTVN7K3: staging or production
+[2025-07-08 19:32] U08U2UGANE6: unity staging mein websocket ka url wrong hai
+[2025-07-08 19:32] U08U2UGANE6: us mein se https remove kr do unity staging
+[2025-07-08 19:33] U086NTVN7K3: ok, sir, can you give me sometime , i am implementing, terminationCode api.
+[2025-07-08 19:33] U08U2UGANE6: ok
+[2025-07-09 21:45] U08U2UGANE6: Hello have you tested websocket
+[2025-07-12 01:18] U08U2UGANE6: order api calling twice
+[2025-07-12 01:19] U086NTVN7K3: noted , and putting under improvements
+[2025-07-12 01:20] U086NTVN7K3: sir, production pr aapka code ka push hoga, testing karni h.......
+[2025-07-12 01:22] U08U2UGANE6: abi push nhi huwa changes verify kr k push kry gy
+[2025-07-12 01:22] U086NTVN7K3: ok sir, waiting, kyubki uske baad hi test kar ke frontend ka code push karenge
+[2025-07-14 17:38] U086NTVN7K3: sir, which asana task you assign me to integrate , BFF token in buyflow
+[2025-07-14 17:40] U08U2UGANE6: I have added you in asana task
+[2025-07-14 18:19] U086NTVN7K3: how to implement this :
+         ```POST api/generate-token
+         {
+         "authKey":"PASS_HERE_UNIQUE_AUTH_KEY"
+         }
+         In backend server env file we need to add these constants 
+         AUTH_USERNAME=wajidirshad
+         AUTH_PASSWORD=Cash@1234
+         API_AUTH_KEY=UNQIEUE_KEY```
+[2025-07-14 19:55] U08U2UGANE6: below three constants are for Nadeem sir to add in server env file
+[2025-07-14 19:55] U08U2UGANE6: You have to implement this only
+         ```POST api/generate-token
+         {
+         "authKey":"PASS_HERE_UNIQUE_AUTH_KEY"
+         }```
+[2025-07-14 19:56] U086NTVN7K3: from where i get :"authKey":"PASS_HERE_UNIQUE_AUTH_KEY"
+[2025-07-14 19:56] U08U2UGANE6: pass here key which is saved in API_AUTH_KEY=UNQIEUE_KEY
+[2025-07-14 19:56] U08U2UGANE6: authKey will be saved in env file of server
+[2025-07-14 19:56] U08U2UGANE6: can I add it in staging server I have staging server access
+[2025-07-14 19:58] U086NTVN7K3: actually, i dont understand the flow of execution ,
+[2025-07-14 20:01] U08U2UGANE6: Username aur password expose nhi krna is liye username aur password ko privately server side pr rakhy gy front end se just key pass kr k new token mil jaye ga
+[2025-07-14 20:18] U086NTVN7K3: sir, 2 file h, env.production and env.development,  development m aur production environment m API_AUTH_KEY ky apass karna h , 'UNQIEUE_KEY' YE Constant h , yhi pass karna h?
+[2025-07-14 20:23] U08U2UGANE6: ye ap k liye nhi hai
+[2025-07-14 20:23] U08U2UGANE6: ap ne just api call krni hai
+[2025-07-14 20:25] U086NTVN7K3: just api call karun , without any payload ?
+[2025-07-14 20:26] U08U2UGANE6: payload b pass kro
+[2025-07-14 20:27] U08U2UGANE6: POST api/generate-token
+         {
+         "authKey":"AK_3f8bD9k72mT1xPvLqN5ZcJwRaHGoYQXe"
+         }
+[2025-07-14 20:27] U086NTVN7K3: sir, wahi to puch rha hun ki payload m API_AUTH_KEY ki value kya hogi
+[2025-07-14 20:27] U08U2UGANE6: ye me ne share ki hai value ye use kr lo
+[2025-07-14 20:29] U086NTVN7K3: auth key value constant h, hamesha yhi pass hoga? "authKey":"AK_3f8bD9k72mT1xPvLqN5ZcJwRaHGoYQXe"
+[2025-07-14 20:30] U08U2UGANE6: yes
+[2025-07-14 20:30] U08U2UGANE6: dynamic kesy rakh sakty hai any idea?
+[2025-07-14 20:31] U086NTVN7K3: wohi to problem to h sir, static rakhne se, bahut bada security lapse ho jayga , kyunki api call hogi , to payload m ye hamesha constant hoga
+[2025-07-14 20:36] U08U2UGANE6: IP add krty hai api mein ya origin
+[2025-07-14 20:37] U086NTVN7K3: we can use encryption decryption concept, i am sending authKey in encrypt format and you can take that authKey in encrypt format , and decrypt it in backend (because every time the encrypt code will be change)
+[2025-07-14 20:43] U08U2UGANE6: front end se ye authKey encrypt kr k send kro gy?
+[2025-07-14 21:03] U086NTVN7K3: Thik h sir , thoda time dijiye ...pahle basic  functionality implement kar lun,  I will update you
+[2025-07-14 22:27] U086NTVN7K3: sir iska response structure denge mujhe?
+         POST api/generate-token
+         {
+         "authKey":"AK_3f8bD9k72mT1xPvLqN5ZcJwRaHGoYQXe"
+         }
+[2025-07-14 22:30] U08U2UGANE6: ```{
+             "Status": true,
+             "msgCode": "API000",
+             "message": "You are logged in.",
+             "Token": "eyJ0eXAiOiJKV1QiLCJhbGciOiJIUzI1NiJ9.eyJpc3MiOiJodHRwczovL21hbmFnZS1hcGkuYXFzYXRlbC5jb20vYXBpL2dlbmVyYXRlLXRva2VuIiwiaWF0IjoxNzUyNTEyMzk0LCJleHAiOjE3NTI3MjgzOTQsIm5iZiI6MTc1MjUxMjM5NCwianRpIjoiQ1lPWkF1Nm5RNTBXelY0WSIsInN1YiI6IjE3OSIsInBydiI6IjIzYmQ1Yzg5NDlmNjAwYWRiMzllNzAxYzQwMDg3MmRiN2E1OTc2ZjcifQ.LON9G2BHYxKVfL0LbSyfUrHLsUHQveutalvQm_zH7zM"
+         }```
+[2025-07-14 22:30] U086NTVN7K3: thanku
+[2025-07-15 00:34] U086NTVN7K3: wajid sir i implement encryption :
+         check this chat for understanding , last and second last converstaion:<https://chatgpt.com/share/687553ea-78ac-8006-b845-ac24ba19fae2>
+         
+         and the common encryption key is this : 'NEXT_PUBLIC_ENCRYPTION_KEY', 'VoltMobile2024SecretKey#123'
+[2025-07-15 00:38] U086NTVN7K3: update me , once you are done , i am waiting
+[2025-07-15 02:36] U08U2UGANE6: use this secret key
+         ```ENCRYPTION_SECRET=QWxpY2VOb2RlU2VjcmV0S2V5VG9rZW5FbnhyeXB0ZWQyMzQ1Ng==```
+[2025-07-15 02:44] U086NTVN7K3: for both development and production
+[2025-07-15 02:46] U08U2UGANE6: yes same can use on production
+[2025-07-15 02:47] U086NTVN7K3: sir staging pr error aa rha h, {"error":"Decryption failed"}
+[2025-07-15 02:47] U08U2UGANE6: Nadeem sir se kehna ye production server pr env file mein add kr dy...
+         ```ENCRYPTION_SECRET=QWxpY2VOb2RlU2VjcmV0S2V5VG9rZW5FbnhyeXB0ZWQyMzQ1Ng==
+         AUTH_USERNAME=wajidirshad
+         AUTH_PASSWORD=Cash@1234```
+[2025-07-15 02:48] U086NTVN7K3: and sir, ek baar , nadeem sir se puch lijiye , ye encyption or decryption karna h ya nahi , ya phir hume existing decryption method use karna h
+[2025-07-15 02:48] U08U2UGANE6: try now
+[2025-07-15 02:49] U086NTVN7K3: abhi m staging pr use kar rha hun
+[2025-07-15 02:50] U086NTVN7K3: same error
+[2025-07-15 02:51] U08U2UGANE6: me ne testing authKey backend pr is method se create ki hai
+         ```function generateEncryptedAuthKey(array $payload): string
+         {
+             $key = env('ENCRYPTION_SECRET');
+             $iv = random_bytes(16);
+             $jsonPayload = json_encode($payload);
+         
+             $ciphertext = openssl_encrypt($jsonPayload, 'aes-256-cbc', $key, OPENSSL_RAW_DATA, $iv);
+             $token = base64_encode($iv . $ciphertext); // Combine IV and ciphertext
+         
+             return $token;
+         }
+         $authKey = $this-&gt;generateEncryptedAuthKey([
+             'client_id' =&gt; 'my-app',
+             'exp' =&gt; now()-&gt;addMinutes(20)-&gt;timestamp,
+         ]);```
+[2025-07-15 02:54] U086NTVN7K3: abhi rahne dete hain sir, abhi m static authkey  hi pass kar deta hun, isspe detail baat karni padegi , nadeem sir se (waise maine flag laga rakhi h, frontend pe encryption or without encryption)
+[2025-07-15 02:54] U08U2UGANE6: we can replace my-app with any other name
+[2025-07-15 02:55] U08U2UGANE6: backend pr me ne encryption k sth update kr diya hai pehly method se work nhi kry ga ab
+[2025-07-15 02:57] U086NTVN7K3: ek baar naddem sir se baat kar lijiye , abhi to app meeting m hi hain na, agar bole to revert back kar dijiyega , aur agar haan then we will continue wit this
+[2025-07-15 03:03] U08U2UGANE6: encryption k sth sahi rhy ga
+[2025-07-15 03:04] U086NTVN7K3: sir se baat ho gyi?
+[2025-07-15 03:04] U08U2UGANE6: ```import CryptoJS from "crypto-js";
+         
+         const ENCRYPTION_SECRET = process.env.NEXT_PUBLIC_ENCRYPTION_KEY!; // 32-char UTF-8 string
+         
+         export function encryptAuthKey(payload: Record&lt;string, any&gt;): string {
+           // Convert to JSON string
+           const message = JSON.stringify(payload);
+         
+           // Create 16-byte IV
+           const iv = CryptoJS.lib.WordArray.random(16);
+         
+           // Convert key string to WordArray
+           const key = CryptoJS.enc.Utf8.parse(ENCRYPTION_SECRET);
+         
+           // Encrypt message
+           const encrypted = CryptoJS.AES.encrypt(message, key, {
+             iv: iv,
+             mode: CryptoJS.mode.CBC,
+             padding: CryptoJS.pad.Pkcs7,
+           });
+         
+           // Combine IV + ciphertext
+           const combined = iv.clone().concat(encrypted.ciphertext);
+         
+           // Return base64 string (Laravel will base64_decode)
+           return CryptoJS.enc.Base64.stringify(combined);
+         }
+         const authKey = encryptAuthKey({
+           client_id: "my-app",
+           exp: Math.floor(Date.now() / 1000) + 60, // expires in 1 minute
+         });```
+[2025-07-15 03:04] U08U2UGANE6: You can generate authKey using this code
+[2025-07-15 03:09] U086NTVN7K3: what i have to do , i have to pass authkey in payload or generate the auth key in frontend using NEXT_PUBLIC_ENCRYPTION_KEY and then pass authkey in payload
+[2025-07-15 03:09] U086NTVN7K3: ?
+[2025-07-15 03:10] U08U2UGANE6: First generate encrypted authKey then pass authKey in payload
+[2025-07-15 03:10] U086NTVN7K3: ok
+[2025-07-15 03:17] U086NTVN7K3: sir, still error: "Decryption failed"
+[2025-07-15 03:34] U08U2UGANE6: client_id mein my-app use kiya hai?
+[2025-07-15 03:34] U086NTVN7K3: 1 min sir..
+[2025-07-15 03:40] U086NTVN7K3: 
+[2025-07-15 03:41] U086NTVN7K3: still failed
+[2025-07-15 03:44] U08U2UGANE6: ```import CryptoJS from "crypto-js";
+         
+         const ENCRYPTION_KEY = process.env.NEXT_PUBLIC_ENCRYPTION_KEY!; // Must be 32 bytes
+         
+         export function generateEncryptedAuthKey(payload: object): string {
+           const key = CryptoJS.enc.Utf8.parse(ENCRYPTION_KEY);
+           const iv = CryptoJS.lib.WordArray.random(16); // 128-bit IV
+         
+           const jsonPayload = JSON.stringify(payload);
+         
+           const encrypted = CryptoJS.AES.encrypt(jsonPayload, key, {
+             iv,
+             mode: CryptoJS.mode.CBC,
+             padding: CryptoJS.pad.Pkcs7,
+           });
+         
+           // Combine IV + ciphertext
+           const combined = iv.clone().concat(encrypted.ciphertext);
+         
+           // Base64 encode
+           return CryptoJS.enc.Base64.stringify(combined);
+         }
+         const authKey = generateEncryptedAuthKey({
+           client_id: "my-app",
+           exp: Math.floor(Date.now() / 1000) + 20 * 60, // 20 minutes expiry
+         });
+         
+         console.log("Encrypted Auth Key:", authKey);```
+[2025-07-15 03:44] U08U2UGANE6: try with this same code
+[2025-07-15 03:50] U086NTVN7K3: ```import CryptoJS from 'crypto-js';
+         import { environment } from '../environment';
+         
+         interface AuthKeyPayload {
+           client_id: string;
+           exp: number;
+         }
+         
+         export class EncryptionService {
+           private static instance: EncryptionService;
+           private readonly key: string;
+           private readonly enabled: boolean;
+         
+           private constructor() {
+             this.key = environment.encryption.key;
+             this.enabled = environment.encryption.enabled;
+             console.group('EncryptionService Initialization');
+             console.log('Encryption Enabled:', this.enabled);
+             console.log('Encryption Key:', this.key);
+             console.log('Key Length:', this.key.length);
+             console.groupEnd();
+           }
+         
+           public static getInstance(): EncryptionService {
+             if (!EncryptionService.instance) {
+               EncryptionService.instance = new EncryptionService();
+             }
+             return EncryptionService.instance;
+           }
+         
+           public generateAuthKey(): string {
+             console.group('Auth Key Generation');
+             console.log('Encryption Status:', this.enabled);
+             
+             if (!this.enabled) {
+               console.log('Using fallback static key');
+               console.groupEnd();
+               return 'AK_3f8bD9k72mT1xPvLqN5ZcJwRaHGoYQXe';
+             }
+         
+             try {
+               const payload: AuthKeyPayload = {
+                 client_id: 'my-app',
+                 exp: Math.floor(Date.now() / 1000) + 60, // expires in 1 minute
+               };
+         
+               console.log('Payload:', payload);
+         
+               // Convert to JSON string
+               const message = JSON.stringify(payload);
+               console.log('JSON Message:', message);
+         
+               // Create 16-byte IV
+               const iv = CryptoJS.lib.WordArray.random(16);
+               console.log('IV (Base64):', CryptoJS.enc.Base64.stringify(iv));
+         
+               // Convert key string to WordArray
+               const key = CryptoJS.enc.Utf8.parse(this.key);
+               console.log('Key (Base64):', CryptoJS.enc.Base64.stringify(key));
+         
+               // Encrypt message
+               const encrypted = CryptoJS.AES.encrypt(message, key, {
+                 iv: iv,
+                 mode: CryptoJS.mode.CBC,
+                 padding: CryptoJS.pad.Pkcs7,
+               });
+         
+               // Combine IV + ciphertext
+               const combined = iv.clone().concat(encrypted.ciphertext);
+         
+               // Get final base64 string
+               const result = CryptoJS.enc.Base64.stringify(combined);
+               console.log('Final Encrypted Auth Key:', result);
+               console.groupEnd();
+               return result;
+             } catch (error) {
+               console.error('Auth key generation failed:', error);
+               console.groupEnd();
+               throw new Error('Failed to generate auth key');
+             }
+           }
+         
+           public isEnabled(): boolean {
+             return this.enabled;
+           }
+         } ```
+[2025-07-24 01:47] U08U2UGANE6: Is this fixed?
+    [2025-07-24 01:49] U086NTVN7K3: yes, i informed nadeem sir, he is taking pull from my branch and testing, waiting for resposne from him
+    [2025-07-24 01:53] U08U2UGANE6: ok
+    ---end thread---
+[2025-07-24 17:06] U08U2UGANE6: You can use this code for generate-token api
+         ```app.controller('AuthController', function($scope, $http) {
+         
+             $scope.getToken = function() {
+                 var secretKey = CryptoJS.enc.Utf8.parse("12345678901234567890123456789012"); // 32-byte key
+                 var iv = CryptoJS.lib.WordArray.random(16); // 16-byte IV
+         
+                 var payload = {
+                     client_id: "my-app",
+                     value: "my-secret-value", // must match ENCRYPTION_SECRET_VALUE in Laravel
+                     exp: Math.floor(Date.now() / 1000) + (60 * 5) // expires in 5 minutes
+                 };
+         
+                 var jsonStr = JSON.stringify(payload);
+                 var encrypted = CryptoJS.AES.encrypt(jsonStr, secretKey, {
+                     iv: iv,
+                     mode: CryptoJS.mode.CBC,
+                     padding: CryptoJS.pad.Pkcs7
+                 });
+         
+                 // Combine IV + Ciphertext as binary
+                 var ivAndCipher = iv.concat(encrypted.ciphertext);
+                 var base64Encoded = CryptoJS.enc.Base64.stringify(ivAndCipher);
+         
+                 // Send request
+                 $<http://http.post|http.post>('/api/get-token', { authKey: base64Encoded })
+                     .then(function(response) {
+                         console.log("Token:", response.data);
+                     }, function(error) {
+                         console.error("Error:", error.data);
+                     });
+             };
+         
+         });```
+[2025-07-24 17:07] U08U2UGANE6: these constants must match in front end and backend. In backend these are saved in env file
+         ENCRYPTION_SECRET_KEY=
+         ENCRYPTION_SECRET_VALUE=
+[2025-07-24 17:07] U086NTVN7K3: Ok let's me test from local in production environment
+[2025-07-24 17:09] U08U2UGANE6: code is an example you can make modifications according to your project
+[2025-07-24 17:18] U086NTVN7K3: still get error:
+         <https://api-go-volt.aqsatel.com/api/generate-token>
+         
+         NEXT_PUBLIC_CLIENT_ID=my-app
+         NEXT_PUBLIC_SECRET_MESSAGE=my-secret-value
+         NEXT_PUBLIC_ENCRYPTION_KEY=12345678901234567890123456789012
+[2025-07-24 17:19] U08U2UGANE6: ye constants add kiye hai
+         ENCRYPTION_SECRET_KEY=
+         ENCRYPTION_SECRET_VALUE=
+[2025-07-24 17:19] U08U2UGANE6: ye values use ho rhi hai
+[2025-07-24 17:19] U08U2UGANE6: Irfan ne share ki hu gi ye keys
+[2025-07-24 17:20] U086NTVN7K3: iss token ko decrypt kijiye:
+         
+         ```X/Uv4Vu6IPdX/viMSGg7RcC0nolgOry7LoaMFDCdLsIOujmEmYwfDrT4EtuJlu2Q```
+[2025-07-24 17:21] U08U2UGANE6: isko decrypt krny k liye mujhy ENCRYPTION_SECRET_KEY chahie
+[2025-07-24 17:22] U086NTVN7K3: already appne send kiya h mujhe abhi , Authcontroller:12345678901234567890123456789012
+[2025-07-24 17:23] U086NTVN7K3: api already bani h iski...
+[2025-07-24 17:23] U08U2UGANE6: me ne dummy send kiya real ap k pas hona chahie
+[2025-07-24 17:24] U086NTVN7K3: jo irfan ne mujhe diya tha wo ye h: 84917230561793825106482937512345
+[2025-07-24 17:25] U08U2UGANE6: ye use kro aur secret value b di ho gi?
+[2025-07-24 17:27] U086NTVN7K3: sir, we have , client id, secret message and encryption key,  aur secrret message hi secret key h
+         NEXT_PUBLIC_CLIENT_ID=my-app
+         NEXT_PUBLIC_SECRET_MESSAGE=my-secret-message
+         NEXT_PUBLIC_ENCRYPTION_KEY=84917230561793825106482937512345
+[2025-07-24 17:33] U08U2UGANE6: okay ye use kro
+[2025-07-24 17:52] U08U2UGANE6: I have generated the token
+[2025-07-24 17:53] U086NTVN7K3: using same values that i shared to you with this url : <https://api-go-volt.aqsatel.com/api/generate-token>
+[2025-07-24 17:53] U086NTVN7K3: ?
+[2025-07-24 17:53] U08U2UGANE6: I tried on localhost
+[2025-07-24 17:54] U08U2UGANE6: I need to check these values are also saved in backend server
+    [2025-07-24 17:54] U086NTVN7K3: ok try, and update me
+    ---end thread---
+[2025-07-24 17:54] U086NTVN7K3: can you try with production url
+[2025-07-24 18:07] U08U2UGANE6: Nadeem sir se kehna ye values go volt backend project mein verify krna missing lag rhi hai
+[2025-07-24 18:08] U086NTVN7K3: kaun kaun si values , ek baar wrap kr ke denge app?
+[2025-07-24 18:08] U08U2UGANE6: ENCRYPTION_SECRET_KEY=84917230561793825106482937512345
+         ENCRYPTION_SECRET_VALUE=my-secret-message
+         AUTH_USERNAME=wajidirshad
+         AUTH_PASSWORD=Cash@1234
+[2025-07-24 18:09] U08U2UGANE6: username and password change kr sakty hai jis user ko apis k liye use krna wo user credentials yaha put kr dy
+[2025-07-24 18:10] U086NTVN7K3: client id bhi chanhiye , 'my-app'
+[2025-07-24 18:14] U08U2UGANE6: ye hard coded hai backend api code mein
+[2025-07-24 18:15] U086NTVN7K3: ok then no issue, m frontend se yhi bhej rha hun
+    [2025-07-24 18:16] U086NTVN7K3: but it should not be hardcoded, i noted it, i will make it move in environment file later , first once the generate token problem resolve...
+    [2025-07-24 18:17] U08U2UGANE6: token egenrated by using live url
+    [2025-07-24 18:17] U08U2UGANE6: try from your side
+    [2025-07-24 18:21] U08U2UGANE6: ab token generate ho gya?
+    ---end thread---
+[2025-07-24 18:25] U086NTVN7K3: sir, apko, volt crm ka access h?
+[2025-07-24 18:25] U08U2UGANE6: nhi hai access
+[2025-07-24 18:26] U08U2UGANE6: I have successfully generated token
+[2025-07-24 18:26] U086NTVN7K3: nadeem sir, respnse nhi kar rahe , ek baar wait kr lete h , server pr value sahi h ya nhi
+[2025-07-24 18:27] U086NTVN7K3: kyun site pr abhi bhi fail ho raha h
+[2025-07-24 18:28] U08U2UGANE6: mujhy bta diya unho ne I am on google meet with him
+[2025-07-24 18:28] U086NTVN7K3: ek baar ye api validate karenge , uske baad isme error aa rha h:<https://api-go-volt.aqsatel.com/api/californiaLifeline/registration/start>
+[2025-07-24 18:28] U08U2UGANE6: first generate token
+[2025-07-24 18:29] U08U2UGANE6: then call this api
+[2025-07-24 18:46] U086NTVN7K3: token generated but start api , gives error:
+    [2025-07-24 21:36] U08U2UGANE6: <@U086A1MVBKL>
+    ---end thread---
+[2025-08-08 02:08] U08U2UGANE6: Hi Rajnish You will get zipCode in this url parameters auto fill form using this value.
+         <https://enroll.govoltmobile.com/?zipCode=76876>
+    [2025-08-08 17:39] U086NTVN7K3: is this about resume link, from crm to buyflow redirection?
+    [2025-08-08 18:15] U08U2UGANE6: No its from govolt website
+             <https://www.govoltmobile.com/>
+    [2025-08-08 18:16] U086NTVN7K3: i dont understand where to integrate this and what does it mean
+    [2025-08-08 19:37] U08U2UGANE6: is page pr kam krna hai apko
+             
+             <https://enroll.govoltmobile.com/?zipCode=76876>
+    ---end thread---
+[2025-08-08 02:09] U08U2UGANE6: You will get parameter like this get this parameter and put into zipcode input field
+[2025-08-08 02:10] U086NTVN7K3: Only zip code , no email id
+[2025-08-08 02:10] U086NTVN7K3: ?
+[2025-08-08 02:11] U08U2UGANE6: yes only zipcode
+[2025-08-08 21:51] U08U2UGANE6: Mihir and Aadil not available can you do some fixes in bulk process
+[2025-08-08 21:56] U086NTVN7K3: Is it urgent??
+[2025-08-08 21:57] U086NTVN7K3: If it is urgent then tell me...else I will fix till morning
+[2025-08-08 22:13] U08U2UGANE6: ok can we discuss about it you can do later
+[2025-08-08 22:22] U08U2UGANE6: share meeting link
+[2025-08-08 22:25] U086NTVN7K3: give me 5 minutes
+[2025-08-08 22:59] U086NTVN7K3: <https://meet.google.com/sgo-mejj-eci>
+[2025-08-08 23:09] U086NTVN7K3: telll me when ready to connect
+[2025-08-08 23:38] U08U2UGANE6: Joining now
+[2025-08-08 23:39] U086NTVN7K3: ok
+[2025-08-09 19:25] U08U2UGANE6: generate-token api mein jo token api response mein return hota ap wo use krty ho ya nhi?
+[2025-08-09 20:40] U08U2UGANE6: Using this method I have created encrypted token
+         ```function encryptToken(token) {
+             return CryptoJS.AES.encrypt(token, secret).toString();
+         }```
+[2025-08-10 15:12] U08U2UGANE6: ```GET /api/system/getStagingCounts
+         {
+             "companyId":"UNITYCRM0021",
+             "userID":3,
+             //"fileId":10989 //optional
+              "Code":"BULK_TRANSFER_IN_UCL"
+         }
+         GET /api/system/getStagingRecords/2876
+         {
+             "companyId":"UNITYCRM0021",
+             "userID":3,
+             "IsProcessed":1, //optional
+             // "IsFailed":"", //optional
+             // "IsCompleted": "" //optional
+             //  "IsExport":1,  // only pass when calling for csv export
+             "perPage":50
+         }```
+[2025-08-11 21:11] U086NTVN7K3: wajid sir, Transferred status mein : 'Complete, In-progress and failed ' ko replace karke 'DOne , send and failed' bind karni h?
+    [2025-08-11 21:16] U08U2UGANE6: Its already Done,Send,Failed
+    [2025-08-11 21:17] U08U2UGANE6: We were talking about BULK_Transfer_IN_UCL
+    [2025-08-11 21:18] U086NTVN7K3: yahan frontend m bhi wahi bind , but in ui completed, inprogress and failed in case of transfer status, is it right? no need to change
+    [2025-08-11 21:18] U086NTVN7K3: ?
+    [2025-08-11 21:19] U08U2UGANE6: Front end mein ap dekh lo kaya hai backend se yehi return ho rha DONE,SEND,FAILED
+    [2025-08-11 21:19] U086NTVN7K3: ok sir
+    ---end thread---
+[2025-08-11 21:13] U086NTVN7K3: m bind kar rha hun, ek baar confirm kar dijiye
+[2025-08-15 16:06] U08U2UGANE6: Are you there?
+[2025-08-15 16:06] U086NTVN7K3: Yes sir,
+[2025-08-15 16:07] U08U2UGANE6: You will get both params in url prefill form fields and hit the api on page load in this page.
+         ```<https://enroll.govoltmobile.com/?zipCode=76878&amp;mail=wajidirshad92%40gmail.com>```
+[2025-08-15 16:08] U086NTVN7K3: Sir, its about resume link or deep link feature , which is used to redirect user from volt crm to buyflow....?
+[2025-08-15 16:10] U08U2UGANE6: Its not resume link and deep link. Its about new user visits govolt website
+         `<https://www.govoltmobile.com/>`
+[2025-08-15 16:10] U08U2UGANE6: fills this form and redirected to enroll page `<https://enroll.govoltmobile.com/?zipCode=76878&amp;mail=wajidirshad92%40gmail.com>`
+[2025-08-15 16:12] U086NTVN7K3: Oh...yes.yes, sorry....I will do it....from 5:30 or 6 pm , I will seat to implement this...
+[2025-08-15 16:12] U08U2UGANE6: ok thanks
+[2025-08-15 19:39] U08U2UGANE6: Is this completed?
+[2025-09-11 00:33] U08U2UGANE6: Mingle,Unity switch not displaying in Staging.
+[2025-09-11 00:34] U086NTVN7K3: it may be the issue of permission ,
+[2025-09-11 00:36] U08U2UGANE6: plz add permission for userid 179 on unity.
+[2025-09-11 00:36] U08U2UGANE6: wajidirshad is username
+[2025-09-11 00:39] U086NTVN7K3: connect to Naddem sir, he may be probably resolve this
+[2025-09-11 20:10] U08U2UGANE6: Can you share your account credentials to login on staging. Can you see switch option from your account?
+[2025-09-11 21:32] U086NTVN7K3: Sir , i am always using your credentials...I think Irfan can help in this issue
+[2025-09-15 18:06] U086NTVN7K3: Hello sir, lets connect :
+         <https://meet.google.com/ufx-dbxr-tzk>
+[2025-09-15 18:22] U08U2UGANE6: POST api/Customer/CreatePrepaidCustomer
+[2025-09-15 18:24] U086NTVN7K3: ok sir, i am updating you , if i will face any issue,  and check if possible send coupan api
+[2025-09-15 18:24] U08U2UGANE6: There is no coupon api... We were using plan disocunt api. /api/Pre-paid/PrePaidDiscounts
+[2025-09-15 22:40] U08U2UGANE6: 
+[2025-09-15 22:40] U086NTVN7K3: sir ye updated payload h?
+[2025-09-15 22:40] U08U2UGANE6: Add another field in payload paymentMethodId
+[2025-09-15 22:40] U08U2UGANE6: yes payload hai
+[2025-09-15 22:42] U086NTVN7K3: but sir, payload m paymentMethodId nhi h/ , aur value kya hogi
+[2025-09-15 22:42] U08U2UGANE6: It will be stripe payment method id, or braintree or <http://authorize.net|authorize.net> payment nonce
+[2025-09-15 22:44] U086NTVN7K3: sir, look i need to pass in payload the id of pyment methos, i am asking what are the possible value for this , can you give me th demo paylod of paymentMethodId
+[2025-09-15 22:48] U08U2UGANE6: I am sharing sample code .....
+[2025-09-15 22:50] U08U2UGANE6: If you have any questions you can contact with robin
+[2025-09-15 22:50] U086NTVN7K3: o thank you
+[2025-09-15 22:50] U08U2UGANE6: I will be available tomorrow.
+[2025-09-15 22:50] U086NTVN7K3: ok sir
+[2025-09-15 23:16] U086NTVN7K3: sir, how can i send simType in payload, i am not seeing any payload attribut for simType
+[2025-09-16 00:34] U08U2UGANE6: Sim type will be physical or esim
+[2025-09-16 00:35] U086NTVN7K3: And the attribute name will be 'simType'
+[2025-09-16 00:35] U08U2UGANE6: Ask Nadeem sir if sim will be always physical or we need to add section to select sim Type
+[2025-09-16 00:35] U08U2UGANE6: yes attribute name will be same as written in payload
+[2025-09-16 00:35] U086NTVN7K3: In payload i did not see that's why I am asking
+[2025-09-16 00:36] U08U2UGANE6: orderType
+[2025-09-16 00:37] U086NTVN7K3: Ok not simType its orderType?
+[2025-09-16 00:37] U08U2UGANE6: yes
+[2025-09-16 00:37] U086NTVN7K3: Ok sir, thanku
+[2025-09-16 00:38] U086NTVN7K3: And sir, generate-token api is available on mingle like in volt buyflow for unity
+[2025-09-16 00:38] U086NTVN7K3: ?
+[2025-09-16 00:39] U08U2UGANE6: Not sure plz check if not available tell to Robin he will add..
+[2025-09-16 00:39] U08U2UGANE6: Or tell to Irfan
+[2025-09-16 00:40] U086NTVN7K3: Ok sir thank you
+[2025-09-16 19:17] U086NTVN7K3: sir ,from where , i pass enrollmentId:
+[2025-09-16 19:28] U08U2UGANE6: You can pass any random digit into it, as we are using these for activation key
+         Please provide at least 7 digits or more !
+    [2025-09-16 19:32] U08U2UGANE6: same for shopifyCustomerId
+    ---end thread---
+[2025-09-16 19:30] U086NTVN7K3: and sir many other fields , that we are not able to pass here  as this is customer Iinterface , see image i marked :
+[2025-09-16 19:34] U08U2UGANE6: "trailAmount": 0,
+           "trial_occurrences": 1, these two pass as it is...
+[2025-09-16 19:34] U08U2UGANE6: taxIncluded Nadeem sir can tell what we need to pass 0 or 1
+[2025-09-16 19:34] U08U2UGANE6: for this endpoint CustomerId will be 0 always.. }/api/Customer/CreatePrepaidCustomer
+[2025-09-16 19:34] U086NTVN7K3: ok
+[2025-09-16 19:35] U08U2UGANE6: "autoRenew": true, always true ....
+         "intervalLength": 30, plan api will give you expiration days field pass its value in it
+[2025-09-16 19:41] U086NTVN7K3: Now this error come , as we are not passing card details in this api:
+[2025-09-16 19:42] U08U2UGANE6: I shared sample front end yesterday
+[2025-09-16 19:43] U086NTVN7K3: but this takes card detais , how can we pass , card details here, as we are not taking from customer: "createTransactionRequest": {
+           "createTransactionRequest": {
+             "refId": 732609,
+             "transactionRequest": {
+               "amount": "15.00",
+               "planAmount": 15,
+               "quantity": 1,
+               "payment": {
+                 "creditCard": {
+                   "cardNumber": "4111111111111111",
+                   "expirationDate": "2025-12",
+                   "cardCode": "846",
+                   "cardHolderFName": "Anastasia",
+                   "cardHolderLName": "Slaughter",
+                   "nameOnCard": "Anastasia Slaughter",
+                   "cardZipCode": "75020",
+                   "cardBillingAddress": "12219 Tyson Cove, Austin, TX, USA",
+                   "cardState": "TX",
+                   "cardCity": "Austin"
+                 }
+               }
+             }
+           },
+[2025-09-16 19:44] U08U2UGANE6: card detail not using to charge payment
+[2025-09-16 19:45] U086NTVN7K3: i understand , but what i need to pass , all fields as empty string , as we not have card details of user here
+    [2025-09-16 19:46] U08U2UGANE6: Not empty take these info from customer and pass it
+    [2025-09-16 19:47] U08U2UGANE6: If not fit in logic pass dummy detail for now in these fields
+    [2025-09-16 19:47] U086NTVN7K3: no, i cant , because if i do , then no meaning of using gateway  like strip, braintree
+    [2025-09-16 19:48] U08U2UGANE6: what you cant?
+    [2025-09-16 19:49] U08U2UGANE6: share meeting link if need clearance
+    [2025-09-16 19:49] U086NTVN7K3: from frontend ui , we are not implementing the card details form , so that user can enter , the user will enter card details in Strip User interface not in our application
+    [2025-09-16 19:50] U08U2UGANE6: yesterday I saw card details figma design
+    [2025-09-16 19:53] U086NTVN7K3: Yes in figma there , but it was wrong , if we take card detail in application then there is no meaning of implementing Gateway payment like Strip or braintree or ADN
+    [2025-09-16 20:03] U08U2UGANE6: It has meaning
+    [2025-09-16 20:03] U08U2UGANE6: We need to create payment token which is possible only using custom card not there built in checkout
+    [2025-09-16 20:05] U086NTVN7K3: i think we need a meeting with naddeem sir, and robin to discuss the things , i will share you meeting link
+    [2025-09-16 20:05] U08U2UGANE6: ok
+    [2025-09-16 20:09] U086NTVN7K3: ok, sir, let robin come first
+    ---end thread---
+[2025-09-16 19:45] U08U2UGANE6: You have to use an api to check which gateway is active right now if stripe use stripe code and create payment method id.
+[2025-09-16 22:18] U08U2UGANE6: const { paymentMethod, error } = await stripe.createPaymentMethod({
+                         type: "card",
+                         card: card,
+                     });
+    [2025-09-16 22:34] U08U2UGANE6: Can you confirm this plz... are you using this code to create paymentMethodId?
+    [2025-09-16 22:36] U086NTVN7K3: no sir not, now but, i am going to implement according to script you shared ...for our consistency,
+    ---end thread---
+[2025-09-16 22:18] U08U2UGANE6: Are you creating like this?
+[2025-09-16 22:33] U086NTVN7K3: sir, according to explaination of robin , i need to reimplement the things
+[2025-09-18 22:55] U08U2UGANE6: In Unity when order is rejected a popup open ask there rejection reason and pass it as remarks in api payload. Note in api payload there is a field *remarks*
+[2025-09-18 23:21] U086NTVN7K3: Sir, in case of strip , we dont need these fields as required:
+         ```{
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": {
+                 "createTransactionRequest.transactionRequest.payment.creditCard.cardNumber": [
+                     "The create transaction request.transaction request.payment.credit card.card number field is required."
+                 ],
+                 "createTransactionRequest.transactionRequest.payment.creditCard.cardCode": [
+                     "The create transaction request.transaction request.payment.credit card.card code field is required."
+                 ],
+                 "createTransactionRequest.transactionRequest.payment.creditCard.nameOnCard": [
+                     "The create transaction request.transaction request.payment.credit card.name on card field is required."
+                 ]
+             },
+             "Token": null
+         }```
+[2025-09-18 23:22] U08U2UGANE6: pass dummy data in case of stripe.
+    [2025-09-18 23:24] U086NTVN7K3: if we pass dummy data then , it would processed in backend?, it will not affect any thing else?
+    [2025-09-18 23:34] U08U2UGANE6: It will not effect any thing.
+    [2025-09-18 23:34] U086NTVN7K3: ok sir
+    [2025-09-18 23:34] U08U2UGANE6: You can test.
+    [2025-09-18 23:35] U086NTVN7K3: Sure sir, doing so
+    ---end thread---
+[2025-09-18 23:22] U086NTVN7K3: What happens sir,  in order-review when oder rejected,  before clicking rejected,  I think the remark is mandatory field , and I think the pop up is open only after api success or failure.
+         Are you talking in that context?
+[2025-09-18 23:23] U08U2UGANE6: Yes but Nadeem sir has told me that in case of reject we should show a popup and ask for rejection reason.
+    [2025-09-18 23:26] U086NTVN7K3: ok i connected with Naddem sir, and i cleared what to do . Thank You
+    ---end thread---
+[2025-09-25 19:49] U08U2UGANE6: Hi Rajnish, I need these values which we are saving in database for these so that I can get data from DB and compare with these values to check the radio buttons.
+[2025-09-25 20:05] U086NTVN7K3: Give me few minutes sir, I am on the way to office...after we will connect for this
+[2025-09-29 21:18] U086NTVN7K3: Hello wajid sir , Need to add generate-token api in mingle as well ...
+    [2025-09-29 21:19] U08U2UGANE6: ok
+    [2025-09-29 22:25] U086NTVN7K3: let me update once done
+    [2025-09-29 23:18] U08U2UGANE6: done
+    [2025-09-29 23:24] U086NTVN7K3: Ok sir
+    ---end thread---
+[2025-09-30 02:04] U086NTVN7K3: NEXT_PUBLIC_API_URL=<https://mingle-stg-api.aqsatel.com/api>
+         NEXT_PUBLIC_ENCRYPTION_KEY=84917230561793825106482937512345
+         NEXT_PUBLIC_CLIENT_ID=my-app
+         NEXT_PUBLIC_SECRET_MESSAGE=my-secret-message
+         NEXT_PUBLIC_TOKEN_EXPIRATION=300,
+         
+         token generation failed
+    [2025-09-30 20:00] U086NTVN7K3: sie, are you looking in to it?, is variables correct onment file correct?
+    [2025-09-30 20:08] U08U2UGANE6: try now
+    [2025-09-30 20:08] U086NTVN7K3: ok sir
+    [2025-09-30 20:09] U086NTVN7K3: Internal server error:
+    [2025-09-30 20:11] U08U2UGANE6: show me error
+    [2025-09-30 21:01] U086NTVN7K3: sir its Internal server error itself , thats why the response not come , nothing to share more than this , becasue its internal server error
+    [2025-09-30 22:34] U086NTVN7K3: Sir, are you there?
+    [2025-09-30 23:30] U08U2UGANE6: try now
+    [2025-09-30 23:31] U086NTVN7K3: Now, its working sir, Thanku so much . what was the issue
+    [2025-09-30 23:32] U08U2UGANE6: code was replaced by any other github repo... when I tested on localhost it was working fine.
+    ---end thread---
+[2025-09-30 23:33] U086NTVN7K3: and sir in backend , Are we using this '*AES-CBC (Advanced Encryption Standard  - Cipher Block Chaining)*' for decryption of auth key ?
+[2025-09-30 23:33] U08U2UGANE6: yes aes-256-cbc
+[2025-09-30 23:34] U086NTVN7K3: ok sir, Thanku so much
+[2025-10-01 16:22] U08U2UGANE6: I don;t about it.. try now if it works.
+[2025-10-01 16:44] U086NTVN7K3: sir, i describe the problem there , in case of success response , the origin related attribute in response header is not coming thats why it shows CORS Error , in case of failure origin related attribute coming in response header , working in case id api fails when Status is false , but not working when Status is true:
+         /CreatePrepaidCustomer:
+         <https://outworktech.slack.com/archives/C08B7687K0B/p1759167706778499>
+    [2025-10-01 18:48] U08U2UGANE6: Irfan can resolve it.
+    ---end thread---
+[2025-10-01 18:49] U08U2UGANE6: In order review page Are you using this object order-&gt;NationalDBRequirements?
+[2025-10-01 18:50] U086NTVN7K3: yes, i am using but in which context you are talking about?
+[2025-10-01 18:51] U08U2UGANE6: If not using it I need to remove it so that api loads fast. are you using it in list of orders from this api /api/orders/review-details
+[2025-10-01 18:56] U086NTVN7K3: Yes we are using
+[2025-10-01 19:51] U086NTVN7K3: let me know sir, when you are free , we will connect
+[2025-10-01 19:51] U08U2UGANE6: ok just give me 5 minute to resolve a mingle conflict.
+[2025-10-01 19:53] U086NTVN7K3: ok sir, no issue , meanwhile , we first finish the work on which currently working.
+[2025-10-01 20:15] U086NTVN7K3: sir, can we connect
+[2025-10-01 20:16] U08U2UGANE6: yes
+[2025-10-01 20:16] U086NTVN7K3: <https://meet.google.com/dtg-hzeq-cmi>
+[2025-10-01 20:23] U086NTVN7K3: cs_test_a1fHJpLoVUSZHLPP4Wxj2TF2jej8aDrIE4BONO91qVmiAuU8la3aBr52SO
+[2025-10-03 15:34] U086NTVN7K3: sir, i Need a active prepaid customerId on mingle staging
+[2025-10-03 15:39] U086NTVN7K3: sir, i create multiple active prepaid customer in mingle-stg using /CreatePrepaidCustomer: but the problem is subscriberId is String and when i do perform any operation using this subscriberId it gives me error like subscriberId must be a  string
+    [2025-10-03 19:08] U08U2UGANE6: CustomerId null
+    ---end thread---
+[2025-10-03 15:50] U086NTVN7K3: Now, second thing is , i need :
+         1./api/integration/getDefaultSubscriptionType
+         2. /CreatePrepaidCustomer
+         
+         on mingle production
+    [2025-10-03 18:43] U08U2UGANE6: this api not exist getDefaultSubscriptionType
+    [2025-10-03 18:45] U086NTVN7K3: getDefaultSubscriptionType , this api exist in mingle staging to determine which gateway is active now, like if stripe then if return stripe
+    [2025-10-03 18:46] U086NTVN7K3: but according to me , hold on the issue , first we have to confront eachother in meeting , to disscuss the problem i am facing ...... then you start to resolve this
+    [2025-10-03 18:46] U08U2UGANE6: ok
+    ---end thread---
+[2025-10-03 16:50] U086NTVN7K3: Text me when available
+[2025-10-03 17:41] U086NTVN7K3: genrate-token api is not available in mingle production
+[2025-10-03 18:30] U08U2UGANE6: ok checking all these problems... code is not on mingle production until we have not fully tested everything.
+[2025-10-03 18:34] U086NTVN7K3: sure sir, no problem take your time , but we have to connect for a while to discuss the flow of payment integration of existing customer  in myAccount application . unlike we did in Ombee Mobile for new customer for payment through stripe checkout .
+         can we connect now at 7 pm?
+[2025-10-03 18:42] U08U2UGANE6: ok we can connect
+[2025-10-03 18:42] U086NTVN7K3: ok sir, we will connect at 7pm.
+[2025-10-03 19:13] U086NTVN7K3: lets connect:
+         <https://meet.google.com/yik-iysq-rhc>
+[2025-10-03 19:21] U08U2UGANE6: 
+[2025-10-03 19:51] U08U2UGANE6: paymentMethodToken pass in payload of update subscription api.
+[2025-10-03 20:37] U08U2UGANE6: For Ombi login page userName is same as given but AccountPassword is not used for login purpose.
+[2025-10-03 20:38] U08U2UGANE6: Mihir has a customer account login credentials of production mingle api.
+[2025-10-03 20:39] U086NTVN7K3: Yes I also have , the new api changes you did in staging , so I need to credentials of staging so that I can do implement based on your changes on staging
+[2025-10-03 20:40] U08U2UGANE6: You can reset password of user and remember credentials
+[2025-10-03 20:41] U086NTVN7K3: Ok sir, let me try
+[2025-10-03 21:12] U086NTVN7K3: login successful , but still got this error
+    [2025-10-03 21:49] U086NTVN7K3: is it fixed?
+    [2025-10-03 21:49] U08U2UGANE6: yes but code not merged yet.
+    [2025-10-03 21:49] U086NTVN7K3: ok let me update once done
+    [2025-10-03 21:50] U08U2UGANE6: merged check now
+    [2025-10-03 21:52] U086NTVN7K3: still same error:
+    [2025-10-03 21:54] U08U2UGANE6: code not merged yet
+    [2025-10-03 21:54] U086NTVN7K3: ok sir
+    [2025-10-03 23:23] U086NTVN7K3: got internal server error:
+    [2025-10-04 02:42] U08U2UGANE6: Its resolved you can continue <@U086NTVN7K3>
+    ---end thread---
+[2025-10-03 21:31] U08U2UGANE6: How we can set like stripe custom checkout use in CRM but Stripe built in checkout use in mobile app how we recognize this?
+[2025-10-03 21:38] U086NTVN7K3: sir, i didn't get ?
+[2025-10-03 21:39] U08U2UGANE6: For example we have built both stripe built in and custom checkouts.. custom checkout we want to enable in mbl app and built in we want to enable in CRM.
+[2025-10-03 21:42] U086NTVN7K3: we just need to call createCheckoutSession method of stripe and pass all the details that needs to display in stripe checkout page left section. it will work same in crm and mobile. (for Mobile specific, i did not work in mobile specific application, so i cant tell you 100% , but a/c to me it will work in both).
+[2025-10-03 21:48] U08U2UGANE6: ok I will find the solution.
+[2025-10-06 17:35] U08U2UGANE6: anything need from my side?
+[2025-10-06 17:37] U086NTVN7K3: I will update if any issue i will face?
+[2025-10-06 17:38] U08U2UGANE6: ok let me know
+[2025-10-06 17:45] U086NTVN7K3: ok
+[2025-10-06 17:57] U08U2UGANE6: plz reply to Pravendra sir share the required info
+[2025-10-06 17:59] U086NTVN7K3: yah i did
+[2025-10-06 18:11] U086NTVN7K3: Hello sir,
+         In case of Auto Renew , How can we pass the card details in api , because we are not taking any payment from the customer , we are just taking card details (so this is independent of gateway logic)
+[2025-10-06 18:12] U08U2UGANE6: There are two options in it existing card,  new card... Our goal is to not charge in case renew date is in future.
+[2025-10-06 18:13] U08U2UGANE6: card detail always dependent on gateway logic
+[2025-10-06 18:14] U086NTVN7K3: ok so need to generate the card details in nounce and then pass in api?
+[2025-10-06 18:15] U08U2UGANE6: yes for stripe for <http://authorize.net|authorize.net> no need to create nonce
+[2025-10-06 18:16] U086NTVN7K3: so how can we send the card details , directly as raw format
+[2025-10-06 18:19] U08U2UGANE6: In case of stripe don't send raw card
+[2025-10-06 18:22] U086NTVN7K3: sir, the same thing i am asking , how can we send card deatils in any case , because i know , we cant send raw card details.
+[2025-10-06 18:22] U08U2UGANE6: send meeting link
+[2025-10-06 18:23] U086NTVN7K3: 1 min
+[2025-10-06 18:33] U086NTVN7K3: <https://meet.google.com/ogj-zwjv-qyd>
+    [2025-10-06 18:33] U08U2UGANE6: give me 5 mint
+    [2025-10-06 18:34] U086NTVN7K3: ok
+    [2025-10-06 18:36] U08U2UGANE6: joining
+    ---end thread---
+[2025-10-06 18:36] U086NTVN7K3: sir, i need password of this customerId , 62 having username :Wajid08182753 and its email is <mailto:wajidirshad92@gmail.com|wajidirshad92@gmail.com>
+[2025-10-06 18:48] U08U2UGANE6: stg@1234
+[2025-10-06 20:26] U08U2UGANE6: Unity production can you see sidebar using my user account credentials?
+[2025-10-06 20:27] U086NTVN7K3: Yes, few minutes ago, I opened , and I saw, 
+         Do once agin logout and login
+[2025-10-06 20:28] U08U2UGANE6: I did many times
+[2025-10-06 20:32] U086NTVN7K3: 
+[2025-10-06 20:32] U086NTVN7K3: I am seeing
+[2025-10-06 20:36] U08U2UGANE6: check on PC and if displaying once do hard refresh ctrl+shift+R
+[2025-10-06 20:40] U086NTVN7K3: for me its visible , do one thing, clear the cache then ctrl+shift+R then loagin again
+    [2025-10-06 20:47] U08U2UGANE6: Now visible
+    ---end thread---
+[2025-10-06 20:48] U086NTVN7K3: join meeting with same link:<https://meet.google.com/ogj-zwjv-qyd>
+[2025-10-07 19:29] U08U2UGANE6: Hi plz share meeting link
+[2025-10-07 19:31] U086NTVN7K3: Wait a minute
+[2025-10-07 19:46] U086NTVN7K3: join:
+         <https://meet.google.com/mgn-siyw-jru>
+[2025-10-07 20:11] U086NTVN7K3: Sir m 5 min m aa rha hun....line pr hi rahna ...
+    [2025-10-07 20:11] U08U2UGANE6: ok
+    [2025-10-07 20:21] U08U2UGANE6: try now
+    ---end thread---
+[2025-10-07 20:22] U086NTVN7K3: 1 min sir
+[2025-10-07 20:23] U08U2UGANE6: can you send me stripe key that you are using in frontend to create payment method token
+[2025-10-07 20:26] U08U2UGANE6: pk_test_f4XYknGSOAkXbyu3eYou13Tz00Q9GG6ILN
+[2025-10-07 20:28] U086NTVN7K3: 1 min sir, laptop switch off ho gya
+[2025-10-07 22:14] U086NTVN7K3: 
+[2025-10-08 14:54] U08U2UGANE6: what is the payload of this api...
+         api/Pre-paid/email-new-password
+    [2025-10-08 14:57] U086NTVN7K3: {
+                 "companyId": "UNITYCRM0021",
+                 "email": "<mailto:raj@gmail.com|raj@gmail.com>"
+             }
+    [2025-10-08 14:57] U08U2UGANE6: thanks
+    ---end thread---
+[2025-10-08 14:55] U086NTVN7K3: 1 min sir, i am sharing
+[2025-10-09 22:15] U08U2UGANE6: Do you know which api is used in this tab.
+[2025-10-09 22:16] U086NTVN7K3: Need to check , give me 5 min... I am on break,  updating you
+[2025-10-09 22:40] U086NTVN7K3: These three api , mainly two getStores and Getejections
+    [2025-10-09 22:41] U08U2UGANE6: I need to know which POST api called for sim on submit
+    [2025-10-09 22:54] U08U2UGANE6: If its /api/Customer/SimChange then I added another method for Paid sim change
+             /api/Customer/paidSimChange
+             Basic payload same extra payload you have to add to take payment like in ChangeCustomerPlan
+    [2025-10-09 22:54] U08U2UGANE6: Its for Unity project
+    [2025-10-09 22:58] U086NTVN7K3: sir, currently i am working on some urgent task. i will do it later , or you can pin me in group .  there i will confirm when to implement.
+    [2025-10-10 21:13] U08U2UGANE6: Have you checked which POST api is used for sim change?
+    [2025-10-10 21:16] U086NTVN7K3: Ok sir, I am checking and updating you
+    [2025-10-14 20:32] U08U2UGANE6: Can you check in code and tell me api also check might be 2 different apis used for electronic and non electronic
+    [2025-10-29 21:09] U08U2UGANE6: ??
+    [2025-10-29 22:33] U086NTVN7K3: *POST API Calls Based on Scenarios*
+             *1. Electronic + PHYSICAL SIM (with Store ID)*
+             *API:* `api/Customer/SimChange`
+              *Payload:*
+             ```
+             {
+               "simType": "PHYSICAL",
+               "newIccid": "&lt;sim number&gt;",
+               "storeId": "&lt;selected store id&gt;"
+             }```
+             *2. Electronic + ESIM*
+             *API:* `api/Customer/SimChange`
+              *Payload:*
+             ```
+             {
+               "simType": "ESIM",
+               "freeEsim": "&lt;true/false&gt;"
+             }```
+             *3. Electronic + PHYSICAL (without Store ID)*
+             *API:* `api/Customer/SimChange`
+              *Payload:*
+             ```
+             {
+               "simType": "PHYSICAL",
+               "newIccid": "&lt;sim number&gt;"
+             }```
+             *4. Non-Electronic + ESIM*
+             *API:* `api/Customer/generateQRCode`
+              *Payload:*
+             ```
+             {
+               "CustomerId": "&lt;customer id&gt;",
+               "Email": "&lt;customer email&gt;",
+               "CustomerName": "&lt;customer name&gt;"
+             }```
+             *5. Non-Electronic + PHYSICAL*
+             *API:* `api/Customer/SimChangeNonElec`
+              *Payload:*
+             ```
+             {
+               "simType": "PHYSICAL",
+               "newIccid": "&lt;sim number&gt;",
+               "addPlan": "&lt;true/false&gt;",
+               "disConnectPrevNumber": "&lt;true/false&gt;",
+               "rejectionResasonID": "&lt;rejection reason id&gt;"
+             }```
+             &gt; Note: `rejectionResasonID` is included *only if* `disConnectPrevNumber` is `true`.
+             
+    [2025-10-29 22:52] U08U2UGANE6: ok thank you we have to use now paid sim change we can discuss about it with Nadeem sir
+    [2025-10-29 22:53] U086NTVN7K3: sure sir, let me update
+    ---end thread---
+[2025-10-09 22:43] U086NTVN7K3: sir, test on <http://demo.aqsatel.com|demo.aqsatel.com> , because i think two api is calling based selection for Electronic and non-electronic
+[2025-10-10 18:29] U086NTVN7K3: Heelo sir, its urgent to resolve this , on OMBee-production: <https://api-prepaid-omb.edgebss.com>
+         in mingle staging , this api works fine , can you review this
+    [2025-10-10 20:17] U08U2UGANE6: try now
+    [2025-10-10 20:19] U086NTVN7K3: resolved, thank you sir
+    ---end thread---
+[2025-10-10 21:27] U08U2UGANE6: 
+    [2025-10-10 21:28] U08U2UGANE6: Product combos not valid?
+    [2025-10-10 21:28] U08U2UGANE6: Users are selecting devices from front end?
+    [2025-10-10 21:28] U08U2UGANE6: if not don't pass default static data in these fields
+    [2025-10-10 21:40] U08U2UGANE6: ??
+    ---end thread---
+[2025-10-13 17:59] U08U2UGANE6: Which api is called here and why data not displaying here
+[2025-10-13 18:01] U086NTVN7K3: api/Customer/getCustomerOtherInfo
+[2025-10-13 18:01] U086NTVN7K3: In get minimal profile data , pans coming but in this api....data not come
+    [2025-10-13 18:07] U086NTVN7K3: Yes
+    [2025-10-13 18:08] U08U2UGANE6: If plan data not coming this api we should use minimal profile api
+    [2025-10-13 18:10] U086NTVN7K3: No I cant, we are showing current plan , and for current plan, getMinimalProfileData api is not trustworthy in all cases , we have to do it explicitly bt getCustomeraotherInfo according to PRAVENDRA SIR, and the same logic already implemented in all other implementation like crm or in buyflow every where so I cant take shortcut route
+    [2025-10-13 18:16] U08U2UGANE6: Can you share OMB customer id it always says no record found
+    [2025-10-13 18:26] U086NTVN7K3: customerId: 10
+    [2025-10-13 18:27] U08U2UGANE6: It shows no record found
+    [2025-10-13 18:28] U086NTVN7K3: yes this is the issue , customer purchase plan from ombee-buyflow but not reflected in this api
+    [2025-10-13 18:29] U08U2UGANE6: sim is not active thats the reason
+    [2025-10-13 18:29] U08U2UGANE6: and this api does not return plan info plz check with Pravendra sir if he has recommened this api
+    [2025-10-13 18:31] U086NTVN7K3: ok , so i told this to abid sir, when sim activate then the current plna will show,
+             and it return planId , and from getPlanDetails we are getting plan details
+    [2025-10-13 18:35] U08U2UGANE6: yes let me update query so it will show the data
+    [2025-10-13 18:36] U086NTVN7K3: ok sir
+    [2025-10-13 19:17] U08U2UGANE6: I have updated the query now we should so SIM not Active tag until sim not active we will get MDN,Number Null in this case from api
+    ---end thread---
+[2025-10-13 18:06] U08U2UGANE6: All the endpoints which accept raw card detail are updated on CRM to accept stripe and braintree logic cards?
+    [2025-10-13 18:06] U08U2UGANE6: Mingle &amp; OMB only for now
+    [2025-10-13 18:07] U086NTVN7K3: Yes, impmenting for that
+    ---end thread---
+[2025-10-14 22:24] U08U2UGANE6: Need to integrate this on mingle and ombee. There are other endpoints of  it
+[2025-10-14 22:25] U086NTVN7K3: When and where  to integrate this....
+[2025-10-14 22:28] U08U2UGANE6: Integrate as a Adminstrator module under settings page
+[2025-10-14 22:32] U086NTVN7K3: Oh...for setting module ...mihir will integrate it....
+[2025-11-13 22:33] U08U2UGANE6: <https://meet.google.com/igm-pwva-oua>
+[2025-11-18 22:53] U08U2UGANE6: 
+[2025-11-18 22:54] U08U2UGANE6: cf_turnstile_response this extra field we need to send in api payload when cloud flare used in form.
+[2025-11-18 23:42] U08U2UGANE6: also use this api to check turnstile enabled or disabled in backend
+         POST api/Authorization/check-turnstile-enabled. If not enabled do not call clouflare turnstile in front end.
+         
+         Reason of using it for example if cloudflare goes down so we can handle it from ourside by just turn it off.
+[2025-11-18 23:48] U086NTVN7K3: ok sir
+[2025-11-20 22:08] U08U2UGANE6: Are these dynamics or static?
+    [2025-11-20 22:17] U086NTVN7K3: static
+    [2025-11-20 22:18] U08U2UGANE6: ok
+    ---end thread---
+[2025-11-20 22:10] U086NTVN7K3: Need to check...give me few minutes
+[2025-11-20 23:48] U08U2UGANE6: On unity adhoc invoice plan change and plan renewal are working on click nothing happened and invoice preview also not displaying
+    [2025-11-20 23:51] U086NTVN7K3: after selection you have to click next
+    ---end thread---
+[2025-11-26 00:00] U08U2UGANE6: This is the api to get types dynamically to show in adhoc
+         GET /api/Customer/adhoc/invoices/types
+[2025-11-26 00:03] U086NTVN7K3: Sir Adil is working on it...so you can shared ad-hoc related stuffs  to him directly..or .else I will sure connect him about this
+[2025-12-16 00:57] U086NTVN7K3: <https://www.figma.com/proto/WJrRmQWpDrWKHrG8wTRZik/Telco-Edge?node-id=9916-49590&amp;t=l3pADBhnYVqcPdLv-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=1%3A36|https://www.figma.com/proto/WJrRmQWpDrWKHrG8wTRZik/Telco-Edge?node-id=9916-49590&amp;t=[ΓÇª]qcPdLv-0&amp;scaling=min-zoom&amp;content-scaling=fixed&amp;page-id=1%3A36>
+    [2025-12-17 01:51] U08U2UGANE6: Its displaying like this this when I am opening this url.
+    [2025-12-17 01:52] U086NTVN7K3: focus on this section only at last , other section ignore it:
+    ---end thread---
+[2025-12-17 01:34] U08U2UGANE6: *ngIf="
+           customerProfileService.minimalProfileData?.usages?.length &gt; 0
+         "
+[2025-12-23 21:55] U08U2UGANE6: Is this a bar chart and what its concept and if we filter last 30 days how it will work
+    [2025-12-23 21:56] U086NTVN7K3: based on date filter , we will display only that date filter selection datas, and based on the bar chart will display
+    [2025-12-23 21:57] U08U2UGANE6: 0-2 months,2-4 months
+    [2025-12-23 21:57] U08U2UGANE6: These are not DAYS
+    [2025-12-23 21:59] U08U2UGANE6: Is this an Aging Bucket chart?
+    [2025-12-23 21:59] U086NTVN7K3: sir, it is just figma design , we will display the labels based on the api responded
+    [2025-12-23 22:00] U08U2UGANE6: You know api already has response I am now following this figma design to match the response and adding new sections
+    [2025-12-23 22:00] U086NTVN7K3: ok sir, hold 1 min let e confirm from sahil
+    [2025-12-23 22:01] U086NTVN7K3: <@U08BR39NZ55> sahil please explain this
+    [2025-12-23 22:03] U086NTVN7K3: can we discuss this in crmV2 , because we need sahil also
+    ---end thread---
+[2025-12-24 00:34] U086NTVN7K3: Sir, at which time tomorrow , you are available , need to connect to undersatnd the apis  for executive dashboard
+    [2025-12-24 00:36] U08U2UGANE6: When you will come to office?
+    ---end thread---
+[2025-12-24 00:36] U086NTVN7K3: up to 2pm
+    [2025-12-24 00:44] U08U2UGANE6: I will be available after 3pm
+    [2025-12-24 00:44] U086NTVN7K3: Thank you sir, we will connect at 4pm
+    ---end thread---
+[2025-12-24 21:33] U08U2UGANE6: Do you want to do any discussion about executive dashboard?
+[2025-12-24 21:33] U086NTVN7K3: ok lets connect i am sharing the link
+[2025-12-24 21:34] U086NTVN7K3: lets connect : <https://meet.google.com/vhp-tusf-xjc>
+[2025-12-30 23:54] U086NTVN7K3: sir in case of cmds 'RENEWAL' this error coomes:
+         ```{
+             "status": false,
+             "message": "Internal Server Error, please contact support",
+             "error": "Method App\\Http\\Controllers\\DashboardController::renewal does not exist."
+         }```
+[2025-12-31 00:34] U086NTVN7K3: sometimes value in integer and sometimes string , the value should like in second '6.21K'
+[2025-12-31 19:59] U086NTVN7K3: wajid sir, would the tickets assigned related to executive dashboard will take more time?
+    [2025-12-31 20:00] U08U2UGANE6: I will push code in few minutes
+    [2025-12-31 20:00] U086NTVN7K3: ok sir, let me know , thanku
+    [2025-12-31 20:24] U08U2UGANE6: updated check now
+    [2025-12-31 20:25] U086NTVN7K3: ok sir thanku , but what i have to pass to get the response of two varient of same api
+    [2025-12-31 20:26] U08U2UGANE6: ```ORDERS,ORDERSBYSOURCE,RENEWALS,RENEWALSBYSTATUS```
+    [2025-12-31 20:26] U08U2UGANE6: converted  commands into 4 commands
+    [2025-12-31 20:28] U086NTVN7K3: means , i did not get it , currently for gauge chart , i am just passing cmds 'ORDERS', what to pass in case of chart
+    [2025-12-31 20:28] U08U2UGANE6: ORDERSBYSOURCE
+    [2025-12-31 20:31] U086NTVN7K3: ok , means for gauge chart , I have to chage cmds from ORDERS to ORDERSBYSOURCE and for line chart i have to pass ORDERS ...? AM  i right?
+    [2025-12-31 20:32] U08U2UGANE6: yes
+    [2025-12-31 20:32] U086NTVN7K3: OK SIR'
+    [2025-12-31 23:04] U086NTVN7K3: in case of cmds : RENEWALS , still have error :{
+                 "status": false,
+                 "message": "Internal Server Error, please contact support",
+                 "error": "Method App\\Http\\Controllers\\DashboardController::renewal does not exist."
+             }
+    [2025-12-31 23:22] U086NTVN7K3: and by passing ORDERSBYSOURCE, got tis error :{
+                 "Status": false,
+                 "msgCode": "API001",
+                 "message": "Validation errors",
+                 "error": {
+                     "cmds.0": [
+                         "The selected cmds.0 is invalid."
+                     ]
+                 },
+                 "Token": null
+             }
+    [2026-01-01 20:21] U08U2UGANE6: Its working on localhost but in staging. I think code is not merged in staging.
+    [2026-01-01 20:21] U08U2UGANE6: Irfan is there?
+    [2026-01-01 20:22] U086NTVN7K3: yes
+    [2026-01-01 20:22] U08U2UGANE6: can you tell him this situation I have told him but he has not seen my msg
+    [2026-01-01 20:25] U086NTVN7K3: ok
+    ---end thread---
+[2026-01-01 20:42] U086NTVN7K3: Sir , ek baar check kar lojiye kya issue hai...staging pr reflect kyun nhi ho rha...irfan bol rahe hain merge ho gya h
+[2026-01-01 20:43] U086NTVN7K3: Ek baar postman se check kar lijiye
+[2026-01-01 22:17] U086NTVN7K3: sir any update ?
+[2026-01-02 00:50] U08U2UGANE6: It working on localhost. How I can update
+[2026-01-02 00:54] U086NTVN7K3: sir, i understand , its working working on localhost , but in staging its not working , i am saying we have to find the issue , why your changes is not reflecting in staging, because today i have to release the executive dashboard . The environment is so intense see the conversation of crm v2 channel , we can't wait for one more day . if your changes not reflecting in staging apis, then today also we can't release. and its my humble request to find the issue
+    [2026-01-02 00:56] U08U2UGANE6: I have told this to Irfan. He has to verify now which branch connected with staging server and why latest code not reflecting.
+    [2026-01-02 00:57] U086NTVN7K3: ok sir,
+    ---end thread---
+[2026-01-05 19:54] U086NTVN7K3: this error comes:
+    [2026-01-05 20:15] U08U2UGANE6: you have passed custom frequency it has issue with custom I will update it. pushing code on staging
+    [2026-01-05 20:16] U086NTVN7K3: ok sir, let me update once done, Thank you
+    [2026-01-05 20:36] U08U2UGANE6: try now
+    [2026-01-05 22:05] U086NTVN7K3: still get error :
+    [2026-01-05 22:05] U086NTVN7K3: {
+                 "status": false,
+                 "message": "Internal Server Error, please contact support",
+                 "error": "Undefined variable $groupBy"
+             }
+    ---end thread---
+[2026-01-09 23:04] U086NTVN7K3: wajid sir, can we connet for executive dashboard?
+    [2026-01-09 23:26] U08U2UGANE6: yes
+    [2026-01-09 23:31] U086NTVN7K3: <https://meet.google.com/miw-szuj-eiv>
+    [2026-01-09 23:39] U08U2UGANE6: waiting on google meet
+    ---end thread---
+[2026-01-12 23:57] U08U2UGANE6: can you share screenshot of executive dashboard which section graph date format was looking good?
+[2026-01-12 23:59] U086NTVN7K3: Sir give me some time, on break taking dinner
+[2026-01-13 01:06] U086NTVN7K3: subscribers , revenue
+    [2026-01-13 01:07] U08U2UGANE6: ok noted subscribers section. there was another section at the last what was that?
+    [2026-01-13 01:08] U086NTVN7K3: 
+    [2026-01-13 01:10] U08U2UGANE6: subscribers, orders, billing performance I will update
+    [2026-01-13 01:11] U08U2UGANE6: You can update other UI sections which require update
+    [2026-01-13 01:12] U086NTVN7K3: ok sir, once you finished , let me know , we will do test, i am currently implementing other things
+    ---end thread---
+[2026-01-13 22:05] U086NTVN7K3: Hello sir, cmds payment api is taking very much time
+[2026-01-13 22:05] U08U2UGANE6: use a short date range period for it
+    [2026-01-13 22:07] U086NTVN7K3: sir, by default when executive dashboard renders , all the date range should be same in each graph ,
+    [2026-01-13 22:16] U08U2UGANE6: ok use today or 7 days date
+    ---end thread---
+[2026-01-14 02:53] U08U2UGANE6: latest code merged in unity production now you will get data for all commands of executive dashboard
+[2026-01-14 16:11] U08U2UGANE6: Executive dashboard all commands should be called asynchronously not all at once it will make the dashboard very slow
+[2026-01-14 16:11] U086NTVN7K3: already async ..... but agaiin let me verify
+[2026-01-16 00:01] U08U2UGANE6: Hi Rajnish,
+         Are you getting now accurate response for executive dashboard?
+[2026-01-16 00:10] U086NTVN7K3: Hello sir, Getting error in this api in unity staging: <https://manage-api.aqsatel.com/api/Customer/adhoc/invoices/create-payment-link>
+         
+         ```{
+             "status": false,
+             "message": "Internal Server Error, please contact support",
+             "error": "Too few arguments to function App\\Services\\InvoiceService::qrCodeGenerate(), 1 passed in \/var\/www\/unity_wireless\/public_html\/TIBSS-OSS-API\/src\/app\/Http\/Controllers\/API\/AdhocController.php on line 1210 and exactly 2 expected"
+         }```
+    [2026-01-16 00:17] U08U2UGANE6: Fixed! but it will not send email on staging demo
+    [2026-01-16 00:17] U086NTVN7K3: even in production also , the same error
+    [2026-01-16 00:18] U08U2UGANE6: ok on production only try on test customer it will be fixed when code deployed on production
+    [2026-01-16 00:19] U086NTVN7K3: yes yes, i am using test customer of Naddem faisal , 2008616
+    [2026-01-16 00:31] U086NTVN7K3: working in staginig, got this resposne , i check if status is true , i showed in UI, email sent. is it good? ....it measn the email is send successfully?
+    [2026-01-16 00:34] U086NTVN7K3: can i push it to the production
+    [2026-01-16 00:34] U086NTVN7K3: ?
+    [2026-01-16 00:35] U08U2UGANE6: yes
+    [2026-01-16 00:35] U086NTVN7K3: ok sir, Thnaks
+    ---end thread---
+[2026-02-02 20:58] U086NTVN7K3: are cms: RENEWAL and cmds: RENEWALS are different?
+    [2026-02-02 21:00] U08U2UGANE6: yes different
+    [2026-02-02 21:00] U08U2UGANE6: one is old
+    [2026-02-02 21:00] U08U2UGANE6: which was using in old executive dashboard
+    [2026-02-02 21:02] U086NTVN7K3: according to your comment in asana these are the new cmds :CUSTOMERSUPPORT
+             PAYMENTSUCCESSRATE
+             PLANDISTRIBUTION
+             REVENUEBYPAYMENTMETHOD
+             TOPPERFORMINGPLANS
+             SUSPENSIONANALYSIS
+             CUSTOMERLIFETIMEVALUE
+             DAILYACTIVESUBSCRIBERSTREND
+             SUBSCRIBERGROWTHRATE
+             RENEWAL
+             
+             can i have to create another 10 different cards for all these 10 cmds
+    [2026-02-02 21:04] U08U2UGANE6: you can group these commands and make some types put on top right in dropdown each type consist of a group of commands.
+    [2026-02-02 21:06] U086NTVN7K3: can we connect :
+             <https://meet.google.com/wcq-fbps-sph>
+    [2026-02-02 21:08] U08U2UGANE6: joining
+    ---end thread---
+[2026-02-03 01:56] U08U2UGANE6: created command groups api
+         `api/dashboard/commandGroups`
+[2026-02-03 21:02] U086NTVN7K3: Hello sir, pin me when you are available
+    [2026-02-03 22:45] U08U2UGANE6: yes
+    [2026-02-03 22:46] U086NTVN7K3: Ok sir i am updating you within 1 hour...i am not in office right now
+    ---end thread---
+[2026-02-05 17:26] U086NTVN7K3: we have to connect when you are available along with sahil , so pin me when available
+         <https://meet.google.com/eyf-yieo-oxp>
+    [2026-02-05 19:31] U08U2UGANE6: We can connect now
+    [2026-02-05 19:33] U086NTVN7K3: ok join
+    [2026-02-05 19:35] U086NTVN7K3: ΓÇó *Campaigns*
+             ΓÇó *Orders*
+             ΓÇó *Revenue*
+             ΓÇó *Engagements*
+             ΓÇó *Payments &amp; Transactions*
+             ΓÇó *Subscribers*
+             ΓÇó *Renewal*
+             ΓÇó *Customer Support Service Stats*
+             
+    [2026-02-05 20:41] U08U2UGANE6: I have updated the api you can check in staging server
+    ---end thread---
+[2026-02-09 23:57] U086NTVN7K3: <https://meet.google.com/qpi-tieb-vve>
+[2026-02-09 23:57] U086NTVN7K3: join nadeem sir , needs to discuss something
+[2026-02-09 23:59] U08U2UGANE6: I will join in 15 minutes
+[2026-02-10 00:00] U086NTVN7K3: ok,
+[2026-02-10 00:09] U08U2UGANE6: joining
+[2026-02-10 00:11] U086NTVN7K3: lets wait for nadeem sir
+[2026-02-10 16:45] U086NTVN7K3: <https://meet.google.com/xqz-ubjp-ere>
+[2026-02-10 17:02] U086NTVN7K3: RECONNECT
+[2026-02-10 18:28] U08U2UGANE6: can I join now?
+    [2026-02-10 18:28] U086NTVN7K3: yes , meeting is allive , i disconnected because of network issue
+    [2026-02-10 18:29] U086NTVN7K3: will join in 5 min
+    ---end thread---
+[2026-02-10 19:42] U08U2UGANE6: new api added in asana task description for rewards yes or no selection
+         POST /api/rewards/nextStep
+         {
+         "CustomerId":7277,
+         "action":"yes" //yes or no
+         }
+    [2026-02-10 19:55] U086NTVN7K3: resposne structure send kijiyega sir
+    [2026-02-10 20:01] U08U2UGANE6: ok
+    [2026-02-10 20:04] U08U2UGANE6: ombee server se response check kr lo
+    [2026-02-10 20:05] U08U2UGANE6: ya me response share krta hu
+    [2026-02-10 20:05] U086NTVN7K3: code push ho gay? isspr : <http://api-prepaid-omb.edgebss.com|api-prepaid-omb.edgebss.com>
+    [2026-02-10 20:05] U08U2UGANE6: yes
+    [2026-02-10 20:06] U086NTVN7K3: phir bhi sir, response share kijiye , m bind karta hun , phir test karenge
+    [2026-02-10 20:14] U086NTVN7K3: sir are you there
+    [2026-02-10 20:15] U08U2UGANE6: `{`
+                 `"Status": true,`
+                 `"msgCode": "API000",`
+                 `"message": "Success",`
+                 `"data": {`
+                     `"CustomerId": 7277,`
+                     `"currentStep": 90,`
+                     `"nextStep": 70`
+                 `},`
+                 `"Token": null`
+             `}`
+    [2026-02-10 20:16] U086NTVN7K3: ok
+    ---end thread---
+[2026-02-10 20:25] U086NTVN7K3: api/transactions/cardAuthorization
+    [2026-02-10 20:26] U086NTVN7K3: ```{
+                 "CustomerId": 50,
+                 "amount": 35,
+                 "creditCard": {
+                     "cardNumber": "eyJpdiI6IkxWMVE0SmU5WEI3M0ZiTE9Eb3p6V3c9PSIsInZhbHVlIjoiV2Nac2QrZHZaaEFTTWMzRzFwemhwWndKUXFoRC93d0Uzck5UR0VuckhYND0iLCJtYWMiOiI0ZTMyMzRkMzczNGIxMDdkNTdmMTBkYjlmNjZkYzQ1N2E2OThkOGEwYzE1MmQyZGUyNDhjMWE5NDdkMGRjZmMxIiwidGFnIjoiIn0=",
+                     "expirationDate": "eyJpdiI6IjkzYVJEcUg3WnNQc3pic3M4cmVZc0E9PSIsInZhbHVlIjoiZzBiUVFmeXZXMG5EN2I5S3Z3RDlvQT09IiwibWFjIjoiNmUxNzY4MmRmN2NlOGI0ZWY1ZWY5NWFhYjIxMTE1YzM5M2ZiMGEwNzNhMDBkZDI1Y2RhNDAyYjQ2MDc2Y2JlMSIsInRhZyI6IiJ9",
+                     "cardCode": "eyJpdiI6IlFZc3FTenFJc2ZtbEE3eTFOSWI4YlE9PSIsInZhbHVlIjoiV1pzZTlaczNuQjdDaytwWUxMUFFWUT09IiwibWFjIjoiMzAwZDk3MzZjNzJjOWI4ODJjYjQ1YWNjMjYzOGYzMDM3OGE0NzAyNzRlNjJjOTExOWYwNGNhNmJlMjBkMDA4ZSIsInRhZyI6IiJ9",
+                     "nameOnCard": "eyJpdiI6IllMaTNZbmNyZXFIRWQ3MHdxVXF3Znc9PSIsInZhbHVlIjoiV1c5UHo1YWgxeWkzODdtaGdaVkdNZz09IiwibWFjIjoiODNlZmEwM2UyMTRmMjhjZjQ5OGQyNmNhYTc1ZWE1NTU3YzY2OWRiM2I1NTBlNGZmMzlhZjA5ZGU3MmE4OGI0ZiIsInRhZyI6IiJ9",
+                     "cardZipCode": "eyJpdiI6IlByb0ltc1pDOVM0UjRTeDd4MDlPS2c9PSIsInZhbHVlIjoiSjExd2RoK2xrRUFyN2h4anVQbGdwQT09IiwibWFjIjoiZmQ2MTZlZGYzNTk2ZGM2YmNhZmMzZTAyMjlhYWRlYzE1YThmNWRlNTBhNTQ0MDc2NDdmMzBjNDFlM2JhMzUyNSIsInRhZyI6IiJ9",
+                     "cardBillingAddress": "eyJpdiI6InQ4dXJPTHZOckpnYnZjZ3grNHV0Unc9PSIsInZhbHVlIjoiVFJNVFlRNVo4Z21RSWF4Nnk3VllxQjJHV29HdU1yTkNsUlRVdENrSUZzVT0iLCJtYWMiOiI5Yzk5MDcyYmFkNDEyNmQwNWVhYWM4N2M3MjM2MTk1NzEyN2VhY2IzZmRmZTk1MjNjZGUyZDJmNWI3ZTlkNzAzIiwidGFnIjoiIn0=",
+                     "cardCity": "eyJpdiI6IkZsS01hMjVIWDZaRWJObG4rckxPalE9PSIsInZhbHVlIjoiTG1PVWlkc1J6VjZlOXV5Mm9Oc1RkUT09IiwibWFjIjoiYmVmYjBhYmFjMmU2ZmQzZTg1YjE5ZTMxOGI5ZjdiODQ0NDE4Njg0NjY5MDlmM2ZhYWRmNTZmNTMzYjEwN2U1ZiIsInRhZyI6IiJ9",
+                     "cardState": "eyJpdiI6IlQ4cDRxRXROLzZQd3c0SmF6cE1JZnc9PSIsInZhbHVlIjoiRlNZUHlxMkUzSjQwOEthakNabE96Zz09IiwibWFjIjoiYTAyMmY2ODczYmE3N2EyY2RjMjI5YmY0ZjNkNTQyODE3OTQ4MDcxOTA4ODZkNTRmMTdmMTVjODM4ZjJkZmQ3YSIsInRhZyI6IiJ9"
+                 },
+                 "companyId": "UNITYCRM0021"
+             }```
+    ---end thread---
+[2026-02-10 20:26] U086NTVN7K3: ```{
+             "CustomerId": 50,
+             "amount": 35,
+             "creditCard": {
+                 "cardNumber": "eyJpdiI6IkxWMVE0SmU5WEI3M0ZiTE9Eb3p6V3c9PSIsInZhbHVlIjoiV2Nac2QrZHZaaEFTTWMzRzFwemhwWndKUXFoRC93d0Uzck5UR0VuckhYND0iLCJtYWMiOiI0ZTMyMzRkMzczNGIxMDdkNTdmMTBkYjlmNjZkYzQ1N2E2OThkOGEwYzE1MmQyZGUyNDhjMWE5NDdkMGRjZmMxIiwidGFnIjoiIn0=",
+                 "expirationDate": "eyJpdiI6IjkzYVJEcUg3WnNQc3pic3M4cmVZc0E9PSIsInZhbHVlIjoiZzBiUVFmeXZXMG5EN2I5S3Z3RDlvQT09IiwibWFjIjoiNmUxNzY4MmRmN2NlOGI0ZWY1ZWY5NWFhYjIxMTE1YzM5M2ZiMGEwNzNhMDBkZDI1Y2RhNDAyYjQ2MDc2Y2JlMSIsInRhZyI6IiJ9",
+                 "cardCode": "eyJpdiI6IlFZc3FTenFJc2ZtbEE3eTFOSWI4YlE9PSIsInZhbHVlIjoiV1pzZTlaczNuQjdDaytwWUxMUFFWUT09IiwibWFjIjoiMzAwZDk3MzZjNzJjOWI4ODJjYjQ1YWNjMjYzOGYzMDM3OGE0NzAyNzRlNjJjOTExOWYwNGNhNmJlMjBkMDA4ZSIsInRhZyI6IiJ9",
+                 "nameOnCard": "eyJpdiI6IllMaTNZbmNyZXFIRWQ3MHdxVXF3Znc9PSIsInZhbHVlIjoiV1c5UHo1YWgxeWkzODdtaGdaVkdNZz09IiwibWFjIjoiODNlZmEwM2UyMTRmMjhjZjQ5OGQyNmNhYTc1ZWE1NTU3YzY2OWRiM2I1NTBlNGZmMzlhZjA5ZGU3MmE4OGI0ZiIsInRhZyI6IiJ9",
+                 "cardZipCode": "eyJpdiI6IlByb0ltc1pDOVM0UjRTeDd4MDlPS2c9PSIsInZhbHVlIjoiSjExd2RoK2xrRUFyN2h4anVQbGdwQT09IiwibWFjIjoiZmQ2MTZlZGYzNTk2ZGM2YmNhZmMzZTAyMjlhYWRlYzE1YThmNWRlNTBhNTQ0MDc2NDdmMzBjNDFlM2JhMzUyNSIsInRhZyI6IiJ9",
+                 "cardBillingAddress": "eyJpdiI6InQ4dXJPTHZOckpnYnZjZ3grNHV0Unc9PSIsInZhbHVlIjoiVFJNVFlRNVo4Z21RSWF4Nnk3VllxQjJHV29HdU1yTkNsUlRVdENrSUZzVT0iLCJtYWMiOiI5Yzk5MDcyYmFkNDEyNmQwNWVhYWM4N2M3MjM2MTk1NzEyN2VhY2IzZmRmZTk1MjNjZGUyZDJmNWI3ZTlkNzAzIiwidGFnIjoiIn0=",
+                 "cardCity": "eyJpdiI6IkZsS01hMjVIWDZaRWJObG4rckxPalE9PSIsInZhbHVlIjoiTG1PVWlkc1J6VjZlOXV5Mm9Oc1RkUT09IiwibWFjIjoiYmVmYjBhYmFjMmU2ZmQzZTg1YjE5ZTMxOGI5ZjdiODQ0NDE4Njg0NjY5MDlmM2ZhYWRmNTZmNTMzYjEwN2U1ZiIsInRhZyI6IiJ9",
+                 "cardState": "eyJpdiI6IlQ4cDRxRXROLzZQd3c0SmF6cE1JZnc9PSIsInZhbHVlIjoiRlNZUHlxMkUzSjQwOEthakNabE96Zz09IiwibWFjIjoiYTAyMmY2ODczYmE3N2EyY2RjMjI5YmY0ZjNkNTQyODE3OTQ4MDcxOTA4ODZkNTRmMTdmMTVjODM4ZjJkZmQ3YSIsInRhZyI6IiJ9"
+             },
+             "companyId": "UNITYCRM0021"
+         }```
+[2026-02-10 21:26] U08U2UGANE6: check now nextStep api response
+[2026-02-10 21:26] U086NTVN7K3: 1 min sir....aa rha hoon
+[2026-02-10 22:59] U086NTVN7K3: error:
+         ```TypeError: Cannot assign null to property App\Services\RewardSystem\RewardSystemClient::$tenantId of type string in file /var/www/ombee/public_html/TE-OSS-PREPAID-OMB/src/app/Services/RewardSystem/RewardSystemClient.php on line 19```
+[2026-02-11 15:20] U086NTVN7K3: sir, pin me when you are available
+    [2026-02-11 20:03] U08U2UGANE6: yes Rajnish
+    [2026-02-11 20:04] U086NTVN7K3: ok sir , lets connect at 8:30pm
+    [2026-02-11 20:04] U08U2UGANE6: ok
+    ---end thread---
+[2026-02-11 20:40] U086NTVN7K3: lets connect :
+         <https://meet.google.com/dzw-vyut-xfe>
+[2026-02-11 21:44] U086NTVN7K3: sir, m 10 min break pr jaa rhaa hun...
+[2026-02-11 21:46] U08U2UGANE6: ok
+[2026-02-11 22:07] U086NTVN7K3: came back
+[2026-02-11 22:11] U08U2UGANE6: fixing IP blockage issue
+[2026-02-11 22:12] U086NTVN7K3: ok sir no issue, just update when it fixed.
+[2026-02-12 01:55] U08U2UGANE6: I can get url from ombee
+[2026-02-12 23:40] U086NTVN7K3: Hii sir, pin me when available
+    [2026-02-12 23:50] U08U2UGANE6: yes available now
+    ---end thread---
+[2026-02-16 16:57] U086NTVN7K3: sir , need to connect
+    [2026-02-16 18:13] U08U2UGANE6: yes
+    [2026-02-16 18:15] U086NTVN7K3: connect here :
+             <https://meet.google.com/poi-bnrn-srp>
+    [2026-02-16 18:44] U086NTVN7K3: Saadiq sir is resolving, the issue is ssl certication failed
+    [2026-02-16 18:44] U08U2UGANE6: okay
+    ---end thread---
+[2026-02-17 20:03] U086NTVN7K3: wajid sir, can we connect:
+         <https://meet.google.com/pgs-vbzx-ztq>
+    [2026-02-17 20:04] U08U2UGANE6: joining
+    ---end thread---
+[2026-02-17 20:42] U08U2UGANE6: after redirect we need to call this api for account linking
+         ```}/api/rewards/sage/oauth/callback
+         {
+             "authorizationCode":"86876",
+             "redirectUri":"",
+             "CustomerId":7277
+         }```
+         Second api add reward in this api response we will get next step
+[2026-02-17 21:16] U086NTVN7K3: sir, isme rewardtyoe firstDeposit , static rahega always :
+         and 2nd iss api se hame nextStep milegi ya nextstep get karne ke liye hame nextStep wali api call karni hogi?
+         ```add rewards POST api/rewards/add
+         {
+             "CustomerId": 123,
+             "rewardType": "firstDeposit"
+           }```
+    [2026-02-17 21:26] U08U2UGANE6: add reward api mein next step mily ga
+    [2026-02-17 21:27] U08U2UGANE6: rewardType you can pass `signupReward`
+    [2026-02-17 21:27] U08U2UGANE6: bcz reward type I have to change firstDeposit not working
+    [2026-02-17 21:27] U086NTVN7K3: ok sir
+    [2026-02-17 21:31] U086NTVN7K3: sir, dono api ka response structure chahiye :
+             1. api/rewards/add
+             2. /api/rewards/sage/oauth/callback
+    [2026-02-17 21:31] U08U2UGANE6: ok will share in a while
+    [2026-02-17 21:31] U086NTVN7K3: ok sir
+    [2026-02-17 22:05] U08U2UGANE6: add reward success response
+             ```{
+               "success": true,
+               "message": "Success message from config",
+               "code": null,
+               "data": {
+                 "CustomerId": 1,
+                 "rewardAmount": 500,
+                 "currentStep": "Reward",
+                 "nextStep": "SkipReward"
+               }
+             }```
+             add reward validation errors
+             ```{
+               "success": false,
+               "message": "Validation message",
+               "code": null,
+               "data": {
+                 "CustomerId": ["The CustomerId field is required."],```
+                 "rewardType": ["The rewardType field is required."]
+             ```  }
+             }```
+             add rewards missing sage subscriber id
+             ```{
+               "success": false,
+               "message": "Validation message",
+               "code": null,
+               "data": "Customer does not have a SAGE subscription ID (SageSubscriberId)"
+             }```
+             Failed to add reward response
+             ```{
+               "success": false,
+               "message": "Validation message",
+               "code": null,
+               "data": "Failed to add reward: [Exception message]"
+             }```
+    [2026-02-17 22:07] U08U2UGANE6: OAuth callback api success response
+             ```{
+               "success": true,
+               "message": "Sage account linked successfully",
+               "code": null,
+               "data": {
+                 "provider_user_id": "sage_subscriber_id_123",
+                 "email": "<mailto:customer@example.com|customer@example.com>",
+                 "first_name": "John",
+                 "last_name": "Doe"
+               }
+             }```
+             Validation errors
+             ```{
+               "success": false,
+               "message": "Validation message",
+               "code": null,
+               "data": {
+                 "authorizationCode": ["The authorizationCode field is required."],
+                 "redirectUri": ["The redirectUri field is required."],
+                 "CustomerId": ["The CustomerId field is required."]
+               }
+             }```
+             OAuth linking failed
+             ```{
+               "success": false,
+               "message": "Failed to link Sage account",
+               "code": null,
+               "data": "error message from reward service"
+             }```
+             Exception error
+             ```{
+               "success": false,
+               "message": "An error occurred during Sage OAuth",
+               "code": null,
+               "data": null
+             }```
+    [2026-02-17 22:23] U086NTVN7K3: sir yahan nextStep and currentStep m , number aana chahiye like 65 or 66 or any valid step number, string nhi :
+             ```{
+               "success": true,
+               "message": "Success message from config",
+               "code": null,
+               "data": {
+                 "CustomerId": 1,
+                 "rewardAmount": 500,
+                 "currentStep": "Reward",
+                 "nextStep": "SkipReward"
+               }
+             }```
+             
+    [2026-02-17 22:24] U08U2UGANE6: han g wohi ay ga same like in nextStep api response
+    ---end thread---
+[2026-02-18 19:26] U086NTVN7K3: join sir:
+         <https://meet.google.com/xqz-ubjp-ere>
+    [2026-02-18 19:40] U08U2UGANE6: joining
+    ---end thread---
+[2026-02-18 20:35] U08U2UGANE6: I am not getting url now its giving sage timeout error. I think you already integrated response is same
+[2026-02-18 20:36] U086NTVN7K3: lets discuss this pravendra sir, because i already binded but testing is the problem , so that he can suggest how to preceed for testing.
+[2026-02-18 20:37] U086NTVN7K3: sir, is there any testing mode for sage account like we did in stripe checkout page?
+[2026-02-18 20:38] U08U2UGANE6: We are already using sage testing account
+[2026-02-18 20:38] U08U2UGANE6: like we use stripe, like we have <http://demo.aqsatel.com|demo.aqsatel.com> for staging
+[2026-02-18 21:05] U086NTVN7K3: wajid sir, 10 min ka break le lun ?
+    [2026-02-18 21:05] U08U2UGANE6: ok sure
+    [2026-02-18 21:06] U086NTVN7K3: ok sir, thanku , app stay karna
+    [2026-02-18 21:06] U08U2UGANE6: ok
+    [2026-02-18 21:12] U08U2UGANE6: amount added
+    ---end thread---
+[2026-02-18 21:27] U08U2UGANE6: url api is working
+         ```{
+             "Status": true,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 "url": "<https://tuitionrewards.com/oauth.cfm?response_type=code&amp;client_id=Ombee&amp;redirect_uri=https%3A%2F%2Fdemo.aqsatel.com%2F&amp;scope=login&amp;state=b460cf93ccaa97d5cb6a235cc34f98a4>",
+                 "subid": null
+             },
+             "Token": null
+         }```
+[2026-02-18 22:11] U08U2UGANE6: Check now error is fixed that I faced in localhost.
+[2026-02-18 22:28] U086NTVN7K3: still same issue
+    [2026-02-18 22:36] U08U2UGANE6: This is server SSL issue have you reported this already?
+    [2026-02-18 22:37] U086NTVN7K3: sir, mujhe to ye samajh m hi nhi aa rha h "server SSL issue", mujhe iske baare m jyda pata nhi h
+    [2026-02-18 22:39] U08U2UGANE6: http &amp; https ka pta hai?
+    [2026-02-18 22:40] U08U2UGANE6: ap use kr rhy ho https url but SSL certificate expired hai is liye ye error a rha hai
+    [2026-02-18 22:41] U086NTVN7K3: haan sir ye to pata h , aur uss din ye issue solve ho gyi thi , uss din to application hi nhi chal rhi thi , lekin abhi sirf iss api m problem h , nadeem sir available h, kya app ek baar unse confirm kar lenge?
+    [2026-02-18 22:43] U08U2UGANE6: ok let me inform him.
+    [2026-02-19 20:15] U08U2UGANE6: Did you still getting SSL error?
+    [2026-02-19 20:57] U086NTVN7K3: for now application is not running , i message it to saddiq sir
+    ---end thread---
+[2026-02-19 23:22] U08U2UGANE6: can you share customerId you are trying to signup on sage?
+    [2026-02-19 23:22] U086NTVN7K3: customerId : 50
+    ---end thread---
+[2026-02-20 01:01] U08U2UGANE6: Do we have option to update customer DOB in ombee?
+[2026-02-20 20:26] U08U2UGANE6: Can you try sage signup for another customer.
+    [2026-02-20 20:26] U08U2UGANE6: Or you have only one test customer?
+    [2026-02-20 20:30] U08U2UGANE6: Date of birth not saving when customer created in Ombee
+    [2026-02-20 20:33] U08U2UGANE6: You can also try for customer id 50 already signup completed you will get success response
+    [2026-02-20 23:08] U086NTVN7K3: Sir today i am not available .....not have to access my laptop ...
+    ---end thread---
+[2026-02-25 00:26] U086NTVN7K3: Wqjid sir , rewards ka test ksr looo...is it working or not ....need to upadte to norjish sir
+    [2026-02-25 00:33] U08U2UGANE6: Have you tried sage signup?
+    [2026-02-25 00:34] U086NTVN7K3: Aapne check kiya tha frontend se
+    [2026-02-25 00:37] U08U2UGANE6: I have no front end access don't know url. Can you try it busy in another task
+    ---end thread---
+[2026-02-26 01:52] U086NTVN7K3: {
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": "Failed to add reward: SQLSTATE[01000]: Warning: 1265 Data truncated for column 'event_type' at row 1 (Connection: mysql, SQL: insert into `tbl_reward_logs` (`customer_id`, `tenant_id`, `event_type`, `status`, `request_payload`, `response_data`, `http_status`, `error_message`, `job_name`, `updated_at`, `created_at`) values (50, 9f3c2e4a-6b7d-4b1f-9a2e-8f4c1c7d9e52, award_renew_month, failed, {\"subid\":\"OM50\",\"refid\":1772050816,\"year\":\"2026\",\"month\":\"2\",\"amount\":\"10\"}, {\"error\":\"HTTP request returned status code 404:\\n{\\n    \\\"message\\\": \\\"The route api\\\/v1\\\/sage\\\/award-renew-month could not be found.\\\",\\n    \\\"exception\\\": \\\"Symfony\\\\\\\\Component\\\\\\\\Ht (truncated...)\\n\"}, 0, ?, AwardRenewMonthJob, 2026-02-25 15:20:18, 2026-02-25 15:20:18))",
+             "Token": null
+         }
+    [2026-02-26 02:03] U08U2UGANE6: try now
+    ---end thread---
+[2026-02-26 02:04] U086NTVN7K3: {
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": "Failed to add reward: HTTP request returned status code 404:\n{\n    \"message\": \"The route api\/v1\/sage\/award-renew-month could not be found.\",\n    \"exception\": \"Symfony\\\\Component\\\\Ht (truncated...)\n",
+             "Token": null
+         }
+    [2026-02-26 02:10] U08U2UGANE6: try now
+    ---end thread---
+[2026-02-26 02:15] U08U2UGANE6: api/rewards/sage/oauth/url?redirectUri=<https://demo.aqsatel.com>
+[2026-02-26 02:15] U086NTVN7K3: <https://api-prepaid-omb.edgebss.com/api/rewards/sage/oauth/url?redirectUri=http://localhost:3000/activation/reward&amp;companyId=UNITYCRM0021>
+[2026-02-26 02:22] U086NTVN7K3: {
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": "Failed to add reward: HTTP request returned status code 400:\n{\"success\":false,\"errors\":[\"HTTP request returned status code 400:\\n{\\\"success\\\":false,\\\"errors\\\":[{\\\"message\\\":\\\"Bad Re (truncated...)\n",
+             "Token": null
+         }
+[2026-02-26 02:32] U08U2UGANE6: when reward aded you will get this response..
+         ```{
+             "Status": true,
+             "msgCode": "API000",
+             "message": "Success",
+             "data": {
+                 "CustomerId": 24237,
+                 "rewardAmount": 500,
+                 "currentStep": 100,
+                 "nextStep": 90
+             },
+             "Token": null
+         }```
+[2026-03-05 01:50] U086NTVN7K3: Hello Sir, Need to connect tomorrow after 4pm , to discuss, fix and do some changes in sage reward in activation flow . Pin me when you are available.
+    [2026-03-05 01:52] U08U2UGANE6: ok sure
+    [2026-03-05 21:14] U086NTVN7K3: hi sir, connect here:
+    [2026-03-05 21:14] U086NTVN7K3: <https://meet.google.com/pkt-fskw-pvu>
+    [2026-03-05 23:21] U08U2UGANE6: Meeting closed?
+    ---end thread---
+[2026-03-05 21:58] U08U2UGANE6: I have added 2 more commands in exective dashboard there purpose is to check customer account health score. Here I am sharing response of `CUSTOMERHEALTHCHECK`
+         ```{
+           "title": "Customer Health Check",
+           "summary": {
+             "total_customers": 50,
+             "average_health_score": 62.45,
+             "churn_risk_breakdown": {
+               "Critical": 5,
+               "High": 12,
+               "Medium": 18,
+               "Low": 15
+             },
+             "retention_priority_breakdown": {
+               "P1 - Critical": 8,
+               "P2 - High": 15,
+               "P3 - Medium": 20,
+               "P4 - Low": 7
+             },
+             "critical_attention_needed": 17
+           },
+           "customers": [
+             {
+               "customer_id": 456,
+               "customer_name": "John Doe",
+               "email": "<mailto:john@example.com|john@example.com>",
+               "customer_since": "2022-05-15",
+               "tenure_days": 645,
+               "health_score": 42.5,
+               "health_grade": "F",
+               "churn_risk": "High",
+               "churn_probability": "57.5%",
+               "retention_priority": "P2 - High",
+               "lifetime_value": "$12,450.00",
+               "metrics": {
+                 "payment_health": {
+                   "score": 60,
+                   "total_payments": 15,
+                   "failed_payments": 3,
+                   "success_rate": 80,
+                   "risk_factors": ["Moderate payment issues", "Recent payment failures"]
+                 },
+                 "subscription_health": {
+                   "score": 50,
+                   "active_subscriptions": 1,
+                   "failed_renewals": 1,
+                   "risk_factors": ["Failed renewal attempts"]
+                 },
+                 "support_health": {
+                   "score": 75,
+                   "total_tickets": 6,
+                   "open_tickets": 2,
+                   "critical_tickets": 0
+                 },
+                 "engagement_health": {
+                   "score": 45,
+                   "days_since_last_payment": 75,
+                   "orders_in_period": 0,
+                   "risk_factors": ["Declining payment activity", "No orders in current period"]
+                 }
+               },
+               "recommendations": {
+                 "urgency": "high",
+                 "total_actions": 4,
+                 "actions": [
+                   {
+                     "action": "Payment Support Outreach",
+                     "priority": "HIGH",
+                     "description": "Contact customer about failed payments...",
+                     "owner": "Billing Team"
+                   },
+                   {
+                     "action": "Renewal Assistance",
+                     "priority": "HIGH",
+                     "description": "Investigate failed renewal reasons...",
+                     "owner": "Customer Success"
+                   }
+                 ]
+               }
+             }
+           ]
+         } ```
+    [2026-03-05 22:15] U08U2UGANE6: I have also added charts in it.
+             these are optional these will only return in response if you pass true value in `"isChartRequired":true`
+    ---end thread---
+[2026-03-05 22:04] U08U2UGANE6: `dateOfBirth`
+[2026-03-10 01:04] U08U2UGANE6: 
+    [2026-03-10 01:05] U08U2UGANE6: ignore plz
+    [2026-03-10 01:05] U086NTVN7K3: ok
+    ---end thread---
+[2026-03-11 22:50] U086NTVN7K3: Hello sir, lets connect:
+         <https://meet.google.com/pie-nane-dna>
+[2026-03-11 22:57] U08U2UGANE6: joining
+[2026-03-11 23:01] U086NTVN7K3: ```{
+             "Status": false,
+             "msgCode": "API001",
+             "message": "Validation errors",
+             "error": "Failed to fetch rewards: cURL error 60: SSL certificate problem: unable to get local issuer certificate (see https:\/\/curl.haxx.se\/libcurl\/c\/libcurl-errors.html) for https:\/\/rewards.edgebss.com\/api\/v1\/sage\/rewards?user_id=83",
+             "Token": null
+         }```
+[2026-03-11 23:40] U08U2UGANE6: Single or multiple I have no idea right now you can show all
+[2026-03-14 01:18] U08U2UGANE6: Can you try this already build api to get search logs...
+         ```GET api/orders/getGlobalSearchLog 
+         {
+         "agentId":3,
+         }```
+[2026-03-14 01:27] U086NTVN7K3: Hello sir , can you join here :
+         <https://meet.google.com/qip-evdf-vjn>
+[2026-03-18 16:47] U086NTVN7K3: Hello sir, what's the update on upload count and cancel upload functionality for <https://api-prepaid-omb.edgebss.com/api/system/upload-file>
+    [2026-03-19 00:55] U08U2UGANE6: I have created it and tested. Websocket not tested yet.
+    ---end thread---
+[2026-03-19 02:32] U08U2UGANE6: POST api/system/abort-file-processing/{fileId}
+         
+         this api is to abort a uploaded file
+    [2026-03-19 02:33] U08U2UGANE6: when you upload a file it will return file id that file id you can use in abort api
+    [2026-03-19 02:33] U08U2UGANE6: Have you collected info about how many file upload apis we are using in front end?
+    [2026-03-19 02:34] U08U2UGANE6: So I can combine all in one api?
+    [2026-03-19 17:02] U086NTVN7K3: currently only one : '<https://api-prepaid-omb.edgebss.com/api/system/upload-file'4|https://api-prepaid-omb.edgebss.com/api/system/upload-file'>
+    [2026-03-19 17:03] U08U2UGANE6: okay check web socket working or not
+    [2026-03-19 17:07] U086NTVN7K3: sir, currently we dont have access to unity and mingle staging
+    ---end thread---
+[2026-03-20 02:10] U08U2UGANE6: Ombee add reward stub added now its by passing and giving success response.
+[2026-03-27 18:19] U086NTVN7K3: Hello Sir,
+         i am waiting from frontend to access unity and mingle staging apis , we have access but , the apis gives CORS  error. Irfan is already working working on it... so once he will done , then we can do testing in frontend
+    [2026-03-27 18:20] U08U2UGANE6: ok
+    ---end thread---
+[2026-04-09 01:51] U08U2UGANE6: Hi Rajnish, are we using code like this for file download api?
+[2026-04-13 13:48] U086NTVN7K3: Hi Wajid Sir, Pin me when you are available. Need to discuss few things.
+[2026-04-14 16:15] U086NTVN7K3: Hi sir, can we connect now?
+    [2026-04-14 16:33] U08U2UGANE6: yes
+    [2026-04-14 17:19] U086NTVN7K3: ok sir, lets connect:
+             <https://meet.google.com/opf-xrdd-zhr>
+    [2026-04-14 19:09] U08U2UGANE6: we can connect now
+    [2026-04-14 19:10] U086NTVN7K3: ok lets join
+    ---end thread---
+[2026-04-14 19:13] U086NTVN7K3: <https://unity-crm.aqsatel.com/>
+[2026-04-14 19:15] U086NTVN7K3: Renewal Report:
+         1. kpi card : api/subscription/renewal/summary
+         2. data in table : api/report/renewalCustomers
+[2026-04-14 19:19] U086NTVN7K3: Order Review:
+         1. kpi card: api/orders/status-counts
+         2. dta in table : api/orders/review-details
+[2026-04-14 20:49] U086NTVN7K3: sir, also check once for pagination also in both api ,
+         1. api/report/renewalCustomers
+         2. api/orders/review-details
